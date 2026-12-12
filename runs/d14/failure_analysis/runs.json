@@ -1,0 +1,831 @@
+[
+ {
+  "task": "fastapi_14306",
+  "resolved": false,
+  "harness_status": "SUCCESS",
+  "error_message": null,
+  "tool_calls": 28,
+  "duration": 172.9,
+  "test_exit_code": 2,
+  "files": [
+   "fastapi/exceptions.py"
+  ],
+  "source_files": [
+   "fastapi/exceptions.py"
+  ],
+  "gold_source": [
+   "fastapi/exceptions.py",
+   "fastapi/routing.py"
+  ],
+  "gold_lines": 137,
+  "touched": [
+   "fastapi/exceptions.py"
+  ],
+  "missed": [
+   "fastapi/routing.py"
+  ],
+  "extra_source": [],
+  "patch_lines": 20,
+  "counts": {
+   "error": 1
+  },
+  "errors": [
+   "E     File \"/tmp/swegemma_sandbox_48a654f6-6d2_d0xhvy1l/workspace/fastapi/exceptions.py\", line 166",
+   "E       message = f\\\"{len(self._errors)} validation errors:\\\\n\\\"\\n        for err in self._errors:\\n            message += f\\\"  {err}\\\\n\\\"\\n        if self.endpoint_context:\\n            message += f\\\"\\\\n  {self.endpoint_context}\\\\n\\\"\\n    ",
+   "E                   ^",
+   "E   SyntaxError: unexpected character after line continuation character",
+   "ERROR tests/test_validation_error_context.py"
+  ],
+  "missing_names": [],
+  "test_files_new_in_test_patch": [],
+  "statement_words": 314
+ },
+ {
+  "task": "rich_3468",
+  "resolved": false,
+  "harness_status": "SUCCESS",
+  "error_message": null,
+  "tool_calls": 28,
+  "duration": 253.8,
+  "test_exit_code": 1,
+  "files": [
+   "repro_broken_pipe.py",
+   "rich/console.py"
+  ],
+  "source_files": [
+   "rich/console.py"
+  ],
+  "gold_source": [
+   "rich/console.py"
+  ],
+  "gold_lines": 42,
+  "touched": [
+   "rich/console.py"
+  ],
+  "missed": [],
+  "extra_source": [],
+  "patch_lines": 36,
+  "counts": {
+   "failed": 1,
+   "passed": 97
+  },
+  "errors": [
+   "E       AssertionError: assert 120 == 1",
+   "E        +  where 120 = <Popen: returncode: 120 args: ['python', '-m', 'rich']>.returncode",
+   "BrokenPipeError: [Errno 32] Broken pipe",
+   "FAILED tests/test_console.py::test_brokenpipeerror - AssertionError: assert 1..."
+  ],
+  "missing_names": [],
+  "test_files_new_in_test_patch": [],
+  "statement_words": 15
+ },
+ {
+  "task": "fastapi_14371",
+  "resolved": false,
+  "harness_status": "SUCCESS",
+  "error_message": null,
+  "tool_calls": 28,
+  "duration": 243.1,
+  "test_exit_code": 2,
+  "files": [
+   "fastapi/dependencies/utils.py"
+  ],
+  "source_files": [
+   "fastapi/dependencies/utils.py"
+  ],
+  "gold_source": [
+   "fastapi/_compat/v2.py",
+   "fastapi/dependencies/utils.py",
+   "fastapi/openapi/utils.py",
+   "fastapi/params.py"
+  ],
+  "gold_lines": 62,
+  "touched": [
+   "fastapi/dependencies/utils.py"
+  ],
+  "missed": [
+   "fastapi/_compat/v2.py",
+   "fastapi/openapi/utils.py",
+   "fastapi/params.py"
+  ],
+  "extra_source": [],
+  "patch_lines": 2,
+  "counts": {
+   "error": 23
+  },
+  "errors": [
+   "E     File \"/tmp/swegemma_sandbox_db7e2acb-a7f_5b_ac2fo/workspace/fastapi/dependencies/utils.py\", line 755",
+   "E       alias = alias or getattr(field.field_info, \\\"validation_alias\\\", None) or field.alias",
+   "E                                                   ^",
+   "E   SyntaxError: unexpected character after line continuation character",
+   "ERROR tests/test_request_params/test_body/test_list.py",
+   "ERROR tests/test_request_params/test_body/test_optional_list.py"
+  ],
+  "missing_names": [],
+  "test_files_new_in_test_patch": [],
+  "statement_words": 43
+ },
+ {
+  "task": "fastapi_14372",
+  "resolved": true,
+  "harness_status": "SUCCESS",
+  "error_message": null,
+  "tool_calls": 24,
+  "duration": 141.7,
+  "test_exit_code": 0,
+  "files": [
+   "fastapi/params.py"
+  ],
+  "source_files": [
+   "fastapi/params.py"
+  ],
+  "gold_source": [
+   "fastapi/dependencies/utils.py",
+   "fastapi/params.py"
+  ],
+  "gold_lines": 7,
+  "touched": [
+   "fastapi/params.py"
+  ],
+  "missed": [
+   "fastapi/dependencies/utils.py"
+  ],
+  "extra_source": [],
+  "patch_lines": 6,
+  "counts": {
+   "passed": 1
+  },
+  "errors": [],
+  "missing_names": [],
+  "test_files_new_in_test_patch": [],
+  "statement_words": 184
+ },
+ {
+  "task": "rich_3535",
+  "resolved": false,
+  "harness_status": "SUCCESS",
+  "error_message": null,
+  "tool_calls": 16,
+  "duration": 247.0,
+  "test_exit_code": 1,
+  "files": [
+   "repro.py",
+   "rich/cells.py"
+  ],
+  "source_files": [
+   "rich/cells.py"
+  ],
+  "gold_source": [
+   "rich/cells.py",
+   "rich/segment.py"
+  ],
+  "gold_lines": 8,
+  "touched": [
+   "rich/cells.py"
+  ],
+  "missed": [
+   "rich/segment.py"
+  ],
+  "extra_source": [],
+  "patch_lines": 14,
+  "counts": {
+   "failed": 1,
+   "passed": 7
+  },
+  "errors": [
+   "E           AssertionError: assert None",
+   "E            +  where None = _is_single_cell_widths('\u250c')",
+   "FAILED tests/test_cells.py::test_is_single_cell_widths - AssertionError: asse..."
+  ],
+  "missing_names": [],
+  "test_files_new_in_test_patch": [],
+  "statement_words": 31
+ },
+ {
+  "task": "fastapi_14419",
+  "resolved": false,
+  "harness_status": "SUCCESS",
+  "error_message": null,
+  "tool_calls": 28,
+  "duration": 319.1,
+  "test_exit_code": 1,
+  "files": [
+   "fastapi/dependencies/models.py"
+  ],
+  "source_files": [
+   "fastapi/dependencies/models.py"
+  ],
+  "gold_source": [
+   "fastapi/dependencies/models.py",
+   "fastapi/dependencies/utils.py"
+  ],
+  "gold_lines": 62,
+  "touched": [
+   "fastapi/dependencies/models.py"
+  ],
+  "missed": [
+   "fastapi/dependencies/utils.py"
+  ],
+  "extra_source": [],
+  "patch_lines": 9,
+  "counts": {
+   "failed": 2
+  },
+  "errors": [
+   "E       assert 2 == 1",
+   "FAILED tests/test_security_scopes.py::test_security_scopes_dependency_called_once",
+   "FAILED tests/test_security_scopes_sub_dependency.py::test_security_scopes_sub_dependency_caching"
+  ],
+  "missing_names": [],
+  "test_files_new_in_test_patch": [],
+  "statement_words": 81
+ },
+ {
+  "task": "rich_3675",
+  "resolved": false,
+  "harness_status": "SUCCESS",
+  "error_message": null,
+  "tool_calls": 17,
+  "duration": 170.8,
+  "test_exit_code": 1,
+  "files": [
+   "rich/console.py"
+  ],
+  "source_files": [
+   "rich/console.py"
+  ],
+  "gold_source": [
+   "rich/console.py",
+   "rich/diagnose.py"
+  ],
+  "gold_lines": 41,
+  "touched": [
+   "rich/console.py"
+  ],
+  "missed": [
+   "rich/diagnose.py"
+  ],
+  "extra_source": [],
+  "patch_lines": 5,
+  "counts": {
+   "failed": 1,
+   "passed": 98
+  },
+  "errors": [
+   "E       assert False",
+   "E        +  where False = <tests.test_console.test_tty_compatible.<locals>.FakeTTY object at 0x78ab30982ae0>.called_isatty",
+   "E        +    where <tests.test_console.test_tty_compatible.<locals>.FakeTTY object at 0x78ab30982ae0> = <console width=80 ColorSystem.STANDARD>.file",
+   "FAILED tests/test_console.py::test_tty_compatible - assert False"
+  ],
+  "missing_names": [],
+  "test_files_new_in_test_patch": [],
+  "statement_words": 12
+ },
+ {
+  "task": "fastapi_14448",
+  "resolved": false,
+  "harness_status": "SUCCESS",
+  "error_message": "Agent exceeded session timeout (8.0 min)",
+  "tool_calls": 24,
+  "duration": 485.1,
+  "test_exit_code": -1,
+  "files": [],
+  "source_files": [],
+  "gold_source": [
+   "fastapi/dependencies/models.py",
+   "fastapi/dependencies/utils.py"
+  ],
+  "gold_lines": 106,
+  "touched": [],
+  "missed": [
+   "fastapi/dependencies/models.py",
+   "fastapi/dependencies/utils.py"
+  ],
+  "extra_source": [],
+  "patch_lines": 0,
+  "counts": {},
+  "errors": [],
+  "missing_names": [],
+  "test_files_new_in_test_patch": [],
+  "statement_words": 192
+ },
+ {
+  "task": "rich_3676",
+  "resolved": false,
+  "harness_status": "SUCCESS",
+  "error_message": null,
+  "tool_calls": 28,
+  "duration": 265.0,
+  "test_exit_code": 1,
+  "files": [
+   "rich/traceback.py"
+  ],
+  "source_files": [
+   "rich/traceback.py"
+  ],
+  "gold_source": [
+   "rich/default_styles.py",
+   "rich/traceback.py"
+  ],
+  "gold_lines": 13,
+  "touched": [
+   "rich/traceback.py"
+  ],
+  "missed": [
+   "rich/default_styles.py"
+  ],
+  "extra_source": [],
+  "patch_lines": 9,
+  "counts": {
+   "failed": 1,
+   "passed": 20,
+   "skipped": 1
+  },
+  "errors": [
+   "E           ZeroDivisionError: division by zero",
+   "E           Hello",
+   "E           World",
+   "E           assert \"['Hello', 'World']\" == ['Hello', 'World']",
+   "E            +  where \"['Hello', 'World']\" = Stack(exc_type='ZeroDivisionError', exc_value='division by zero', notes=\"['Hello', 'World']\", syntax_error=None, is_ca...sts/test_traceback.py', lineno=369, name='test_notes', line='', locals=Non",
+   "FAILED tests/test_traceback.py::test_notes - assert \"['Hello', 'World']\" == [..."
+  ],
+  "missing_names": [],
+  "test_files_new_in_test_patch": [],
+  "statement_words": 5
+ },
+ {
+  "task": "fastapi_14459",
+  "resolved": true,
+  "harness_status": "SUCCESS",
+  "error_message": null,
+  "tool_calls": 28,
+  "duration": 380.9,
+  "test_exit_code": 0,
+  "files": [
+   "fastapi/dependencies/models.py",
+   "repro.py"
+  ],
+  "source_files": [
+   "fastapi/dependencies/models.py"
+  ],
+  "gold_source": [
+   "fastapi/dependencies/models.py",
+   "fastapi/dependencies/utils.py",
+   "fastapi/openapi/utils.py"
+  ],
+  "gold_lines": 71,
+  "touched": [
+   "fastapi/dependencies/models.py"
+  ],
+  "missed": [
+   "fastapi/dependencies/utils.py",
+   "fastapi/openapi/utils.py"
+  ],
+  "extra_source": [],
+  "patch_lines": 47,
+  "counts": {
+   "passed": 8
+  },
+  "errors": [],
+  "missing_names": [],
+  "test_files_new_in_test_patch": [],
+  "statement_words": 115
+ },
+ {
+  "task": "rich_3772",
+  "resolved": false,
+  "harness_status": "SUCCESS",
+  "error_message": null,
+  "tool_calls": 19,
+  "duration": 622.7,
+  "test_exit_code": 124,
+  "files": [
+   "rich/traceback.py"
+  ],
+  "source_files": [
+   "rich/traceback.py"
+  ],
+  "gold_source": [
+   "rich/traceback.py"
+  ],
+  "gold_lines": 45,
+  "touched": [
+   "rich/traceback.py"
+  ],
+  "missed": [],
+  "extra_source": [],
+  "patch_lines": 41,
+  "counts": {},
+  "errors": [],
+  "missing_names": [],
+  "test_files_new_in_test_patch": [],
+  "statement_words": 7
+ },
+ {
+  "task": "fastapi_14512",
+  "resolved": false,
+  "harness_status": "SUCCESS",
+  "error_message": "Agent exceeded session timeout (8.0 min)",
+  "tool_calls": 23,
+  "duration": 490.9,
+  "test_exit_code": 1,
+  "files": [
+   "fastapi/_compat/v2.py",
+   "repro.py"
+  ],
+  "source_files": [
+   "fastapi/_compat/v2.py"
+  ],
+  "gold_source": [
+   "fastapi/_compat/v2.py"
+  ],
+  "gold_lines": 52,
+  "touched": [
+   "fastapi/_compat/v2.py"
+  ],
+  "missed": [],
+  "extra_source": [],
+  "patch_lines": 26,
+  "counts": {
+   "error": 3
+  },
+  "errors": [
+   "except KeyError:",
+   "E           AttributeError: __pydantic_core_schema__",
+   "except LookupError:",
+   "E                   pydantic.errors.PydanticUserError: `Tag` not provided for choice {'type': 'tagged-union', 'choices': {'cat': {'type': 'definition-ref', 'schema_ref': 'tests.test_union_body_discriminator_annotated.client_fixture.<locals>",
+   "E                   For further information visit https://errors.pydantic.dev/2.12/u/callable-discriminator-no-tag",
+   "ERROR tests/test_union_body_discriminator_annotated.py::test_union_body_discriminator_assignment"
+  ],
+  "missing_names": [],
+  "test_files_new_in_test_patch": [],
+  "statement_words": 30
+ },
+ {
+  "task": "rich_3777",
+  "resolved": false,
+  "harness_status": "SUCCESS",
+  "error_message": null,
+  "tool_calls": 28,
+  "duration": 226.4,
+  "test_exit_code": 1,
+  "files": [],
+  "source_files": [],
+  "gold_source": [
+   "rich/console.py",
+   "rich/diagnose.py"
+  ],
+  "gold_lines": 13,
+  "touched": [],
+  "missed": [
+   "rich/console.py",
+   "rich/diagnose.py"
+  ],
+  "extra_source": [],
+  "patch_lines": 0,
+  "counts": {
+   "failed": 1,
+   "passed": 98
+  },
+  "errors": [
+   "E       assert False",
+   "E        +  where False = <console width=80 None>.is_interactive",
+   "FAILED tests/test_console.py::test_tty_interactive - assert False"
+  ],
+  "missing_names": [],
+  "test_files_new_in_test_patch": [],
+  "statement_words": 54
+ },
+ {
+  "task": "fastapi_14583",
+  "resolved": false,
+  "harness_status": "SUCCESS",
+  "error_message": null,
+  "tool_calls": 20,
+  "duration": 198.7,
+  "test_exit_code": 1,
+  "files": [
+   "fastapi/_compat/shared.py"
+  ],
+  "source_files": [
+   "fastapi/_compat/shared.py"
+  ],
+  "gold_source": [
+   "fastapi/dependencies/utils.py",
+   "fastapi/routing.py"
+  ],
+  "gold_lines": 24,
+  "touched": [],
+  "missed": [
+   "fastapi/dependencies/utils.py",
+   "fastapi/routing.py"
+  ],
+  "extra_source": [
+   "fastapi/_compat/shared.py"
+  ],
+  "patch_lines": 11,
+  "counts": {
+   "failed": 4,
+   "passed": 181,
+   "skipped": 1
+  },
+  "errors": [
+   "E       Failed: DID NOT WARN. No warnings of type (<class 'DeprecationWarning'>,) matching the regex were emitted.",
+   "E        Regex: pydantic\\.v1 is deprecated.*Please update the param data:",
+   "E        Emitted warnings: [ DeprecationWarning('Pydantic v1 is deprecated, please migrate to Pydantic v2'),",
+   "E         DeprecationWarning('Pydantic v1 is deprecated, please migrate to Pydantic v2')].",
+   "E        Regex: pydantic\\.v1 is deprecated.*Please update the response model",
+   "E        Regex: pydantic\\.v1 is deprecated.*In responses=\\{\\}, please update"
+  ],
+  "missing_names": [],
+  "test_files_new_in_test_patch": [],
+  "statement_words": 14
+ },
+ {
+  "task": "rich_3934",
+  "resolved": false,
+  "harness_status": "SUCCESS",
+  "error_message": "Agent exceeded session timeout (8.0 min)",
+  "tool_calls": 21,
+  "duration": 492.2,
+  "test_exit_code": 1,
+  "files": [
+   "repro.py",
+   "repro_empty.py",
+   "repro_live_empty.py"
+  ],
+  "source_files": [],
+  "gold_source": [
+   "rich/live.py",
+   "rich/live_render.py"
+  ],
+  "gold_lines": 20,
+  "touched": [],
+  "missed": [
+   "rich/live.py",
+   "rich/live_render.py"
+  ],
+  "extra_source": [],
+  "patch_lines": 34,
+  "counts": {
+   "failed": 1,
+   "passed": 10
+  },
+  "errors": [
+   "E       AssertionError: assert '\\n' not in '\\x1b[?25l\\r...n\\x1b[?25h\\r'",
+   "E         '\\n' is contained here:",
+   "E           \u001b[?25l",
+   "E           \u001b[2K",
+   "E         ? ----",
+   "E           \u001b[?25h"
+  ],
+  "missing_names": [],
+  "test_files_new_in_test_patch": [],
+  "statement_words": 4
+ },
+ {
+  "task": "fastapi_14605",
+  "resolved": false,
+  "harness_status": "SUCCESS",
+  "error_message": null,
+  "tool_calls": 28,
+  "duration": 185.6,
+  "test_exit_code": 2,
+  "files": [
+   "fastapi/dependencies/utils.py",
+   "fastapi/exceptions.py",
+   "fastapi/openapi/utils.py",
+   "fastapi/params.py",
+   "fastapi/routing.py",
+   "fastapi/temp_pydantic_v1_params.py",
+   "fastapi/utils.py"
+  ],
+  "source_files": [
+   "fastapi/dependencies/utils.py",
+   "fastapi/exceptions.py",
+   "fastapi/openapi/utils.py",
+   "fastapi/params.py",
+   "fastapi/routing.py",
+   "fastapi/temp_pydantic_v1_params.py",
+   "fastapi/utils.py"
+  ],
+  "gold_source": [
+   "fastapi/dependencies/utils.py",
+   "fastapi/exceptions.py",
+   "fastapi/openapi/utils.py",
+   "fastapi/params.py",
+   "fastapi/routing.py",
+   "fastapi/temp_pydantic_v1_params.py",
+   "fastapi/utils.py"
+  ],
+  "gold_lines": 44,
+  "touched": [
+   "fastapi/dependencies/utils.py",
+   "fastapi/exceptions.py",
+   "fastapi/openapi/utils.py",
+   "fastapi/params.py",
+   "fastapi/routing.py",
+   "fastapi/temp_pydantic_v1_params.py",
+   "fastapi/utils.py"
+  ],
+  "missed": [],
+  "extra_source": [],
+  "patch_lines": 35,
+  "counts": {
+   "error": 12
+  },
+  "errors": [
+   "E     File \"/tmp/swegemma_sandbox_e2c154c5-c27_n5sp9q6_/workspace/fastapi/exceptions.py\", line 11",
+   "E       \\\"\\\"\\\"",
+   "E        ^",
+   "E   SyntaxError: unexpected character after line continuation character",
+   "ERROR tests/benchmarks/test_general_performance.py",
+   "ERROR tests/test_compat_params_v1.py"
+  ],
+  "missing_names": [],
+  "test_files_new_in_test_patch": [],
+  "statement_words": 23
+ },
+ {
+  "task": "rich_3938",
+  "resolved": false,
+  "harness_status": "SUCCESS",
+  "error_message": null,
+  "tool_calls": 28,
+  "duration": 240.3,
+  "test_exit_code": 1,
+  "files": [],
+  "source_files": [],
+  "gold_source": [
+   "rich/console.py",
+   "rich/segment.py"
+  ],
+  "gold_lines": 45,
+  "touched": [],
+  "missed": [
+   "rich/console.py",
+   "rich/segment.py"
+  ],
+  "extra_source": [],
+  "patch_lines": 0,
+  "counts": {
+   "failed": 3,
+   "passed": 171
+  },
+  "errors": [
+   "E       AttributeError: type object 'Segment' has no attribute 'split_lines_terminator'",
+   "E       AssertionError: assert '\\x1b[34;47ms...0mNext line\\n' == '\\x1b[34;47ms...\\nNext line\\n'",
+   "E         - \u001b[34;47msoft wrap is on\u001b[0m",
+   "E         + \u001b[34;47msoft wrap is on\u001b[0m\u001b[34;47m",
+   "E         ?                            ++++++++",
+   "E         - Next line"
+  ],
+  "missing_names": [
+   {
+    "name": "split_lines_terminator",
+    "in_reference_patch": true,
+    "in_statement": false
+   }
+  ],
+  "test_files_new_in_test_patch": [],
+  "statement_words": 8
+ },
+ {
+  "task": "rich_3942",
+  "resolved": false,
+  "harness_status": "SUCCESS",
+  "error_message": "Agent exceeded session timeout (8.0 min)",
+  "tool_calls": 28,
+  "duration": 487.3,
+  "test_exit_code": 1,
+  "files": [
+   "rich/default_styles.py"
+  ],
+  "source_files": [
+   "rich/default_styles.py"
+  ],
+  "gold_source": [
+   "rich/default_styles.py",
+   "rich/markdown.py"
+  ],
+  "gold_lines": 70,
+  "touched": [
+   "rich/default_styles.py"
+  ],
+  "missed": [
+   "rich/markdown.py"
+  ],
+  "extra_source": [],
+  "patch_lines": 4,
+  "counts": {
+   "failed": 6,
+   "passed": 2
+  },
+  "errors": [
+   "E       AssertionError: assert '\\x1b[36m\u250f\u2501\u2501\u2501...    \\x1b[0m\\n' == '            ...    \\x1b[0m\\n'",
+   "E         -                                               \u001b[1;4mHeading\u001b[0m",
+   "E         + \u001b[36m\u250f\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2513\u001b[0m",
+   "E         + \u001b[36m\u2503\u001b[0m\u001b[36m \u001b[0m\u001b[36m                                            \u001b[0m\u001b[1;36mHeading\u001b[0m\u001b[36m                                             \u001b[0m\u001b[36m \u001b[0m\u001b[36m\u2503\u001b[0m",
+   "E         + \u001b[36m\u2517\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u251b\u001b[0m",
+   "E         - \u001b[4;35mSub-heading\u001b[0m                                                                                         ..."
+  ],
+  "missing_names": [],
+  "test_files_new_in_test_patch": [],
+  "statement_words": 8
+ },
+ {
+  "task": "fastapi_14953",
+  "resolved": false,
+  "harness_status": "SUCCESS",
+  "error_message": null,
+  "tool_calls": 28,
+  "duration": 248.0,
+  "test_exit_code": 1,
+  "files": [
+   "fastapi/datastructures.py"
+  ],
+  "source_files": [
+   "fastapi/datastructures.py"
+  ],
+  "gold_source": [
+   "fastapi/_compat/v2.py",
+   "fastapi/datastructures.py"
+  ],
+  "gold_lines": 21,
+  "touched": [
+   "fastapi/datastructures.py"
+  ],
+  "missed": [
+   "fastapi/_compat/v2.py"
+  ],
+  "extra_source": [],
+  "patch_lines": 2,
+  "counts": {
+   "failed": 28,
+   "passed": 160,
+   "error": 16
+  },
+  "errors": [
+   "E   ModuleNotFoundError: No module named 'docs_src.json_base64_bytes'",
+   "E       AssertionError: assert {'properties'...pe': 'object'} == {'properties'...pe': 'object'}",
+   "E         Omitting 3 identical items, use -vv to show",
+   "E         Differing items:",
+   "E         {'properties': {'p': {'items': {'format': 'binary', 'type': 'string'}, 'title': 'P', 'type': 'array'}}} != {'properties': {'p': {'items': {'contentMediaType': 'application/octet-stream', 'type': 'string'}, 'title': 'P', 'type': 'a",
+   "E         Use -v to get more diff"
+  ],
+  "missing_names": [
+   {
+    "name": "json_base64_bytes",
+    "in_reference_patch": true,
+    "in_statement": false
+   }
+  ],
+  "test_files_new_in_test_patch": [],
+  "statement_words": 224
+ },
+ {
+  "task": "rich_4006",
+  "resolved": false,
+  "harness_status": "SUCCESS",
+  "error_message": null,
+  "tool_calls": 28,
+  "duration": 402.3,
+  "test_exit_code": 1,
+  "files": [
+   "check_width.py",
+   "repro.py",
+   "repro_2.py",
+   "repro_3.py",
+   "repro_4.py",
+   "rich/cells.py"
+  ],
+  "source_files": [
+   "rich/cells.py"
+  ],
+  "gold_source": [
+   "rich/cells.py"
+  ],
+  "gold_lines": 45,
+  "touched": [
+   "rich/cells.py"
+  ],
+  "missed": [],
+  "extra_source": [],
+  "patch_lines": 44,
+  "counts": {
+   "failed": 14,
+   "passed": 53
+  },
+  "errors": [
+   "E       AssertionError: assert (' ', ' \ud83d\udd27') == (' ', ' ')",
+   "E         At index 1 diff: ' \ud83d\udd27' != ' '",
+   "E         Use -v to get more diff",
+   "E       AssertionError: assert ('\ud83d\udc69\\u200d', '\ud83d\udd27') == ('\ud83d\udc69\\u200d\ud83d\udd27', '')",
+   "E         At index 0 diff: '\ud83d\udc69\\u200d' != '\ud83d\udc69\\u200d\ud83d\udd27'",
+   "E       AssertionError: assert (' ', ' \ud83d\udd27x') == (' ', ' x')"
+  ],
+  "missing_names": [],
+  "test_files_new_in_test_patch": [],
+  "statement_words": 9
+ }
+]

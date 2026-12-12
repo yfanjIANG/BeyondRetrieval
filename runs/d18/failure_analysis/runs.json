@@ -1,0 +1,1700 @@
+[
+ {
+  "task": "apprise_1747",
+  "status": "passed",
+  "calls": 7,
+  "wall": 51.8,
+  "patch_files": {
+   "apprise/plugins/office365.py": {
+    "added": 1,
+    "removed": 1,
+    "new": false
+   }
+  },
+  "empty_patch": false,
+  "grader": {
+   "import_or_collection_error": false,
+   "summary": "10 passed in 1.35s",
+   "failed_tests": 0
+  },
+  "source_edits_before_submit": 1,
+  "failed_edits": 0,
+  "last_command": {
+   "class": "other",
+   "failed": true,
+   "exit_code": 1,
+   "after_last_edit": true,
+   "immediately_before_submit": true,
+   "text": "apprise -vv -t \"Test Title\" -b \"Test Message\" --attach tests/var/apprise-test.gif azure://user@example.net/tenant/client_id/secret/target@example.com"
+  },
+  "test_after_last_edit": false,
+  "last_test_after_edit_failed": false,
+  "source_overwrites": [],
+  "d13_status": "passed",
+  "d13_source_files": [
+   "apprise/plugins/office365.py"
+  ],
+  "same_files_as_d13": [
+   "apprise/plugins/office365.py"
+  ]
+ },
+ {
+  "task": "cachetools_424",
+  "status": "test_failed",
+  "calls": 11,
+  "wall": 61.0,
+  "patch_files": {
+   "src/cachetools/__init__.py": {
+    "added": 1,
+    "removed": 1,
+    "new": false
+   }
+  },
+  "empty_patch": false,
+  "grader": {
+   "import_or_collection_error": false,
+   "summary": "1 failed, 28 passed in 0.11s",
+   "failed_tests": 1
+  },
+  "source_edits_before_submit": 1,
+  "failed_edits": 0,
+  "last_command": {
+   "class": "test",
+   "failed": true,
+   "exit_code": 2,
+   "after_last_edit": true,
+   "immediately_before_submit": true,
+   "text": "pytest tests/"
+  },
+  "test_after_last_edit": true,
+  "last_test_after_edit_failed": true,
+  "source_overwrites": [],
+  "d13_status": "test_failed",
+  "d13_source_files": [
+   "src/cachetools/__init__.py"
+  ],
+  "same_files_as_d13": [
+   "src/cachetools/__init__.py"
+  ]
+ },
+ {
+  "task": "feast_6859",
+  "status": "passed",
+  "calls": 6,
+  "wall": 110.3,
+  "patch_files": {
+   "sdk/python/feast/aggregation/__init__.py": {
+    "added": 7,
+    "removed": 10,
+    "new": false
+   },
+   "verify_aggregation.py": {
+    "added": 18,
+    "removed": 0,
+    "new": true
+   }
+  },
+  "empty_patch": false,
+  "grader": {
+   "import_or_collection_error": false,
+   "summary": "7 passed, 1 warning in 0.10s",
+   "failed_tests": 0
+  },
+  "source_edits_before_submit": 1,
+  "failed_edits": 0,
+  "last_command": {
+   "class": "python",
+   "failed": false,
+   "exit_code": 0,
+   "after_last_edit": true,
+   "immediately_before_submit": true,
+   "text": "python3 verify_aggregation.py"
+  },
+  "test_after_last_edit": false,
+  "last_test_after_edit_failed": false,
+  "source_overwrites": [],
+  "d13_status": "passed",
+  "d13_source_files": [
+   "sdk/python/feast/aggregation/__init__.py"
+  ],
+  "same_files_as_d13": [
+   "sdk/python/feast/aggregation/__init__.py"
+  ]
+ },
+ {
+  "task": "filesystem_spec_2169",
+  "status": "passed",
+  "calls": 5,
+  "wall": 81.7,
+  "patch_files": {
+   "fsspec/utils.py": {
+    "added": 9,
+    "removed": 3,
+    "new": false
+   }
+  },
+  "empty_patch": false,
+  "grader": {
+   "import_or_collection_error": false,
+   "summary": "114 passed in 0.49s",
+   "failed_tests": 0
+  },
+  "source_edits_before_submit": 1,
+  "failed_edits": 0,
+  "last_command": {
+   "class": "test",
+   "failed": false,
+   "exit_code": 0,
+   "after_last_edit": true,
+   "immediately_before_submit": true,
+   "text": "pytest fsspec/tests/test_utils.py"
+  },
+  "test_after_last_edit": true,
+  "last_test_after_edit_failed": false,
+  "source_overwrites": [],
+  "d13_status": "passed",
+  "d13_source_files": [
+   "fsspec/utils.py"
+  ],
+  "same_files_as_d13": [
+   "fsspec/utils.py"
+  ]
+ },
+ {
+  "task": "great_tables_865",
+  "status": "passed",
+  "calls": 12,
+  "wall": 166.6,
+  "patch_files": {
+   "great_tables/_spanners.py": {
+    "added": 3,
+    "removed": 3,
+    "new": false
+   }
+  },
+  "empty_patch": false,
+  "grader": {
+   "import_or_collection_error": false,
+   "summary": "96 passed in 0.97s",
+   "failed_tests": 0
+  },
+  "source_edits_before_submit": 1,
+  "failed_edits": 0,
+  "last_command": {
+   "class": "test",
+   "failed": true,
+   "exit_code": 4,
+   "after_last_edit": true,
+   "immediately_before_submit": true,
+   "text": "pytest tests/test_spanners.py"
+  },
+  "test_after_last_edit": true,
+  "last_test_after_edit_failed": true,
+  "source_overwrites": [],
+  "d13_status": "passed",
+  "d13_source_files": [
+   "great_tables/_spanners.py"
+  ],
+  "same_files_as_d13": [
+   "great_tables/_spanners.py"
+  ]
+ },
+ {
+  "task": "iceberg_python_3995",
+  "status": "collection_error",
+  "calls": 27,
+  "wall": 182.8,
+  "patch_files": {
+   "pyiceberg/expressions/visitors.py": {
+    "added": 8,
+    "removed": 2,
+    "new": false
+   }
+  },
+  "empty_patch": false,
+  "grader": {
+   "import_or_collection_error": true,
+   "summary": "1 error in 0.43s",
+   "failed_tests": 0
+  },
+  "source_edits_before_submit": 2,
+  "failed_edits": 4,
+  "last_command": {
+   "class": "test",
+   "failed": true,
+   "exit_code": 4,
+   "after_last_edit": true,
+   "immediately_before_submit": true,
+   "text": "pytest tests/expressions/test_visitors.py"
+  },
+  "test_after_last_edit": true,
+  "last_test_after_edit_failed": true,
+  "source_overwrites": [],
+  "d13_status": "test_failed",
+  "d13_source_files": [
+   "pyiceberg/expressions/visitors.py"
+  ],
+  "same_files_as_d13": [
+   "pyiceberg/expressions/visitors.py"
+  ]
+ },
+ {
+  "task": "kedro_5790",
+  "status": "passed",
+  "calls": 8,
+  "wall": 88.1,
+  "patch_files": {
+   "kedro/pipeline/pipeline.py": {
+    "added": 3,
+    "removed": 3,
+    "new": false
+   }
+  },
+  "empty_patch": false,
+  "grader": {
+   "import_or_collection_error": false,
+   "summary": "133 passed in 0.34s",
+   "failed_tests": 0
+  },
+  "source_edits_before_submit": 1,
+  "failed_edits": 0,
+  "last_command": {
+   "class": "test",
+   "failed": true,
+   "exit_code": 4,
+   "after_last_edit": true,
+   "immediately_before_submit": true,
+   "text": "pytest tests/pipeline/test_pipeline_namespaces.py"
+  },
+  "test_after_last_edit": true,
+  "last_test_after_edit_failed": true,
+  "source_overwrites": [],
+  "d13_status": "passed",
+  "d13_source_files": [
+   "kedro/pipeline/pipeline.py"
+  ],
+  "same_files_as_d13": [
+   "kedro/pipeline/pipeline.py"
+  ]
+ },
+ {
+  "task": "kedro_viz_2786",
+  "status": "passed",
+  "calls": 5,
+  "wall": 88.0,
+  "patch_files": {
+   "package/kedro_viz/integrations/kedro/hooks_utils.py": {
+    "added": 1,
+    "removed": 4,
+    "new": false
+   }
+  },
+  "empty_patch": false,
+  "grader": {
+   "import_or_collection_error": false,
+   "summary": "23 passed, 3 warnings in 1.26s",
+   "failed_tests": 0
+  },
+  "source_edits_before_submit": 1,
+  "failed_edits": 0,
+  "last_command": {
+   "class": "test",
+   "failed": true,
+   "exit_code": 4,
+   "after_last_edit": true,
+   "immediately_before_submit": true,
+   "text": "pytest package/tests/test_integrations/test_hooks_utils.py"
+  },
+  "test_after_last_edit": true,
+  "last_test_after_edit_failed": true,
+  "source_overwrites": [],
+  "d13_status": "passed",
+  "d13_source_files": [
+   "package/kedro_viz/integrations/kedro/hooks_utils.py"
+  ],
+  "same_files_as_d13": [
+   "package/kedro_viz/integrations/kedro/hooks_utils.py"
+  ]
+ },
+ {
+  "task": "nox_1188",
+  "status": "passed",
+  "calls": 16,
+  "wall": 72.2,
+  "patch_files": {
+   "nox/sessions.py": {
+    "added": 2,
+    "removed": 1,
+    "new": false
+   }
+  },
+  "empty_patch": false,
+  "grader": {
+   "import_or_collection_error": false,
+   "summary": "176 passed, 1 skipped in 3.74s",
+   "failed_tests": 0
+  },
+  "source_edits_before_submit": 1,
+  "failed_edits": 0,
+  "last_command": {
+   "class": "test",
+   "failed": true,
+   "exit_code": 5,
+   "after_last_edit": true,
+   "immediately_before_submit": true,
+   "text": "pytest nox/"
+  },
+  "test_after_last_edit": true,
+  "last_test_after_edit_failed": true,
+  "source_overwrites": [],
+  "d13_status": "passed",
+  "d13_source_files": [
+   "nox/sessions.py"
+  ],
+  "same_files_as_d13": [
+   "nox/sessions.py"
+  ]
+ },
+ {
+  "task": "pdm_3902",
+  "status": "passed",
+  "calls": 6,
+  "wall": 55.4,
+  "patch_files": {
+   "src/pdm/models/markers.py": {
+    "added": 7,
+    "removed": 0,
+    "new": false
+   }
+  },
+  "empty_patch": false,
+  "grader": {
+   "import_or_collection_error": false,
+   "summary": "21 passed in 0.06s",
+   "failed_tests": 0
+  },
+  "source_edits_before_submit": 1,
+  "failed_edits": 0,
+  "last_command": {
+   "class": "test",
+   "failed": true,
+   "exit_code": 4,
+   "after_last_edit": true,
+   "immediately_before_submit": true,
+   "text": "pytest tests/models/test_marker.py"
+  },
+  "test_after_last_edit": true,
+  "last_test_after_edit_failed": true,
+  "source_overwrites": [],
+  "d13_status": "passed",
+  "d13_source_files": [
+   "src/pdm/models/markers.py"
+  ],
+  "same_files_as_d13": [
+   "src/pdm/models/markers.py"
+  ]
+ },
+ {
+  "task": "pint_2434",
+  "status": "test_failed",
+  "calls": 9,
+  "wall": 76.0,
+  "patch_files": {
+   "pint/facets/numpy/quantity.py": {
+    "added": 7,
+    "removed": 0,
+    "new": false
+   }
+  },
+  "empty_patch": false,
+  "grader": {
+   "import_or_collection_error": false,
+   "summary": "1 failed, 183 passed, 6 skipped, 1 xfailed, 13 subtests passed in 1.16s",
+   "failed_tests": 1
+  },
+  "source_edits_before_submit": 1,
+  "failed_edits": 0,
+  "last_command": {
+   "class": "test",
+   "failed": true,
+   "exit_code": 4,
+   "after_last_edit": true,
+   "immediately_before_submit": true,
+   "text": "pytest pint/testsuite/test_numpy.py"
+  },
+  "test_after_last_edit": true,
+  "last_test_after_edit_failed": true,
+  "source_overwrites": [],
+  "d13_status": "passed",
+  "d13_source_files": [
+   "pint/facets/numpy/numpy_func.py"
+  ],
+  "same_files_as_d13": []
+ },
+ {
+  "task": "plotnine_1129",
+  "status": "passed",
+  "calls": 4,
+  "wall": 59.5,
+  "patch_files": {
+   "plotnine/stats/stat_summary_bin.py": {
+    "added": 4,
+    "removed": 2,
+    "new": false
+   }
+  },
+  "empty_patch": false,
+  "grader": {
+   "import_or_collection_error": false,
+   "summary": "4 passed in 0.91s",
+   "failed_tests": 0
+  },
+  "source_edits_before_submit": 2,
+  "failed_edits": 0,
+  "last_command": {
+   "class": "search",
+   "failed": false,
+   "exit_code": 0,
+   "after_last_edit": false,
+   "immediately_before_submit": false,
+   "text": "grep -r \"stat_summary_bin\" plotnine/"
+  },
+  "test_after_last_edit": false,
+  "last_test_after_edit_failed": false,
+  "source_overwrites": [],
+  "d13_status": "passed",
+  "d13_source_files": [
+   "plotnine/stats/stat_summary_bin.py"
+  ],
+  "same_files_as_d13": [
+   "plotnine/stats/stat_summary_bin.py"
+  ]
+ },
+ {
+  "task": "polars_29401",
+  "status": "test_failed",
+  "calls": 8,
+  "wall": 80.8,
+  "patch_files": {
+   "py-polars/src/polars/_utils/various.py": {
+    "added": 6,
+    "removed": 1,
+    "new": false
+   }
+  },
+  "empty_patch": false,
+  "grader": {
+   "import_or_collection_error": false,
+   "summary": "1 failed, 3 passed in 0.08s",
+   "failed_tests": 1
+  },
+  "source_edits_before_submit": 1,
+  "failed_edits": 0,
+  "last_command": {
+   "class": "python",
+   "failed": true,
+   "exit_code": 1,
+   "after_last_edit": true,
+   "immediately_before_submit": true,
+   "text": "python3 -c \"from polars._utils.various import parse_version; \\n\\nassert parse_version(\\\"1.2.3rc1\\\") == (1, 2, 3) and parse_version(\\\"1.2.3rc1\\\") != (1, 2, 31), 'Test 1 failed: 1.2.3rc1'\\nassert parse_version(\\\"2.0.0rc2\\\") == (2, 0, 0) and parse_version(\\\"2.0.0rc2\\\") != (2, 0, 2), 'Test 2 failed: 2.0"
+  },
+  "test_after_last_edit": false,
+  "last_test_after_edit_failed": false,
+  "source_overwrites": [],
+  "d13_status": "passed",
+  "d13_source_files": [
+   "py-polars/src/polars/_utils/various.py"
+  ],
+  "same_files_as_d13": [
+   "py-polars/src/polars/_utils/various.py"
+  ]
+ },
+ {
+  "task": "py_shiny_2505",
+  "status": "test_failed",
+  "calls": 13,
+  "wall": 123.0,
+  "patch_files": {},
+  "empty_patch": true,
+  "grader": {
+   "import_or_collection_error": false,
+   "summary": "3 failed, 1 passed in 1.72s",
+   "failed_tests": 3
+  },
+  "source_edits_before_submit": 0,
+  "failed_edits": 2,
+  "last_command": {
+   "class": "search",
+   "failed": false,
+   "exit_code": 0,
+   "after_last_edit": false,
+   "immediately_before_submit": false,
+   "text": "grep -A 5 \"def to_float\" shiny/plotutils.py"
+  },
+  "test_after_last_edit": false,
+  "last_test_after_edit_failed": false,
+  "source_overwrites": [],
+  "d13_status": "passed",
+  "d13_source_files": [
+   "shiny/plotutils.py"
+  ],
+  "same_files_as_d13": []
+ },
+ {
+  "task": "pyjanitor_1739",
+  "status": "test_failed",
+  "calls": 7,
+  "wall": 99.8,
+  "patch_files": {
+   "janitor/polars/row_to_names.py": {
+    "added": 9,
+    "removed": 4,
+    "new": false
+   }
+  },
+  "empty_patch": false,
+  "grader": {
+   "import_or_collection_error": false,
+   "summary": "1 failed, 27 passed in 1.14s",
+   "failed_tests": 1
+  },
+  "source_edits_before_submit": 1,
+  "failed_edits": 0,
+  "last_command": {
+   "class": "test",
+   "failed": true,
+   "exit_code": 4,
+   "after_last_edit": true,
+   "immediately_before_submit": true,
+   "text": "pytest tests/polars/functions/test_row_to_names_polars.py"
+  },
+  "test_after_last_edit": true,
+  "last_test_after_edit_failed": true,
+  "source_overwrites": [],
+  "d13_status": "passed",
+  "d13_source_files": [
+   "janitor/functions/row_to_names.py",
+   "janitor/polars/row_to_names.py"
+  ],
+  "same_files_as_d13": [
+   "janitor/polars/row_to_names.py"
+  ]
+ },
+ {
+  "task": "tox_4094",
+  "status": "test_failed",
+  "calls": 6,
+  "wall": 51.3,
+  "patch_files": {
+   "src/tox/config/set_env.py": {
+    "added": 18,
+    "removed": 1,
+    "new": false
+   }
+  },
+  "empty_patch": false,
+  "grader": {
+   "import_or_collection_error": false,
+   "summary": "1 failed, 52 passed in 3.08s",
+   "failed_tests": 1
+  },
+  "source_edits_before_submit": 1,
+  "failed_edits": 0,
+  "last_command": {
+   "class": "test",
+   "failed": true,
+   "exit_code": 4,
+   "after_last_edit": true,
+   "immediately_before_submit": true,
+   "text": "pytest tests/config/test_set_env.py"
+  },
+  "test_after_last_edit": true,
+  "last_test_after_edit_failed": true,
+  "source_overwrites": [],
+  "d13_status": "not_verified",
+  "d13_source_files": [
+   "src/tox/config/set_env.py"
+  ],
+  "same_files_as_d13": [
+   "src/tox/config/set_env.py"
+  ]
+ },
+ {
+  "task": "feast_6860",
+  "status": "passed",
+  "calls": 7,
+  "wall": 107.7,
+  "patch_files": {
+   "sdk/python/feast/online_response.py": {
+    "added": 12,
+    "removed": 5,
+    "new": false
+   }
+  },
+  "empty_patch": false,
+  "grader": {
+   "import_or_collection_error": false,
+   "summary": "2 passed, 3 warnings in 0.05s",
+   "failed_tests": 0
+  },
+  "source_edits_before_submit": 1,
+  "failed_edits": 0,
+  "last_command": {
+   "class": "test",
+   "failed": true,
+   "exit_code": 4,
+   "after_last_edit": true,
+   "immediately_before_submit": true,
+   "text": "pytest sdk/python/tests"
+  },
+  "test_after_last_edit": true,
+  "last_test_after_edit_failed": true,
+  "source_overwrites": [],
+  "d13_status": "test_failed",
+  "d13_source_files": [
+   "sdk/python/feast/online_response.py"
+  ],
+  "same_files_as_d13": [
+   "sdk/python/feast/online_response.py"
+  ]
+ },
+ {
+  "task": "filesystem_spec_2170",
+  "status": "passed",
+  "calls": 3,
+  "wall": 58.9,
+  "patch_files": {
+   "fsspec/utils.py": {
+    "added": 5,
+    "removed": 1,
+    "new": false
+   }
+  },
+  "empty_patch": false,
+  "grader": {
+   "import_or_collection_error": false,
+   "summary": "109 passed in 0.48s",
+   "failed_tests": 0
+  },
+  "source_edits_before_submit": 1,
+  "failed_edits": 0,
+  "last_command": {
+   "class": "test",
+   "failed": false,
+   "exit_code": 0,
+   "after_last_edit": true,
+   "immediately_before_submit": true,
+   "text": "pytest fsspec/tests/test_utils.py"
+  },
+  "test_after_last_edit": true,
+  "last_test_after_edit_failed": false,
+  "source_overwrites": [],
+  "d13_status": "passed",
+  "d13_source_files": [
+   "fsspec/utils.py"
+  ],
+  "same_files_as_d13": [
+   "fsspec/utils.py"
+  ]
+ },
+ {
+  "task": "great_tables_867",
+  "status": "test_failed",
+  "calls": 15,
+  "wall": 116.4,
+  "patch_files": {
+   "great_tables/_utils_nanoplots.py": {
+    "added": 7,
+    "removed": 0,
+    "new": false
+   }
+  },
+  "empty_patch": false,
+  "grader": {
+   "import_or_collection_error": false,
+   "summary": "1 failed, 329 passed, 2 xfailed in 1.57s",
+   "failed_tests": 1
+  },
+  "source_edits_before_submit": 1,
+  "failed_edits": 0,
+  "last_command": {
+   "class": "test",
+   "failed": true,
+   "exit_code": 4,
+   "after_last_edit": true,
+   "immediately_before_submit": true,
+   "text": "pytest tests/test__utils_nanoplots.py"
+  },
+  "test_after_last_edit": true,
+  "last_test_after_edit_failed": true,
+  "source_overwrites": [],
+  "d13_status": "passed",
+  "d13_source_files": [
+   "great_tables/_utils_nanoplots.py"
+  ],
+  "same_files_as_d13": [
+   "great_tables/_utils_nanoplots.py"
+  ]
+ },
+ {
+  "task": "iceberg_python_4005",
+  "status": "passed",
+  "calls": 7,
+  "wall": 93.3,
+  "patch_files": {
+   "pyiceberg/utils/config.py": {
+    "added": 3,
+    "removed": 2,
+    "new": false
+   }
+  },
+  "empty_patch": false,
+  "grader": {
+   "import_or_collection_error": false,
+   "summary": "20 passed in 0.08s",
+   "failed_tests": 0
+  },
+  "source_edits_before_submit": 1,
+  "failed_edits": 0,
+  "last_command": {
+   "class": "test",
+   "failed": true,
+   "exit_code": 4,
+   "after_last_edit": true,
+   "immediately_before_submit": true,
+   "text": "pytest tests/utils/test_config.py"
+  },
+  "test_after_last_edit": true,
+  "last_test_after_edit_failed": true,
+  "source_overwrites": [],
+  "d13_status": "passed",
+  "d13_source_files": [
+   "pyiceberg/utils/config.py"
+  ],
+  "same_files_as_d13": [
+   "pyiceberg/utils/config.py"
+  ]
+ },
+ {
+  "task": "kedro_5791",
+  "status": "test_failed",
+  "calls": 12,
+  "wall": 197.0,
+  "patch_files": {
+   "kedro/framework/session/session.py": {
+    "added": 10,
+    "removed": 0,
+    "new": false
+   }
+  },
+  "empty_patch": false,
+  "grader": {
+   "import_or_collection_error": false,
+   "summary": "25 failed, 85 passed in 105.29s (0:01:45)",
+   "failed_tests": 25
+  },
+  "source_edits_before_submit": 1,
+  "failed_edits": 0,
+  "last_command": {
+   "class": "test",
+   "failed": true,
+   "exit_code": 4,
+   "after_last_edit": true,
+   "immediately_before_submit": true,
+   "text": "pytest tests/framework/session/test_session.py"
+  },
+  "test_after_last_edit": true,
+  "last_test_after_edit_failed": true,
+  "source_overwrites": [],
+  "d13_status": "passed",
+  "d13_source_files": [
+   "kedro/framework/session/service_session.py",
+   "kedro/framework/session/session.py"
+  ],
+  "same_files_as_d13": [
+   "kedro/framework/session/session.py"
+  ]
+ },
+ {
+  "task": "pint_2437",
+  "status": "test_failed",
+  "calls": 8,
+  "wall": 68.1,
+  "patch_files": {
+   "pint/facets/plain/definitions.py": {
+    "added": 10,
+    "removed": 1,
+    "new": false
+   }
+  },
+  "empty_patch": false,
+  "grader": {
+   "import_or_collection_error": true,
+   "summary": "4 failed, 4 passed in 0.16s",
+   "failed_tests": 4
+  },
+  "source_edits_before_submit": 1,
+  "failed_edits": 0,
+  "last_command": {
+   "class": "test",
+   "failed": true,
+   "exit_code": 4,
+   "after_last_edit": true,
+   "immediately_before_submit": true,
+   "text": "pytest pint/testsuite/test_definitions.py"
+  },
+  "test_after_last_edit": true,
+  "last_test_after_edit_failed": true,
+  "source_overwrites": [],
+  "d13_status": "passed",
+  "d13_source_files": [
+   "pint/facets/plain/definitions.py"
+  ],
+  "same_files_as_d13": [
+   "pint/facets/plain/definitions.py"
+  ]
+ },
+ {
+  "task": "py_shiny_2510",
+  "status": "test_failed",
+  "calls": 5,
+  "wall": 53.0,
+  "patch_files": {
+   "shiny/plotutils.py": {
+    "added": 1,
+    "removed": 1,
+    "new": false
+   }
+  },
+  "empty_patch": false,
+  "grader": {
+   "import_or_collection_error": false,
+   "summary": "1 failed, 2 passed in 1.71s",
+   "failed_tests": 1
+  },
+  "source_edits_before_submit": 1,
+  "failed_edits": 0,
+  "last_command": {
+   "class": "search",
+   "failed": false,
+   "exit_code": 0,
+   "after_last_edit": true,
+   "immediately_before_submit": true,
+   "text": "find tests -name \"*plotutils*\""
+  },
+  "test_after_last_edit": false,
+  "last_test_after_edit_failed": false,
+  "source_overwrites": [],
+  "d13_status": "passed",
+  "d13_source_files": [
+   "shiny/plotutils.py"
+  ],
+  "same_files_as_d13": [
+   "shiny/plotutils.py"
+  ]
+ },
+ {
+  "task": "pyjanitor_1741",
+  "status": "test_failed",
+  "calls": 12,
+  "wall": 86.5,
+  "patch_files": {
+   "janitor/polars/clean_names.py": {
+    "added": 1,
+    "removed": 1,
+    "new": false
+   }
+  },
+  "empty_patch": false,
+  "grader": {
+   "import_or_collection_error": false,
+   "summary": "4 failed, 5 passed in 0.99s",
+   "failed_tests": 4
+  },
+  "source_edits_before_submit": 1,
+  "failed_edits": 0,
+  "last_command": {
+   "class": "test",
+   "failed": true,
+   "exit_code": 4,
+   "after_last_edit": true,
+   "immediately_before_submit": true,
+   "text": "pytest tests/polars/functions/test_clean_names_polars.py"
+  },
+  "test_after_last_edit": true,
+  "last_test_after_edit_failed": true,
+  "source_overwrites": [],
+  "d13_status": "passed",
+  "d13_source_files": [
+   "janitor/polars/clean_names.py"
+  ],
+  "same_files_as_d13": [
+   "janitor/polars/clean_names.py"
+  ]
+ },
+ {
+  "task": "tox_4097",
+  "status": "test_failed",
+  "calls": 3,
+  "wall": 80.1,
+  "patch_files": {
+   "src/tox/tox_env/python/pip/pip_install.py": {
+    "added": 1,
+    "removed": 1,
+    "new": false
+   }
+  },
+  "empty_patch": false,
+  "grader": {
+   "import_or_collection_error": false,
+   "summary": "2 failed, 34 passed in 3.08s",
+   "failed_tests": 2
+  },
+  "source_edits_before_submit": 1,
+  "failed_edits": 0,
+  "last_command": {
+   "class": "test",
+   "failed": false,
+   "exit_code": 0,
+   "after_last_edit": false,
+   "immediately_before_submit": false,
+   "text": "ls -R src/tox"
+  },
+  "test_after_last_edit": false,
+  "last_test_after_edit_failed": false,
+  "source_overwrites": [],
+  "d13_status": "test_failed",
+  "d13_source_files": [],
+  "same_files_as_d13": []
+ },
+ {
+  "task": "feast_6874",
+  "status": "test_failed",
+  "calls": 5,
+  "wall": 143.4,
+  "patch_files": {
+   "sdk/python/feast/data_source.py": {
+    "added": 6,
+    "removed": 2,
+    "new": false
+   }
+  },
+  "empty_patch": false,
+  "grader": {
+   "import_or_collection_error": false,
+   "summary": "1 failed, 13 passed, 2 warnings in 0.12s",
+   "failed_tests": 1
+  },
+  "source_edits_before_submit": 1,
+  "failed_edits": 0,
+  "last_command": {
+   "class": "python",
+   "failed": true,
+   "exit_code": 1,
+   "after_last_edit": true,
+   "immediately_before_submit": true,
+   "text": "python3 -c \"\nfrom datetime import timedelta\nfrom sdk.python.feast.data_source import KafkaOptions\nfrom sdk.python.feast.data_format import ProtoFormat\nfrom sdk.python.feast.protos.feast.core.DataSource_pb2 import KafkaOptions as KafkaOptionsProto\n\n# 1. Test case: timedelta(0)\ndelay_zero = timedelta("
+  },
+  "test_after_last_edit": false,
+  "last_test_after_edit_failed": false,
+  "source_overwrites": [],
+  "d13_status": "passed",
+  "d13_source_files": [
+   "sdk/python/feast/data_source.py"
+  ],
+  "same_files_as_d13": [
+   "sdk/python/feast/data_source.py"
+  ]
+ },
+ {
+  "task": "filesystem_spec_2182",
+  "status": "test_failed",
+  "calls": 6,
+  "wall": 81.4,
+  "patch_files": {
+   "fsspec/implementations/cached.py": {
+    "added": 2,
+    "removed": 2,
+    "new": false
+   }
+  },
+  "empty_patch": false,
+  "grader": {
+   "import_or_collection_error": false,
+   "summary": "3 failed, 133 passed in 18.50s",
+   "failed_tests": 3
+  },
+  "source_edits_before_submit": 1,
+  "failed_edits": 0,
+  "last_command": {
+   "class": "test",
+   "failed": true,
+   "exit_code": 1,
+   "after_last_edit": true,
+   "immediately_before_submit": true,
+   "text": "pytest fsspec/implementations/tests/test_cached.py"
+  },
+  "test_after_last_edit": true,
+  "last_test_after_edit_failed": true,
+  "source_overwrites": [],
+  "d13_status": "passed",
+  "d13_source_files": [
+   "fsspec/implementations/cached.py"
+  ],
+  "same_files_as_d13": [
+   "fsspec/implementations/cached.py"
+  ]
+ },
+ {
+  "task": "great_tables_869",
+  "status": "test_failed",
+  "calls": 16,
+  "wall": 110.4,
+  "patch_files": {
+   "great_tables/_formats.py": {
+    "added": 1,
+    "removed": 1,
+    "new": false
+   }
+  },
+  "empty_patch": false,
+  "grader": {
+   "import_or_collection_error": false,
+   "summary": "3 failed, 472 passed in 4.05s",
+   "failed_tests": 3
+  },
+  "source_edits_before_submit": 1,
+  "failed_edits": 1,
+  "last_command": {
+   "class": "test",
+   "failed": true,
+   "exit_code": 4,
+   "after_last_edit": true,
+   "immediately_before_submit": true,
+   "text": "pytest tests/test_formats.py -k test_fmt_date"
+  },
+  "test_after_last_edit": true,
+  "last_test_after_edit_failed": true,
+  "source_overwrites": [],
+  "d13_status": "passed",
+  "d13_source_files": [
+   "great_tables/_formats.py"
+  ],
+  "same_files_as_d13": [
+   "great_tables/_formats.py"
+  ]
+ },
+ {
+  "task": "kedro_5792",
+  "status": "test_failed",
+  "calls": 15,
+  "wall": 103.0,
+  "patch_files": {
+   "kedro/io/data_catalog.py": {
+    "added": 7,
+    "removed": 0,
+    "new": false
+   }
+  },
+  "empty_patch": false,
+  "grader": {
+   "import_or_collection_error": false,
+   "summary": "1 failed, 97 passed in 1.05s",
+   "failed_tests": 1
+  },
+  "source_edits_before_submit": 1,
+  "failed_edits": 2,
+  "last_command": {
+   "class": "test",
+   "failed": true,
+   "exit_code": 4,
+   "after_last_edit": true,
+   "immediately_before_submit": true,
+   "text": "pytest tests/io/test_data_catalog.py"
+  },
+  "test_after_last_edit": true,
+  "last_test_after_edit_failed": true,
+  "source_overwrites": [],
+  "d13_status": "passed",
+  "d13_source_files": [
+   "kedro/io/data_catalog.py"
+  ],
+  "same_files_as_d13": [
+   "kedro/io/data_catalog.py"
+  ]
+ },
+ {
+  "task": "tox_4109",
+  "status": "test_failed",
+  "calls": 7,
+  "wall": 105.8,
+  "patch_files": {
+   "src/tox/session/cmd/man.py": {
+    "added": 31,
+    "removed": 17,
+    "new": false
+   }
+  },
+  "empty_patch": false,
+  "grader": {
+   "import_or_collection_error": false,
+   "summary": "2 failed, 22 passed, 2 skipped in 15.77s",
+   "failed_tests": 2
+  },
+  "source_edits_before_submit": 1,
+  "failed_edits": 1,
+  "last_command": {
+   "class": "test",
+   "failed": true,
+   "exit_code": 4,
+   "after_last_edit": true,
+   "immediately_before_submit": true,
+   "text": "pytest tests/docs/test_manpage.py"
+  },
+  "test_after_last_edit": true,
+  "last_test_after_edit_failed": true,
+  "source_overwrites": [],
+  "d13_status": "passed",
+  "d13_source_files": [
+   "src/tox/session/cmd/man.py"
+  ],
+  "same_files_as_d13": [
+   "src/tox/session/cmd/man.py"
+  ]
+ },
+ {
+  "task": "filesystem_spec_2183",
+  "status": "passed",
+  "calls": 15,
+  "wall": 77.5,
+  "patch_files": {
+   "fsspec/caching.py": {
+    "added": 1,
+    "removed": 1,
+    "new": false
+   }
+  },
+  "empty_patch": false,
+  "grader": {
+   "import_or_collection_error": false,
+   "summary": "181 passed in 1.06s",
+   "failed_tests": 0
+  },
+  "source_edits_before_submit": 1,
+  "failed_edits": 0,
+  "last_command": {
+   "class": "search",
+   "failed": true,
+   "exit_code": 1,
+   "after_last_edit": true,
+   "immediately_before_submit": true,
+   "text": "find tests -name \"*BytesCache*.py\""
+  },
+  "test_after_last_edit": false,
+  "last_test_after_edit_failed": false,
+  "source_overwrites": [],
+  "d13_status": "passed",
+  "d13_source_files": [
+   "fsspec/caching.py"
+  ],
+  "same_files_as_d13": [
+   "fsspec/caching.py"
+  ]
+ },
+ {
+  "task": "great_tables_872",
+  "status": "not_verified",
+  "calls": 12,
+  "wall": 112.9,
+  "patch_files": {
+   "great_tables/_text.py": {
+    "added": 20,
+    "removed": 150,
+    "new": false
+   }
+  },
+  "empty_patch": false,
+  "grader": {
+   "import_or_collection_error": true,
+   "summary": null,
+   "failed_tests": null
+  },
+  "source_edits_before_submit": 1,
+  "failed_edits": 3,
+  "last_command": {
+   "class": "python",
+   "failed": true,
+   "exit_code": 1,
+   "after_last_edit": true,
+   "immediately_before_submit": false,
+   "text": "python3 -c \"import polars as pl; from great_tables import GT; print(GT(pl.DataFrame({'path': [r'C:\\\\Users\\\\me']})).as_latex())\""
+  },
+  "test_after_last_edit": false,
+  "last_test_after_edit_failed": false,
+  "source_overwrites": [
+   "great_tables/_text.py"
+  ],
+  "d13_status": "passed",
+  "d13_source_files": [
+   "great_tables/_text.py"
+  ],
+  "same_files_as_d13": [
+   "great_tables/_text.py"
+  ]
+ },
+ {
+  "task": "kedro_5793",
+  "status": "test_failed",
+  "calls": 6,
+  "wall": 162.6,
+  "patch_files": {},
+  "empty_patch": true,
+  "grader": {
+   "import_or_collection_error": false,
+   "summary": "2 failed, 32 passed in 0.19s",
+   "failed_tests": 2
+  },
+  "source_edits_before_submit": 0,
+  "failed_edits": 3,
+  "last_command": {
+   "class": "search",
+   "failed": false,
+   "exit_code": 0,
+   "after_last_edit": false,
+   "immediately_before_submit": false,
+   "text": "grep -r \"_build_dataset_to_arg_mapping\" kedro/validation/type_extractor.py"
+  },
+  "test_after_last_edit": false,
+  "last_test_after_edit_failed": false,
+  "source_overwrites": [],
+  "d13_status": "passed",
+  "d13_source_files": [
+   "kedro/validation/type_extractor.py"
+  ],
+  "same_files_as_d13": []
+ },
+ {
+  "task": "filesystem_spec_2191",
+  "status": "passed",
+  "calls": 7,
+  "wall": 89.0,
+  "patch_files": {
+   "fsspec/caching.py": {
+    "added": 11,
+    "removed": 0,
+    "new": false
+   }
+  },
+  "empty_patch": false,
+  "grader": {
+   "import_or_collection_error": false,
+   "summary": "183 passed in 1.07s",
+   "failed_tests": 0
+  },
+  "source_edits_before_submit": 1,
+  "failed_edits": 0,
+  "last_command": {
+   "class": "search",
+   "failed": false,
+   "exit_code": 0,
+   "after_last_edit": false,
+   "immediately_before_submit": false,
+   "text": "git grep -n \"KnownPartsOfAFile\" fsspec/caching.py"
+  },
+  "test_after_last_edit": false,
+  "last_test_after_edit_failed": false,
+  "source_overwrites": [],
+  "d13_status": "passed",
+  "d13_source_files": [
+   "fsspec/caching.py"
+  ],
+  "same_files_as_d13": [
+   "fsspec/caching.py"
+  ]
+ },
+ {
+  "task": "great_tables_873",
+  "status": "test_failed",
+  "calls": 13,
+  "wall": 108.3,
+  "patch_files": {
+   "great_tables/_utils.py": {
+    "added": 18,
+    "removed": 4,
+    "new": false
+   }
+  },
+  "empty_patch": false,
+  "grader": {
+   "import_or_collection_error": false,
+   "summary": "1 failed, 56 passed in 0.44s",
+   "failed_tests": 1
+  },
+  "source_edits_before_submit": 1,
+  "failed_edits": 0,
+  "last_command": {
+   "class": "test",
+   "failed": true,
+   "exit_code": 4,
+   "after_last_edit": true,
+   "immediately_before_submit": true,
+   "text": "pytest tests/test_options.py"
+  },
+  "test_after_last_edit": true,
+  "last_test_after_edit_failed": true,
+  "source_overwrites": [],
+  "d13_status": "passed",
+  "d13_source_files": [
+   "great_tables/_utils.py"
+  ],
+  "same_files_as_d13": [
+   "great_tables/_utils.py"
+  ]
+ },
+ {
+  "task": "filesystem_spec_2216",
+  "status": "passed",
+  "calls": 5,
+  "wall": 64.9,
+  "patch_files": {
+   "fsspec/core.py": {
+    "added": 2,
+    "removed": 3,
+    "new": false
+   }
+  },
+  "empty_patch": false,
+  "grader": {
+   "import_or_collection_error": false,
+   "summary": "70 passed in 5.71s",
+   "failed_tests": 0
+  },
+  "source_edits_before_submit": 2,
+  "failed_edits": 0,
+  "last_command": {
+   "class": "search",
+   "failed": false,
+   "exit_code": 0,
+   "after_last_edit": false,
+   "immediately_before_submit": false,
+   "text": "grep -n \"get_fs_token_paths\" fsspec/core.py"
+  },
+  "test_after_last_edit": false,
+  "last_test_after_edit_failed": false,
+  "source_overwrites": [],
+  "d13_status": "passed",
+  "d13_source_files": [
+   "fsspec/core.py"
+  ],
+  "same_files_as_d13": [
+   "fsspec/core.py"
+  ]
+ },
+ {
+  "task": "great_tables_874",
+  "status": "test_failed",
+  "calls": 14,
+  "wall": 104.4,
+  "patch_files": {
+   "great_tables/_formats_vals.py": {
+    "added": 2,
+    "removed": 0,
+    "new": false
+   }
+  },
+  "empty_patch": false,
+  "grader": {
+   "import_or_collection_error": false,
+   "summary": "2 failed, 475 passed in 4.05s",
+   "failed_tests": 2
+  },
+  "source_edits_before_submit": 1,
+  "failed_edits": 0,
+  "last_command": {
+   "class": "test",
+   "failed": true,
+   "exit_code": 4,
+   "after_last_edit": true,
+   "immediately_before_submit": true,
+   "text": "pytest tests/test_fmt_number_si.py"
+  },
+  "test_after_last_edit": true,
+  "last_test_after_edit_failed": true,
+  "source_overwrites": [],
+  "d13_status": "passed",
+  "d13_source_files": [
+   "great_tables/_formats.py"
+  ],
+  "same_files_as_d13": []
+ },
+ {
+  "task": "filesystem_spec_2218",
+  "status": "passed",
+  "calls": 4,
+  "wall": 40.7,
+  "patch_files": {
+   "fsspec/implementations/local.py": {
+    "added": 1,
+    "removed": 1,
+    "new": false
+   }
+  },
+  "empty_patch": false,
+  "grader": {
+   "import_or_collection_error": false,
+   "summary": "152 passed, 17 skipped in 1.59s",
+   "failed_tests": 0
+  },
+  "source_edits_before_submit": 1,
+  "failed_edits": 0,
+  "last_command": {
+   "class": "test",
+   "failed": false,
+   "exit_code": 0,
+   "after_last_edit": true,
+   "immediately_before_submit": true,
+   "text": "pytest fsspec/tests/test_file.py"
+  },
+  "test_after_last_edit": true,
+  "last_test_after_edit_failed": false,
+  "source_overwrites": [],
+  "d13_status": "passed",
+  "d13_source_files": [
+   "fsspec/implementations/local.py"
+  ],
+  "same_files_as_d13": [
+   "fsspec/implementations/local.py"
+  ]
+ },
+ {
+  "task": "great_tables_876",
+  "status": "passed",
+  "calls": 9,
+  "wall": 82.4,
+  "patch_files": {
+   "great_tables/_utils.py": {
+    "added": 1,
+    "removed": 1,
+    "new": false
+   }
+  },
+  "empty_patch": false,
+  "grader": {
+   "import_or_collection_error": false,
+   "summary": "66 passed in 0.31s",
+   "failed_tests": 0
+  },
+  "source_edits_before_submit": 1,
+  "failed_edits": 0,
+  "last_command": {
+   "class": "search",
+   "failed": false,
+   "exit_code": 0,
+   "after_last_edit": true,
+   "immediately_before_submit": true,
+   "text": "find tests -name \"*fmt_image*.py\""
+  },
+  "test_after_last_edit": false,
+  "last_test_after_edit_failed": false,
+  "source_overwrites": [],
+  "d13_status": "passed",
+  "d13_source_files": [
+   "great_tables/_utils.py"
+  ],
+  "same_files_as_d13": [
+   "great_tables/_utils.py"
+  ]
+ },
+ {
+  "task": "great_tables_879",
+  "status": "test_failed",
+  "calls": 14,
+  "wall": 139.3,
+  "patch_files": {
+   "great_tables/_helpers.py": {
+    "added": 18,
+    "removed": 0,
+    "new": false
+   },
+   "great_tables/_options.py": {
+    "added": 4,
+    "removed": 10,
+    "new": false
+   }
+  },
+  "empty_patch": false,
+  "grader": {
+   "import_or_collection_error": false,
+   "summary": "9 failed, 106 passed in 2.07s",
+   "failed_tests": 9
+  },
+  "source_edits_before_submit": 3,
+  "failed_edits": 2,
+  "last_command": {
+   "class": "search",
+   "failed": false,
+   "exit_code": 0,
+   "after_last_edit": false,
+   "immediately_before_submit": false,
+   "text": "grep -n \"def opt_horizontal_padding\" great_tables/_options.py"
+  },
+  "test_after_last_edit": false,
+  "last_test_after_edit_failed": false,
+  "source_overwrites": [],
+  "d13_status": "passed",
+  "d13_source_files": [
+   "great_tables/_helpers.py",
+   "great_tables/_options.py"
+  ],
+  "same_files_as_d13": [
+   "great_tables/_helpers.py",
+   "great_tables/_options.py"
+  ]
+ },
+ {
+  "task": "great_tables_880",
+  "status": "test_failed",
+  "calls": 17,
+  "wall": 136.9,
+  "patch_files": {
+   "great_tables/_formats.py": {
+    "added": 17,
+    "removed": 1,
+    "new": false
+   }
+  },
+  "empty_patch": false,
+  "grader": {
+   "import_or_collection_error": false,
+   "summary": "9 failed, 102 passed in 0.98s",
+   "failed_tests": 9
+  },
+  "source_edits_before_submit": 1,
+  "failed_edits": 2,
+  "last_command": {
+   "class": "search",
+   "failed": false,
+   "exit_code": 0,
+   "after_last_edit": false,
+   "immediately_before_submit": false,
+   "text": "git grep -n \"str\" great_tables/ | head -n 20"
+  },
+  "test_after_last_edit": false,
+  "last_test_after_edit_failed": false,
+  "source_overwrites": [],
+  "d13_status": "test_failed",
+  "d13_source_files": [],
+  "same_files_as_d13": []
+ },
+ {
+  "task": "great_tables_889",
+  "status": "test_failed",
+  "calls": 12,
+  "wall": 181.3,
+  "patch_files": {},
+  "empty_patch": true,
+  "grader": {
+   "import_or_collection_error": false,
+   "summary": "2 failed, 330 passed, 1 xfailed in 1.62s",
+   "failed_tests": 2
+  },
+  "source_edits_before_submit": 0,
+  "failed_edits": 4,
+  "last_command": {
+   "class": "test",
+   "failed": true,
+   "exit_code": 4,
+   "after_last_edit": false,
+   "immediately_before_submit": true,
+   "text": "pytest great_tables/tests/test_nanoplots.py -k _generate_nanoplot"
+  },
+  "test_after_last_edit": false,
+  "last_test_after_edit_failed": false,
+  "source_overwrites": [],
+  "d13_status": "test_failed",
+  "d13_source_files": [
+   "great_tables/_utils_nanoplots.py"
+  ],
+  "same_files_as_d13": []
+ },
+ {
+  "task": "great_tables_893",
+  "status": "passed",
+  "calls": 11,
+  "wall": 86.5,
+  "patch_files": {
+   "great_tables/_helpers.py": {
+    "added": 3,
+    "removed": 3,
+    "new": false
+   }
+  },
+  "empty_patch": false,
+  "grader": {
+   "import_or_collection_error": false,
+   "summary": "333 passed, 1 xfailed in 1.53s",
+   "failed_tests": 0
+  },
+  "source_edits_before_submit": 3,
+  "failed_edits": 0,
+  "last_command": {
+   "class": "search",
+   "failed": false,
+   "exit_code": 0,
+   "after_last_edit": true,
+   "immediately_before_submit": false,
+   "text": "ls -R tests/ | grep -E 'test|nanoplot'"
+  },
+  "test_after_last_edit": false,
+  "last_test_after_edit_failed": false,
+  "source_overwrites": [],
+  "d13_status": "passed",
+  "d13_source_files": [
+   "great_tables/_helpers.py"
+  ],
+  "same_files_as_d13": [
+   "great_tables/_helpers.py"
+  ]
+ },
+ {
+  "task": "great_tables_895",
+  "status": "not_verified",
+  "calls": 18,
+  "wall": 132.3,
+  "patch_files": {
+   "great_tables/_formats.py": {
+    "added": 13,
+    "removed": 8463,
+    "new": false
+   }
+  },
+  "empty_patch": false,
+  "grader": {
+   "import_or_collection_error": true,
+   "summary": null,
+   "failed_tests": null
+  },
+  "source_edits_before_submit": 1,
+  "failed_edits": 3,
+  "last_command": {
+   "class": "test",
+   "failed": true,
+   "exit_code": 4,
+   "after_last_edit": true,
+   "immediately_before_submit": true,
+   "text": "pytest tests/test_formats_vals.py"
+  },
+  "test_after_last_edit": true,
+  "last_test_after_edit_failed": true,
+  "source_overwrites": [
+   "great_tables/_formats.py"
+  ],
+  "d13_status": "passed",
+  "d13_source_files": [
+   "great_tables/_formats.py"
+  ],
+  "same_files_as_d13": [
+   "great_tables/_formats.py"
+  ]
+ }
+]

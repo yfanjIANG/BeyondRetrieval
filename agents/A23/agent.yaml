@@ -1,0 +1,6 @@
+name: swe_loop
+agent_class: LoopAgent
+max_iterations: 3
+sub_agents:
+  - config_path: fixer.yaml
+  - config_path: reviewer.yaml

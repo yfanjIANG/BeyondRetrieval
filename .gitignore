@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv*/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+uv.lock
+
+# OS and editor files
+.DS_Store
+.idea/
+.vscode/
+
+# Credentials
+kaggle.json
+.env
+.env.*
+
+# Inputs that are not redistributed here (see README): competition data and full run outputs
+/data/
+runs/*/bundle/
+runs/*/*.zip
+
+# Figures the run-level analyses write next to their summaries
+runs/**/figures/
+
+# Large raw AB trajectories and telemetry (keep summary reports only)
+runs/*/*_trajectories.jsonl
+runs/*/*_telemetry.jsonl
+
+# Local experiments and credentials
+/artifacts/
+*.egg-info/
+.coverage
+api_key.txt
+*.pem
+*.key
+/posttraining/configs/*_tasks.json

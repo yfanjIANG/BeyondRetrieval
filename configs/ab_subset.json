@@ -1,0 +1,415 @@
+{
+  "name": "ab_subset_v1",
+  "source_split": "priority47",
+  "selection_rule": "Deterministic, zero-cherry-pick filter: keep all tasks from the frozen Priority-47 slice (31 D27 0<p<1 train_discriminative + 16 heldout tasks in posttraining/configs/r02.json) that pass both Gold Check (reference patch + test_patch -> pytest exit 0) and Null Check (clean base_commit + test_patch -> pytest exit 1) within 45s in local offline .venv-adk, preserving sorted instance_id order.",
+  "python_executable": ".venv-adk/bin/python3",
+  "python_version": "3.12.13",
+  "timeout_seconds": 45.0,
+  "total_tasks": 32,
+  "repo_counts": {
+    "Textualize/rich": 16,
+    "encode/httpx": 1,
+    "fastapi/fastapi": 12,
+    "psf/requests": 3
+  },
+  "split_counts": {
+    "heldout": 11,
+    "train_discriminative": 21
+  },
+  "instance_ids": [
+    "fastapi_11194",
+    "fastapi_13537",
+    "fastapi_14372",
+    "fastapi_14458",
+    "fastapi_14463",
+    "fastapi_14616",
+    "fastapi_14786",
+    "fastapi_14794",
+    "fastapi_14873",
+    "fastapi_5624",
+    "fastapi_9425",
+    "fastapi_9753",
+    "httpx_3672",
+    "requests_6644",
+    "requests_7205",
+    "requests_7427",
+    "rich_2725",
+    "rich_3006",
+    "rich_3063",
+    "rich_3067",
+    "rich_3454",
+    "rich_3521",
+    "rich_3718",
+    "rich_3777",
+    "rich_3882",
+    "rich_3894",
+    "rich_3938",
+    "rich_3942",
+    "rich_3944",
+    "rich_4075",
+    "rich_4076",
+    "rich_4077"
+  ],
+  "train_discriminative_ids": [
+    "fastapi_11194",
+    "fastapi_13537",
+    "fastapi_14372",
+    "fastapi_14458",
+    "fastapi_14463",
+    "fastapi_14616",
+    "fastapi_14794",
+    "fastapi_5624",
+    "fastapi_9753",
+    "requests_6644",
+    "requests_7205",
+    "requests_7427",
+    "rich_3006",
+    "rich_3067",
+    "rich_3454",
+    "rich_3521",
+    "rich_3718",
+    "rich_3777",
+    "rich_3894",
+    "rich_3944",
+    "rich_4076"
+  ],
+  "heldout_ids": [
+    "fastapi_14786",
+    "fastapi_14873",
+    "fastapi_9425",
+    "httpx_3672",
+    "rich_2725",
+    "rich_3063",
+    "rich_3882",
+    "rich_3938",
+    "rich_3942",
+    "rich_4075",
+    "rich_4077"
+  ],
+  "tasks": [
+    {
+      "instance_id": "fastapi_11194",
+      "repo": "fastapi/fastapi",
+      "base_commit": "a7f2dbe976bf72703376f0cd04487bfc4a849f83",
+      "split_tag": "train_discriminative",
+      "d27_base_pass_rate": 0.75,
+      "test_files": [
+        "tests/test_file_and_form_order_issue_9116.py"
+      ]
+    },
+    {
+      "instance_id": "fastapi_13537",
+      "repo": "fastapi/fastapi",
+      "base_commit": "3b4b5ab8c819dce27fbaf0aa0a9c74b7f3255ec0",
+      "split_tag": "train_discriminative",
+      "d27_base_pass_rate": 0.875,
+      "test_files": [
+        "tests/test_form_default.py"
+      ]
+    },
+    {
+      "instance_id": "fastapi_14372",
+      "repo": "fastapi/fastapi",
+      "base_commit": "566e3157a5517784c741dbf36e39687af326fe90",
+      "split_tag": "train_discriminative",
+      "d27_base_pass_rate": 0.75,
+      "test_files": [
+        "tests/test_depends_hashable.py"
+      ]
+    },
+    {
+      "instance_id": "fastapi_14458",
+      "repo": "fastapi/fastapi",
+      "base_commit": "516169428d2fa189d34318ebc469a082c49c1189",
+      "split_tag": "train_discriminative",
+      "d27_base_pass_rate": 0.25,
+      "test_files": [
+        "tests/test_dependency_class.py"
+      ]
+    },
+    {
+      "instance_id": "fastapi_14463",
+      "repo": "fastapi/fastapi",
+      "base_commit": "f2687dc1bb01f4cb62eee90e656b61c38c2aaf6a",
+      "split_tag": "train_discriminative",
+      "d27_base_pass_rate": 0.75,
+      "test_files": [
+        "tests/test_additional_responses_union_duplicate_anyof.py"
+      ]
+    },
+    {
+      "instance_id": "fastapi_14616",
+      "repo": "fastapi/fastapi",
+      "base_commit": "54f8aeeb9a15e4d5a12401ec5549840966df0087",
+      "split_tag": "train_discriminative",
+      "d27_base_pass_rate": 0.125,
+      "test_files": [
+        "tests/test_json_type.py"
+      ]
+    },
+    {
+      "instance_id": "fastapi_14786",
+      "repo": "fastapi/fastapi",
+      "base_commit": "eacbce24c9d299c6a28110d9fc8ac50f53cddb08",
+      "split_tag": "heldout",
+      "d27_base_pass_rate": 1.0,
+      "test_files": [
+        "tests/test_security_http_base.py",
+        "tests/test_security_oauth2_authorization_code_bearer.py"
+      ]
+    },
+    {
+      "instance_id": "fastapi_14794",
+      "repo": "fastapi/fastapi",
+      "base_commit": "464c359bb03f7ba72330198cc9f44df36194837d",
+      "split_tag": "train_discriminative",
+      "d27_base_pass_rate": 0.25,
+      "test_files": [
+        "tests/test_response_dependency.py"
+      ]
+    },
+    {
+      "instance_id": "fastapi_14873",
+      "repo": "fastapi/fastapi",
+      "base_commit": "cd31576d5704b6aef1bdadc43770238cd88aad2b",
+      "split_tag": "heldout",
+      "d27_base_pass_rate": 0.25,
+      "test_files": [
+        "tests/test_router_events.py"
+      ]
+    },
+    {
+      "instance_id": "fastapi_5624",
+      "repo": "fastapi/fastapi",
+      "base_commit": "c6487ed632056e450d844846a1b63be551a3cbc6",
+      "split_tag": "train_discriminative",
+      "d27_base_pass_rate": 0.875,
+      "test_files": [
+        "tests/test_security_scopes_dont_propagate.py"
+      ]
+    },
+    {
+      "instance_id": "fastapi_9425",
+      "repo": "fastapi/fastapi",
+      "base_commit": "0bdc3ca3732e3742e094bea2b320e9774659ac38",
+      "split_tag": "heldout",
+      "d27_base_pass_rate": 0.875,
+      "test_files": [
+        "tests/test_return_none_stringified_annotations.py"
+      ]
+    },
+    {
+      "instance_id": "fastapi_9753",
+      "repo": "fastapi/fastapi",
+      "base_commit": "aee8e78078e8a7f2736d3cab7a1cb7197356951c",
+      "split_tag": "train_discriminative",
+      "d27_base_pass_rate": 0.375,
+      "test_files": [
+        "tests/test_dependency_partial.py"
+      ]
+    },
+    {
+      "instance_id": "httpx_3672",
+      "repo": "encode/httpx",
+      "base_commit": "4acf5c2c37714cc63b5cf71b3e284fca83c90311",
+      "split_tag": "heldout",
+      "d27_base_pass_rate": 0.0,
+      "test_files": [
+        "tests/test_parsers.py"
+      ]
+    },
+    {
+      "instance_id": "requests_6644",
+      "repo": "psf/requests",
+      "base_commit": "382fc2c0c6c0ef0874bc65bc1175f97c073e5086",
+      "split_tag": "train_discriminative",
+      "d27_base_pass_rate": 0.875,
+      "test_files": [
+        "tests/test_adapters.py"
+      ]
+    },
+    {
+      "instance_id": "requests_7205",
+      "repo": "psf/requests",
+      "base_commit": "1b40fdd004bfc8ba5301bcf8a6908264e9b6b877",
+      "split_tag": "train_discriminative",
+      "d27_base_pass_rate": 0.625,
+      "test_files": [
+        "tests/test_utils.py"
+      ]
+    },
+    {
+      "instance_id": "requests_7427",
+      "repo": "psf/requests",
+      "base_commit": "b684dcb9bbf3aa557d1238e72062c4a29737dd1c",
+      "split_tag": "train_discriminative",
+      "d27_base_pass_rate": 0.25,
+      "test_files": [
+        "tests/test_utils.py"
+      ]
+    },
+    {
+      "instance_id": "rich_2725",
+      "repo": "Textualize/rich",
+      "base_commit": "577def22dd83b999c5937cb2bf2ed49600943325",
+      "split_tag": "heldout",
+      "d27_base_pass_rate": 0.375,
+      "test_files": [
+        "tests/test_table.py"
+      ]
+    },
+    {
+      "instance_id": "rich_3006",
+      "repo": "Textualize/rich",
+      "base_commit": "0c8bb032ad3b54a32fdb8a43f5ab457c8cd6dcb1",
+      "split_tag": "train_discriminative",
+      "d27_base_pass_rate": 0.875,
+      "test_files": [
+        "tests/test_repr.py"
+      ]
+    },
+    {
+      "instance_id": "rich_3063",
+      "repo": "Textualize/rich",
+      "base_commit": "368e8ad77c95a6bef8f9d332039091d1417296bc",
+      "split_tag": "heldout",
+      "d27_base_pass_rate": 0.0,
+      "test_files": [
+        "tests/test_markup.py"
+      ]
+    },
+    {
+      "instance_id": "rich_3067",
+      "repo": "Textualize/rich",
+      "base_commit": "1ad6f73a4d1d3b40ac3f879feccfaad66412bd1d",
+      "split_tag": "train_discriminative",
+      "d27_base_pass_rate": 0.625,
+      "test_files": [
+        "tests/test_highlighter.py"
+      ]
+    },
+    {
+      "instance_id": "rich_3454",
+      "repo": "Textualize/rich",
+      "base_commit": "e1e6d745f670ff3df6b8f47377c0a4006cb74066",
+      "split_tag": "train_discriminative",
+      "d27_base_pass_rate": 0.5,
+      "test_files": [
+        "tests/test_highlighter.py"
+      ]
+    },
+    {
+      "instance_id": "rich_3521",
+      "repo": "Textualize/rich",
+      "base_commit": "66074922edabeac684434b4d87ee994fb97b0627",
+      "split_tag": "train_discriminative",
+      "d27_base_pass_rate": 0.125,
+      "test_files": [
+        "tests/test_segment.py"
+      ]
+    },
+    {
+      "instance_id": "rich_3718",
+      "repo": "Textualize/rich",
+      "base_commit": "7d36119f8378b36129502c3281a7faffef837e02",
+      "split_tag": "train_discriminative",
+      "d27_base_pass_rate": 0.125,
+      "test_files": [
+        "tests/test_panel.py"
+      ]
+    },
+    {
+      "instance_id": "rich_3777",
+      "repo": "Textualize/rich",
+      "base_commit": "49117ced6648a432d85951f72dce777038f6ce09",
+      "split_tag": "train_discriminative",
+      "d27_base_pass_rate": 0.125,
+      "test_files": [
+        "tests/test_console.py"
+      ]
+    },
+    {
+      "instance_id": "rich_3882",
+      "repo": "Textualize/rich",
+      "base_commit": "4d6d631a3d2deddf8405522d4b8c976a6d35726c",
+      "split_tag": "heldout",
+      "d27_base_pass_rate": 0.0,
+      "test_files": [
+        "tests/test_prompt.py"
+      ]
+    },
+    {
+      "instance_id": "rich_3894",
+      "repo": "Textualize/rich",
+      "base_commit": "4d6d631a3d2deddf8405522d4b8c976a6d35726c",
+      "split_tag": "train_discriminative",
+      "d27_base_pass_rate": 0.125,
+      "test_files": [
+        "tests/test_inspect.py"
+      ]
+    },
+    {
+      "instance_id": "rich_3938",
+      "repo": "Textualize/rich",
+      "base_commit": "05ff970926cbd0b5d0acb6fc18cdbd1fc971e582",
+      "split_tag": "heldout",
+      "d27_base_pass_rate": 0.0,
+      "test_files": [
+        "tests/test_segment.py",
+        "tests/test_text.py"
+      ]
+    },
+    {
+      "instance_id": "rich_3942",
+      "repo": "Textualize/rich",
+      "base_commit": "c595fa95068dd2c5095d25446b2f0571bc0b3995",
+      "split_tag": "heldout",
+      "d27_base_pass_rate": 0.0,
+      "test_files": [
+        "tests/_card_render.py",
+        "tests/test_markdown.py",
+        "tests/test_markdown_no_hyperlinks.py"
+      ]
+    },
+    {
+      "instance_id": "rich_3944",
+      "repo": "Textualize/rich",
+      "base_commit": "36fe3f7ca9becca4777861d5e6e625f5a4a37545",
+      "split_tag": "train_discriminative",
+      "d27_base_pass_rate": 0.125,
+      "test_files": [
+        "tests/test_cells.py"
+      ]
+    },
+    {
+      "instance_id": "rich_4075",
+      "repo": "Textualize/rich",
+      "base_commit": "1fc7cb210ae52eb099df39818ddb9569e5b14c7b",
+      "split_tag": "heldout",
+      "d27_base_pass_rate": 0.0,
+      "test_files": [
+        "tests/test_console.py"
+      ]
+    },
+    {
+      "instance_id": "rich_4076",
+      "repo": "Textualize/rich",
+      "base_commit": "9cb198944f8184df92217efc8b20d3fffa4b4fa0",
+      "split_tag": "train_discriminative",
+      "d27_base_pass_rate": 0.125,
+      "test_files": [
+        "tests/test_ansi.py"
+      ]
+    },
+    {
+      "instance_id": "rich_4077",
+      "repo": "Textualize/rich",
+      "base_commit": "58ac15120fe254886c10d6253667733c83604cb4",
+      "split_tag": "heldout",
+      "d27_base_pass_rate": 0.75,
+      "test_files": [
+        "tests/test_file_proxy.py"
+      ]
+    }
+  ]
+}

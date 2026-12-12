@@ -1,0 +1,23 @@
+# G2 raw result, read from the Kaggle log of Version 33 ("G2 train v3 - A24 LoRA on E4B (5 steps/traj)") on 2026-10-24.
+# Run: Save & Run All, GPU L4 x4, "Successfully ran in 4322.3s". Inputs: competition data, wheelhouse, LoRA kit, Gemma 4 E4B V2.
+# Earlier attempts: Version 31 (NameError: json, 90 s) and Version 32 (PEFT vs torchao 0.10, 175 s); see EXPERIMENTS G2.
+# '=' shown as ':'.
+G2_VERSIONS torch 2.10.0+cu128, transformers 5.13.1, peft 0.19.1, compressed-tensors 0.15.0.1, vllm 0.19.1, safetensors 0.8.0, accelerate 1.13.0
+G2_DATA (Version 32 and 33 identical inputs) trajectories 103; dropped OOD-45 issues []; train trajectories 95;
+  heldout issues fitnr__visvalingamwyatt-6, joshtemple__lkml-55, scrapy__w3lib-202, slackapi__python-slack-sdk-1137, tomplus__kubernetes_asyncio-330;
+  prefix-chain pairs 0 / 1663; train sequences available 1641; used 475 (5 per trajectory), 4,471,996 tokens; heldout sequences 8;
+  tokenizer round trip 60/60; max token id 255968 < tokenizer size 262144
+G2_MODEL AutoModelForImageTextToText -> Gemma4ForConditionalGeneration; layers.0 q_proj: Linear, torch.bfloat16, [2048, 2560]
+G2_BASE_TEXT '3'
+G2_PEFT trainable_params 34,881,536; keys base_model.model.model.language_model.layers.0.self_attn.q_proj.lora_A.weight, ...lora_B.weight
+G2_LOSS_CHECK chunked 0.6190072754633942 = reference 0.6190072754633942 (671 tokens, length 6018)
+G2_HELDOUT_BEFORE 0.6666551633836928
+G2_STEP losses per optimizer step (4 sequences each, lr peak 1e-4, warmup 5 of 119 planned steps):
+  0.318 0.399 0.455 0.258 0.584 0.468 0.367 0.221 0.147 0.376 0.507 0.620 0.421 0.352 0.526 0.128 0.176 0.457
+  0.510 0.382 0.526 0.515 0.398 0.616 0.369 0.444 0.423 0.255 0.648 0.397 0.453 0.406 0.655 0.131 0.279 0.535
+  max grad norm 1.14; lr at stop 7.6e-5
+G2_TRAIN_DONE stop_reason "time cap 60 min"; steps 36 (144 of 475 sequences); heldout before 0.6667 -> after 0.5683
+G2_ADAPTER tensors 516; bytes 69,839,856; sha256 f9eb182730cdc91fc6b4a13d52078b2ddd0a649bedd1f25f637fff42c5e297df; renamed_keys false
+G2_SERVE_ERROR <HTTPError 500: 'Internal Server Error'>  (first served request: base model, /v1/completions with token-ID prompt and prompt_logprobs)
+G2_RESULT checks: finite_and_finished true, train_loss_down false (per-batch loss is noisy: first 10 mean 0.359, last 10 mean 0.418),
+  heldout_down_hf true, heldout_down_served false (not measured), adapter_answer_readable false (not measured); pass false; 71.7 minutes

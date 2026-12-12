@@ -1,0 +1,59 @@
+# D18 raw results, copied from the Kaggle log of Version 23 ("D18 dev run - A18 (E4B) on OOD-45, 44 tasks") on 2026-10-21.
+# Run: Save & Run All, GPU L4 x4, scriptVersionId 360803042, started 2026-10-21 about 13:50 UTC, "Successfully ran in 4816.9s";
+# vLLM ready at 424.2 s (tp=4). Model input: Gemma 4 Other / gemma-4-e4b-it-qat-w4a16-ct / V2.
+# Setup log: "OOD45: 44 tasks, statement g1, wheel set x86_64-cp312, tasks d9963c0c6c59, harness 6d9e963a798e" (same pins as D13).
+# Editable installs failed by design for kedro_viz_2786 and polars_29401 ("does not appear to be a Python project", 4 ERROR
+# lines, as in ENV-03 and D13); benign "ensurepip unavailable in sandbox" warnings. No Traceback lines.
+# Output bundle /kaggle/working/d18_bundle.zip (970905 bytes) not downloaded.
+# Row format: task status calls wall_seconds first_edit_call parser_errors helpers | files | code
+# (not_verified here did NOT come from a time cap: cap_hits are all 0 and both runs ended with submit_patch; cause to check)
+apprise_1747 passed 7 51.8 5 0 0 | ['apprise/plugins/office365.py'] | CRRRECcS
+cachetools_424 test_failed 11 61.0 9 0 0 | ['src/cachetools/__init__.py'] | CRRRCRRRECcS
+feast_6859 passed 6 110.3 4 0 0 | ['sdk/python/feast/aggregation/__init__.py', 'verify_aggregation.py'] | CCREWCS
+filesystem_spec_2169 passed 5 81.7 4 0 0 | ['fsspec/utils.py'] | RCRECS
+great_tables_865 passed 12 166.6 7 1 0 | ['great_tables/_spanners.py'] | CRCRCRECRRWWcS
+iceberg_python_3995 collection_error 27 182.8 21 0 0 | ['pyiceberg/expressions/visitors.py'] | CRCRRCRRCCcRCeReReRRECeCECcS
+kedro_5790 passed 8 88.1 6 0 0 | ['kedro/pipeline/pipeline.py'] | CRCRRECcS
+kedro_viz_2786 passed 5 88.0 3 0 0 | ['package/kedro_viz/integrations/kedro/hooks_utils.py'] | CRECcS
+nox_1188 passed 16 72.2 15 0 0 | ['nox/sessions.py'] | CRRRCRCRRCRCCREcS
+pdm_3902 passed 6 55.4 3 0 0 | ['src/pdm/models/markers.py'] | CRECCcS
+pint_2434 test_failed 9 76.0 8 0 0 | ['pint/facets/numpy/quantity.py'] | rRCRRCREcS
+plotnine_1129 passed 4 59.5 3 0 0 | ['plotnine/stats/stat_summary_bin.py'] | CREES
+polars_29401 test_failed 8 80.8 5 0 0 | ['py-polars/src/polars/_utils/various.py'] | CRCREcccS
+py_shiny_2505 test_failed 13 123.0 None 0 0 | [] | RRCRRRCRReReSR
+pyjanitor_1739 test_failed 7 99.8 3 0 0 | ['janitor/polars/row_to_names.py'] | RRECCCcS
+tox_4094 test_failed 6 51.3 4 0 0 | ['src/tox/config/set_env.py'] | CCRECcS
+feast_6860 passed 7 107.7 4 0 0 | ['sdk/python/feast/online_response.py'] | CCRECCcS
+filesystem_spec_2170 passed 3 58.9 2 0 0 | ['fsspec/utils.py'] | RECS
+great_tables_867 test_failed 15 116.4 13 0 0 | ['great_tables/_utils_nanoplots.py'] | RRRRRRCRRRCRECcS
+iceberg_python_4005 passed 7 93.3 2 0 0 | ['pyiceberg/utils/config.py'] | RECRREcS
+kedro_5791 test_failed 12 197.0 7 0 0 | ['kedro/framework/session/session.py'] | CRRRCRECRCCcS
+pint_2437 test_failed 8 68.1 7 0 0 | ['pint/facets/plain/definitions.py'] | RrRRCREcS
+py_shiny_2510 test_failed 5 53.0 4 0 0 | ['shiny/plotutils.py'] | RCRECS
+pyjanitor_1741 test_failed 12 86.5 10 0 0 | ['janitor/polars/clean_names.py'] | RRCRRCRCRECcS
+tox_4097 test_failed 3 80.1 3 0 0 | ['src/tox/tox_env/python/pip/pip_install.py'] | CRES
+feast_6874 test_failed 5 143.4 3 0 0 | ['sdk/python/feast/data_source.py'] | CREccS
+filesystem_spec_2182 test_failed 6 81.4 5 0 0 | ['fsspec/implementations/cached.py'] | CRCREcS
+great_tables_869 test_failed 16 110.4 15 1 0 | ['great_tables/_formats.py'] | CRRRCRRRCRCCREECcS
+kedro_5792 test_failed 15 103.0 13 0 0 | ['kedro/io/data_catalog.py'] | RRRCRCReeRCRECcS
+tox_4109 test_failed 7 105.8 5 1 0 | ['src/tox/session/cmd/man.py'] | CCREECRcS
+filesystem_spec_2183 passed 15 77.5 14 0 0 | ['fsspec/caching.py'] | CCRCRCRCcRcRCEcS
+great_tables_872 not_verified 12 112.9 9 0 0 | ['great_tables/_text.py'] | RReRReeRWccRS
+kedro_5793 test_failed 6 162.6 None 0 0 | [] | RCeeeSeS
+filesystem_spec_2191 passed 7 89.0 7 0 0 | ['fsspec/caching.py'] | RRRRCRES
+great_tables_873 test_failed 13 108.3 11 0 0 | ['great_tables/_utils.py'] | RRCRCRCCRRECcS
+filesystem_spec_2216 passed 5 64.9 4 0 0 | ['fsspec/core.py'] | RCREES
+great_tables_874 test_failed 14 104.4 12 0 0 | ['great_tables/_formats_vals.py'] | RRRRRRRRRRRECcS
+filesystem_spec_2218 passed 4 40.7 3 0 0 | ['fsspec/implementations/local.py'] | RRECS
+great_tables_876 passed 9 82.4 8 0 0 | ['great_tables/_utils.py'] | CRRRRCRECS
+great_tables_879 test_failed 14 139.3 6 0 0 | ['great_tables/_helpers.py', 'great_tables/_options.py'] | RRReeERRCRCREES
+great_tables_880 test_failed 17 136.9 14 0 0 | ['great_tables/_formats.py'] | RRRRRRrCRReReERRRS
+great_tables_889 test_failed 12 181.3 None 0 0 | [] | RCRReRReeecSeS
+great_tables_893 passed 11 86.5 5 0 0 | ['great_tables/_helpers.py'] | CRRREEECCRRS
+great_tables_895 not_verified 18 132.3 12 0 0 | ['great_tables/_formats.py'] | CRCReRCReeRWCcCRCcS
+# Summary lines (verbatim):
+# DEV_SUMMARY A18 {"planned": 44, "run": 44, "resolved": 18, "verified": 41, "nonempty_patches": 41, "implementation_modified": 41, "mean_wall_seconds": 99.4, "max_wall_seconds": 197.0, "runs_without_successful_edit": 3, "median_first_edit_call": 6, "parser_errors": 3, "helper_calls": 0, "projected_hours_for_hidden_tasks_upper_bound": 3.31}
+# TIMING A18 {"runs": 44, "passes": 18, "mean_seconds": 98.9, "median_seconds": 88.0, "max_seconds": 196.4, "cap_hits": {"time": 0, "calls": 0, "turns": 0}, "projected_hours": 3.79, "meets_time_rule": true, "by_cap": [5.0 to 8.0 minutes: projected_hours 3.79, passes 18, packageable true at every cap]}
+# OOD45_META_COUNTS {"tasks": 45, "env_overlay": 14, "spec_tasks": 9} (dataset README: 45 tasks, 14 env_overlay, 9 spec)
+# OOD45_SUMMARY A18 {"tasks": 44, "run": 42, "resolved": 18, "by_repo": {"apache/iceberg-python": [1, 2], "caronc/apprise": [1, 1], "feast-dev/feast": [2, 3], "fsspec/filesystem_spec": [6, 7], "has2k1/plotnine": [1, 1], "hgrecco/pint": [0, 2], "kedro-org/kedro": [1, 4], "kedro-org/kedro-viz": [1, 1], "pdm-project/pdm": [1, 1], "pola-rs/polars": [0, 1], "posit-dev/great-tables": [3, 10], "posit-dev/py-shiny": [0, 2], "pyjanitor-devs/pyjanitor": [0, 2], "tkem/cachetools": [0, 1], "tox-dev/tox": [0, 3], "wntrblm/nox": [1, 1]}, "macro_resolved_rate": 0.473, "without_env_overlay": [9, 28], "without_spec_tasks": [16, 34], "tasks_with_input_access": []}
+# EDIT_SUMMARY A18 {"tasks": 44, "traced": 44, "broken_code": [], "median_first_source_edit": 7, "no_source_edit": 3, "rereads": 76, "reads": 193, "reread_share": 0.394, "compile_prefix_runs": 0, "change_list_runs": 0}

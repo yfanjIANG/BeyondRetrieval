@@ -1,0 +1,665 @@
+{
+  "tasks_solved_by_31B": 37,
+  "levels": {
+    "file": {
+      "agree": 33,
+      "agree_pass": 17,
+      "disagree": 4,
+      "disagree_pass": 0
+    },
+    "heading": {
+      "agree": 29,
+      "agree_pass": 16,
+      "disagree": 8,
+      "disagree_pass": 1
+    },
+    "line_k0": {
+      "agree": 26,
+      "agree_pass": 16,
+      "disagree": 11,
+      "disagree_pass": 1
+    },
+    "line_k3": {
+      "agree": 26,
+      "agree_pass": 16,
+      "disagree": 11,
+      "disagree_pass": 1
+    },
+    "line_k10": {
+      "agree": 26,
+      "agree_pass": 16,
+      "disagree": 11,
+      "disagree_pass": 1
+    }
+  },
+  "breakdown": {
+    "exact_lines": {
+      "runs": 24,
+      "resolved": 16,
+      "tasks": [
+        "apprise_1747",
+        "feast_6859",
+        "filesystem_spec_2169",
+        "filesystem_spec_2170",
+        "filesystem_spec_2182",
+        "filesystem_spec_2183",
+        "filesystem_spec_2216",
+        "filesystem_spec_2218",
+        "great_tables_865",
+        "great_tables_869",
+        "great_tables_873",
+        "great_tables_876",
+        "great_tables_879",
+        "great_tables_893",
+        "iceberg_python_4005",
+        "kedro_5790",
+        "kedro_viz_2786",
+        "nox_1188",
+        "pdm_3902",
+        "plotnine_1129",
+        "polars_29401",
+        "py_shiny_2510",
+        "pyjanitor_1739",
+        "tox_4109"
+      ],
+      "full_coverage_k0": {
+        "runs": 17,
+        "resolved": 13
+      },
+      "partial_coverage_k0": {
+        "runs": 7,
+        "resolved": 3,
+        "coverage_range": [
+          0.222,
+          0.625
+        ]
+      },
+      "full_coverage_k3": {
+        "runs": 18,
+        "resolved": 14
+      },
+      "partial_coverage_k3": {
+        "runs": 6,
+        "resolved": 2,
+        "coverage_range": [
+          0.222,
+          0.8
+        ]
+      },
+      "full_coverage_k10": {
+        "runs": 20,
+        "resolved": 16
+      },
+      "partial_coverage_k10": {
+        "runs": 4,
+        "resolved": 0,
+        "coverage_range": [
+          0.444,
+          0.615
+        ]
+      }
+    },
+    "same_file_elsewhere": {
+      "runs": 7,
+      "resolved": 1,
+      "tasks": [
+        "feast_6874",
+        "filesystem_spec_2191",
+        "great_tables_867",
+        "kedro_5791",
+        "kedro_5792",
+        "pint_2437",
+        "pyjanitor_1741"
+      ],
+      "line_distance_range": [
+        11,
+        485
+      ]
+    },
+    "module_overwrite": {
+      "runs": 2,
+      "resolved": 0,
+      "tasks": [
+        "great_tables_872",
+        "great_tables_895"
+      ]
+    },
+    "other_file_or_no_edit": {
+      "runs": 4,
+      "resolved": 0,
+      "tasks": [
+        "great_tables_874",
+        "kedro_5793",
+        "pint_2434",
+        "py_shiny_2505"
+      ],
+      "no_source_edit": {
+        "runs": 2,
+        "tasks": [
+          "kedro_5793",
+          "py_shiny_2505"
+        ]
+      }
+    }
+  },
+  "rows": [
+    {
+      "task": "apprise_1747",
+      "e4b_passed": true,
+      "min_line_distance": 0,
+      "coverage_k0": 1.0,
+      "coverage_k3": 1.0,
+      "coverage_k10": 1.0,
+      "source_edit": true,
+      "file": true,
+      "heading": true,
+      "line_k0": true,
+      "line_k3": true,
+      "line_k10": true
+    },
+    {
+      "task": "feast_6859",
+      "e4b_passed": true,
+      "min_line_distance": 0,
+      "coverage_k0": 1.0,
+      "coverage_k3": 1.0,
+      "coverage_k10": 1.0,
+      "source_edit": true,
+      "file": true,
+      "heading": true,
+      "line_k0": true,
+      "line_k3": true,
+      "line_k10": true
+    },
+    {
+      "task": "feast_6874",
+      "e4b_passed": false,
+      "min_line_distance": 37,
+      "coverage_k0": 0.0,
+      "coverage_k3": 0.0,
+      "coverage_k10": 0.0,
+      "source_edit": true,
+      "file": true,
+      "heading": true,
+      "line_k0": false,
+      "line_k3": false,
+      "line_k10": false
+    },
+    {
+      "task": "filesystem_spec_2169",
+      "e4b_passed": true,
+      "min_line_distance": 0,
+      "coverage_k0": 1.0,
+      "coverage_k3": 1.0,
+      "coverage_k10": 1.0,
+      "source_edit": true,
+      "file": true,
+      "heading": false,
+      "line_k0": true,
+      "line_k3": true,
+      "line_k10": true
+    },
+    {
+      "task": "filesystem_spec_2170",
+      "e4b_passed": true,
+      "min_line_distance": 0,
+      "coverage_k0": 0.5,
+      "coverage_k3": 0.75,
+      "coverage_k10": 1.0,
+      "source_edit": true,
+      "file": true,
+      "heading": true,
+      "line_k0": true,
+      "line_k3": true,
+      "line_k10": true
+    },
+    {
+      "task": "filesystem_spec_2182",
+      "e4b_passed": false,
+      "min_line_distance": 0,
+      "coverage_k0": 1.0,
+      "coverage_k3": 1.0,
+      "coverage_k10": 1.0,
+      "source_edit": true,
+      "file": true,
+      "heading": true,
+      "line_k0": true,
+      "line_k3": true,
+      "line_k10": true
+    },
+    {
+      "task": "filesystem_spec_2183",
+      "e4b_passed": true,
+      "min_line_distance": 0,
+      "coverage_k0": 1.0,
+      "coverage_k3": 1.0,
+      "coverage_k10": 1.0,
+      "source_edit": true,
+      "file": true,
+      "heading": true,
+      "line_k0": true,
+      "line_k3": true,
+      "line_k10": true
+    },
+    {
+      "task": "filesystem_spec_2191",
+      "e4b_passed": true,
+      "min_line_distance": 11,
+      "coverage_k0": 0.0,
+      "coverage_k3": 0.0,
+      "coverage_k10": 0.0,
+      "source_edit": true,
+      "file": true,
+      "heading": true,
+      "line_k0": false,
+      "line_k3": false,
+      "line_k10": false
+    },
+    {
+      "task": "filesystem_spec_2216",
+      "e4b_passed": true,
+      "min_line_distance": 0,
+      "coverage_k0": 0.625,
+      "coverage_k3": 1.0,
+      "coverage_k10": 1.0,
+      "source_edit": true,
+      "file": true,
+      "heading": true,
+      "line_k0": true,
+      "line_k3": true,
+      "line_k10": true
+    },
+    {
+      "task": "filesystem_spec_2218",
+      "e4b_passed": true,
+      "min_line_distance": 0,
+      "coverage_k0": 1.0,
+      "coverage_k3": 1.0,
+      "coverage_k10": 1.0,
+      "source_edit": true,
+      "file": true,
+      "heading": true,
+      "line_k0": true,
+      "line_k3": true,
+      "line_k10": true
+    },
+    {
+      "task": "great_tables_865",
+      "e4b_passed": true,
+      "min_line_distance": 0,
+      "coverage_k0": 1.0,
+      "coverage_k3": 1.0,
+      "coverage_k10": 1.0,
+      "source_edit": true,
+      "file": true,
+      "heading": true,
+      "line_k0": true,
+      "line_k3": true,
+      "line_k10": true
+    },
+    {
+      "task": "great_tables_867",
+      "e4b_passed": false,
+      "min_line_distance": 27,
+      "coverage_k0": 0.0,
+      "coverage_k3": 0.0,
+      "coverage_k10": 0.0,
+      "source_edit": true,
+      "file": true,
+      "heading": true,
+      "line_k0": false,
+      "line_k3": false,
+      "line_k10": false
+    },
+    {
+      "task": "great_tables_869",
+      "e4b_passed": false,
+      "min_line_distance": 0,
+      "coverage_k0": 0.222,
+      "coverage_k3": 0.222,
+      "coverage_k10": 0.444,
+      "source_edit": true,
+      "file": true,
+      "heading": true,
+      "line_k0": true,
+      "line_k3": true,
+      "line_k10": true
+    },
+    {
+      "task": "great_tables_872",
+      "e4b_passed": false,
+      "min_line_distance": 0,
+      "coverage_k0": 1.0,
+      "coverage_k3": 1.0,
+      "coverage_k10": 1.0,
+      "source_edit": true,
+      "file": true,
+      "heading": false,
+      "line_k0": true,
+      "line_k3": true,
+      "line_k10": true
+    },
+    {
+      "task": "great_tables_873",
+      "e4b_passed": false,
+      "min_line_distance": 0,
+      "coverage_k0": 1.0,
+      "coverage_k3": 1.0,
+      "coverage_k10": 1.0,
+      "source_edit": true,
+      "file": true,
+      "heading": true,
+      "line_k0": true,
+      "line_k3": true,
+      "line_k10": true
+    },
+    {
+      "task": "great_tables_874",
+      "e4b_passed": false,
+      "min_line_distance": null,
+      "coverage_k0": 0.0,
+      "coverage_k3": 0.0,
+      "coverage_k10": 0.0,
+      "source_edit": true,
+      "file": false,
+      "heading": false,
+      "line_k0": false,
+      "line_k3": false,
+      "line_k10": false
+    },
+    {
+      "task": "great_tables_876",
+      "e4b_passed": true,
+      "min_line_distance": 0,
+      "coverage_k0": 1.0,
+      "coverage_k3": 1.0,
+      "coverage_k10": 1.0,
+      "source_edit": true,
+      "file": true,
+      "heading": true,
+      "line_k0": true,
+      "line_k3": true,
+      "line_k10": true
+    },
+    {
+      "task": "great_tables_879",
+      "e4b_passed": false,
+      "min_line_distance": 0,
+      "coverage_k0": 0.444,
+      "coverage_k3": 0.444,
+      "coverage_k10": 0.444,
+      "source_edit": true,
+      "file": true,
+      "heading": true,
+      "line_k0": true,
+      "line_k3": true,
+      "line_k10": true
+    },
+    {
+      "task": "great_tables_893",
+      "e4b_passed": true,
+      "min_line_distance": 0,
+      "coverage_k0": 0.24,
+      "coverage_k3": 0.8,
+      "coverage_k10": 1.0,
+      "source_edit": true,
+      "file": true,
+      "heading": true,
+      "line_k0": true,
+      "line_k3": true,
+      "line_k10": true
+    },
+    {
+      "task": "great_tables_895",
+      "e4b_passed": false,
+      "min_line_distance": 0,
+      "coverage_k0": 1.0,
+      "coverage_k3": 1.0,
+      "coverage_k10": 1.0,
+      "source_edit": true,
+      "file": true,
+      "heading": false,
+      "line_k0": true,
+      "line_k3": true,
+      "line_k10": true
+    },
+    {
+      "task": "iceberg_python_4005",
+      "e4b_passed": true,
+      "min_line_distance": 0,
+      "coverage_k0": 1.0,
+      "coverage_k3": 1.0,
+      "coverage_k10": 1.0,
+      "source_edit": true,
+      "file": true,
+      "heading": true,
+      "line_k0": true,
+      "line_k3": true,
+      "line_k10": true
+    },
+    {
+      "task": "kedro_5790",
+      "e4b_passed": true,
+      "min_line_distance": 0,
+      "coverage_k0": 1.0,
+      "coverage_k3": 1.0,
+      "coverage_k10": 1.0,
+      "source_edit": true,
+      "file": true,
+      "heading": true,
+      "line_k0": true,
+      "line_k3": true,
+      "line_k10": true
+    },
+    {
+      "task": "kedro_5791",
+      "e4b_passed": false,
+      "min_line_distance": 37,
+      "coverage_k0": 0.0,
+      "coverage_k3": 0.0,
+      "coverage_k10": 0.0,
+      "source_edit": true,
+      "file": true,
+      "heading": true,
+      "line_k0": false,
+      "line_k3": false,
+      "line_k10": false
+    },
+    {
+      "task": "kedro_5792",
+      "e4b_passed": false,
+      "min_line_distance": 485,
+      "coverage_k0": 0.0,
+      "coverage_k3": 0.0,
+      "coverage_k10": 0.0,
+      "source_edit": true,
+      "file": true,
+      "heading": true,
+      "line_k0": false,
+      "line_k3": false,
+      "line_k10": false
+    },
+    {
+      "task": "kedro_5793",
+      "e4b_passed": false,
+      "min_line_distance": null,
+      "coverage_k0": 0.0,
+      "coverage_k3": 0.0,
+      "coverage_k10": 0.0,
+      "source_edit": false,
+      "file": false,
+      "heading": false,
+      "line_k0": false,
+      "line_k3": false,
+      "line_k10": false
+    },
+    {
+      "task": "kedro_viz_2786",
+      "e4b_passed": true,
+      "min_line_distance": 0,
+      "coverage_k0": 1.0,
+      "coverage_k3": 1.0,
+      "coverage_k10": 1.0,
+      "source_edit": true,
+      "file": true,
+      "heading": true,
+      "line_k0": true,
+      "line_k3": true,
+      "line_k10": true
+    },
+    {
+      "task": "nox_1188",
+      "e4b_passed": true,
+      "min_line_distance": 0,
+      "coverage_k0": 1.0,
+      "coverage_k3": 1.0,
+      "coverage_k10": 1.0,
+      "source_edit": true,
+      "file": true,
+      "heading": true,
+      "line_k0": true,
+      "line_k3": true,
+      "line_k10": true
+    },
+    {
+      "task": "pdm_3902",
+      "e4b_passed": true,
+      "min_line_distance": 0,
+      "coverage_k0": 1.0,
+      "coverage_k3": 1.0,
+      "coverage_k10": 1.0,
+      "source_edit": true,
+      "file": true,
+      "heading": true,
+      "line_k0": true,
+      "line_k3": true,
+      "line_k10": true
+    },
+    {
+      "task": "pint_2434",
+      "e4b_passed": false,
+      "min_line_distance": null,
+      "coverage_k0": 0.0,
+      "coverage_k3": 0.0,
+      "coverage_k10": 0.0,
+      "source_edit": true,
+      "file": false,
+      "heading": false,
+      "line_k0": false,
+      "line_k3": false,
+      "line_k10": false
+    },
+    {
+      "task": "pint_2437",
+      "e4b_passed": false,
+      "min_line_distance": 16,
+      "coverage_k0": 0.0,
+      "coverage_k3": 0.0,
+      "coverage_k10": 0.0,
+      "source_edit": true,
+      "file": true,
+      "heading": true,
+      "line_k0": false,
+      "line_k3": false,
+      "line_k10": false
+    },
+    {
+      "task": "plotnine_1129",
+      "e4b_passed": true,
+      "min_line_distance": 0,
+      "coverage_k0": 1.0,
+      "coverage_k3": 1.0,
+      "coverage_k10": 1.0,
+      "source_edit": true,
+      "file": true,
+      "heading": true,
+      "line_k0": true,
+      "line_k3": true,
+      "line_k10": true
+    },
+    {
+      "task": "polars_29401",
+      "e4b_passed": false,
+      "min_line_distance": 0,
+      "coverage_k0": 1.0,
+      "coverage_k3": 1.0,
+      "coverage_k10": 1.0,
+      "source_edit": true,
+      "file": true,
+      "heading": true,
+      "line_k0": true,
+      "line_k3": true,
+      "line_k10": true
+    },
+    {
+      "task": "py_shiny_2505",
+      "e4b_passed": false,
+      "min_line_distance": null,
+      "coverage_k0": 0.0,
+      "coverage_k3": 0.0,
+      "coverage_k10": 0.0,
+      "source_edit": false,
+      "file": false,
+      "heading": false,
+      "line_k0": false,
+      "line_k3": false,
+      "line_k10": false
+    },
+    {
+      "task": "py_shiny_2510",
+      "e4b_passed": false,
+      "min_line_distance": 0,
+      "coverage_k0": 0.5,
+      "coverage_k3": 0.5,
+      "coverage_k10": 0.5,
+      "source_edit": true,
+      "file": true,
+      "heading": true,
+      "line_k0": true,
+      "line_k3": true,
+      "line_k10": true
+    },
+    {
+      "task": "pyjanitor_1739",
+      "e4b_passed": false,
+      "min_line_distance": 0,
+      "coverage_k0": 0.615,
+      "coverage_k3": 0.615,
+      "coverage_k10": 0.615,
+      "source_edit": true,
+      "file": true,
+      "heading": true,
+      "line_k0": true,
+      "line_k3": true,
+      "line_k10": true
+    },
+    {
+      "task": "pyjanitor_1741",
+      "e4b_passed": false,
+      "min_line_distance": 28,
+      "coverage_k0": 0.0,
+      "coverage_k3": 0.0,
+      "coverage_k10": 0.0,
+      "source_edit": true,
+      "file": true,
+      "heading": false,
+      "line_k0": false,
+      "line_k3": false,
+      "line_k10": false
+    },
+    {
+      "task": "tox_4109",
+      "e4b_passed": false,
+      "min_line_distance": 0,
+      "coverage_k0": 1.0,
+      "coverage_k3": 1.0,
+      "coverage_k10": 1.0,
+      "source_edit": true,
+      "file": true,
+      "heading": true,
+      "line_k0": true,
+      "line_k3": true,
+      "line_k10": true
+    }
+  ]
+}

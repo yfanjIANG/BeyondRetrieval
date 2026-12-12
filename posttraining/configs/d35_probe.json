@@ -1,0 +1,21 @@
+{
+ "experiment_id": "D35",
+ "dev_variants": [
+  "A18"
+ ],
+ "package_variant": "A18",
+ "task_ids": [
+  "fastapi_11194"
+ ],
+ "task_note": "D35: one public competition task for the shared setup cells only; the D35 tasks are the SWE-Gym development tasks in posttraining/configs/d35_tasks.json that pass the D35-ENV controls.",
+ "model_name": "gemma-4-e4b-it-qat-w4a16-ct",
+ "session_ceiling_minutes": 90,
+ "run_copy_mode": "controls",
+ "wheel_dataset": "/kaggle/input/datasets/jyifan/gemma4-dev-test-wheels",
+ "intro": "# Gemma 4 Developer Agent\n\n## Current step: D35 \u2014 does naming the reference file let E4B fix more development tasks? (Gemma 4 E4B, base)\n\nD35 (EXPERIMENTS.md) is a diagnostic before any further post-training: with the file that the reference fix modifies named in the prompt, does the agent fix tasks it otherwise misses? It is not a submission and trains nothing.\n\n- **Tasks**: 30 frozen single-file development tasks (bokeh, conan, hydra, pydantic) not used in G10, whose issue does not already name the file; the ones that pass the D35-ENV controls.\n- **Arms**: A gets the issue (G10's exact message); B gets the same message plus one sentence, \"The reference fix modifies /testbed/<path>.\" No line numbers, function names, patch content or tests.\n- **Same for both arms**: model, tools, system prompt, limits (16 tool calls, 8,192 generated tokens, 600 s), temperature 1.0, thinking off, seeds, grader; a fresh root for every run; 4 runs per arm per task, arms side by side.\n- **Decision** (fixed before the run): per task, solved = at least 1 of 4 runs passes. Go when at least 5 tasks are solved only by B and a one-sided sign test gives p <= 0.05; not suitable when B solves at most 2 tasks; otherwise undecided. The reference file is a diagnostic only.\n- **Run**: GPU L4 x4, Internet off; attach the competition data, the wheelhouse, jyifan/gemma4-dev-test-wheels, Gemma 4 E4B (gemma-4-e4b-it-qat-w4a16-ct, V2) and this notebook's D35-ENV version output; keep `RUN_MODE = 'controls'` in the run copy; Save Version (Save & Run All).",
+ "sampling": {
+  "thinking": false,
+  "max_tokens": 8192
+ },
+ "controls_setup": true
+}

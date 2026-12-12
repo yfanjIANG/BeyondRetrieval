@@ -1,0 +1,87 @@
+{
+ "tasks": 44,
+ "e4b_passed_ci": [
+  0.409,
+  0.277,
+  0.556
+ ],
+ "d13_31b_passed_ci": [
+  0.841,
+  0.706,
+  0.921
+ ],
+ "paired": {
+  "both": 17,
+  "e4b_only": [
+   "feast_6860"
+  ],
+  "only_31b": 20,
+  "exact_mcnemar_p": 2.09808349609375e-05
+ },
+ "failure_classes": {
+  "empty patch": [
+   "great_tables_889",
+   "kedro_5793",
+   "py_shiny_2505"
+  ],
+  "module overwritten": [
+   "great_tables_872",
+   "great_tables_895"
+  ],
+  "collection error": [
+   "iceberg_python_3995"
+  ],
+  "31B also failed": [
+   "cachetools_424",
+   "great_tables_880",
+   "tox_4094",
+   "tox_4097"
+  ],
+  "wrong behaviour, same file as 31B": [
+   "feast_6874",
+   "filesystem_spec_2182",
+   "great_tables_867",
+   "great_tables_869",
+   "great_tables_873",
+   "great_tables_879",
+   "kedro_5791",
+   "kedro_5792",
+   "pint_2437",
+   "polars_29401",
+   "py_shiny_2510",
+   "pyjanitor_1739",
+   "pyjanitor_1741",
+   "tox_4109"
+  ],
+  "wrong behaviour, other file": [
+   "great_tables_874",
+   "pint_2434"
+  ]
+ },
+ "near_misses_le_2_hidden_failures": 15,
+ "calls_median_e4b_31b": [
+  8.0,
+  15.5
+ ],
+ "calls_wilcoxon_p": 9.282129874665012e-07,
+ "wall_median_e4b_31b": [
+  88.55,
+  228.89999999999998
+ ],
+ "wall_wilcoxon_p": 5.684341886080801e-13,
+ "failed_calls_median": 12.0,
+ "runs_with_failing_local_test_after_last_edit": {
+  "passed": 7,
+  "failed": 16,
+  "total": 23
+ },
+ "source_overwrites": [
+  "great_tables_872",
+  "great_tables_895"
+ ],
+ "parser_or_edit_failures_in_empty_patches": {
+  "py_shiny_2505": 2,
+  "kedro_5793": 3,
+  "great_tables_889": 4
+ }
+}

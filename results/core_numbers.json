@@ -1,0 +1,188 @@
+{
+  "D13_31B_pass": [
+    37,
+    44,
+    0.706,
+    0.921
+  ],
+  "D18_E4B_pass": [
+    18,
+    44,
+    0.277,
+    0.556
+  ],
+  "D20_E4B_pass": [
+    15,
+    44,
+    0.219,
+    0.489
+  ],
+  "D14_31B_T14_pass": [
+    2,
+    20,
+    0.028,
+    0.301
+  ],
+  "D18_vs_D20": {
+    "both": 11,
+    "D18_only": 7,
+    "D20_only": 4,
+    "neither": 22,
+    "flips": 11,
+    "flip_rate_ci": [
+      0.146,
+      0.394
+    ],
+    "mcnemar_p": 0.549,
+    "kappa": 0.469,
+    "single_run_sd": 2.35,
+    "two_run_difference_sd": 3.32,
+    "mde_1": [
+      6.3,
+      8.25,
+      10.35
+    ]
+  },
+  "D18_vs_D13": {
+    "both": 17,
+    "e4b_only": 1,
+    "31b_only": 20,
+    "mcnemar_p": 2.09808349609375e-05
+  },
+  "three_way_E4B_passes_by_31B": {
+    "31B pass": {
+      "0": 17,
+      "1": 10,
+      "2": 10
+    },
+    "31B fail": {
+      "0": 5,
+      "1": 1,
+      "2": 1
+    }
+  },
+  "flips_on_31B_solved": [
+    10,
+    11
+  ],
+  "ratio_E4B_over_31B_OOD45": {
+    "D18": 0.486,
+    "D20": 0.405,
+    "mean": 0.446
+  },
+  "median_calls": {
+    "D13": 15.5,
+    "D18": 8.0,
+    "D20": 8.0,
+    "D14": 28.0
+  },
+  "mean_wall_seconds": {
+    "D13": 236.8,
+    "D18": 99.4,
+    "D20": 107.4,
+    "D14": 313.8
+  },
+  "D14_runs_using_all_28_calls": 12,
+  "checks": [
+    {
+      "name": "D18 pass",
+      "recomputed": 18,
+      "main_session": 18,
+      "match": true
+    },
+    {
+      "name": "D20 pass",
+      "recomputed": 15,
+      "main_session": 15,
+      "match": true
+    },
+    {
+      "name": "D18 vs D13 31B-only",
+      "recomputed": 20,
+      "main_session": 20,
+      "match": true
+    },
+    {
+      "name": "D18 vs D13 both",
+      "recomputed": 17,
+      "main_session": 17,
+      "match": true
+    },
+    {
+      "name": "D18 vs D20 both",
+      "recomputed": 11,
+      "main_session": 11,
+      "match": true
+    },
+    {
+      "name": "D18 vs D20 D18-only",
+      "recomputed": 7,
+      "main_session": 7,
+      "match": true
+    },
+    {
+      "name": "D18 vs D20 D20-only",
+      "recomputed": 4,
+      "main_session": 4,
+      "match": true
+    },
+    {
+      "name": "McNemar D18/D20",
+      "recomputed": 0.549,
+      "main_session": 0.549,
+      "match": true
+    },
+    {
+      "name": "kappa D18/D20",
+      "recomputed": 0.469,
+      "main_session": 0.469,
+      "match": true
+    },
+    {
+      "name": "two-run SD",
+      "recomputed": 3.32,
+      "main_session": 3.32,
+      "match": true
+    },
+    {
+      "name": "3-way 31B pass",
+      "recomputed": [
+        17,
+        10,
+        10
+      ],
+      "main_session": [
+        17,
+        10,
+        10
+      ],
+      "match": true
+    },
+    {
+      "name": "3-way 31B fail",
+      "recomputed": [
+        5,
+        1,
+        1
+      ],
+      "main_session": [
+        5,
+        1,
+        1
+      ],
+      "match": true
+    },
+    {
+      "name": "median calls D18/D13",
+      "recomputed": [
+        8.0,
+        15.5
+      ],
+      "main_session": [
+        8.0,
+        15.5
+      ],
+      "match": true
+    }
+  ]
+}

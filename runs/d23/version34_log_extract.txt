@@ -1,0 +1,59 @@
+# D23 (G3) raw results, read from the Kaggle log of Version 34 ("D23 dev run - A18 vs A24 (LoRA) on OOD-45") on 2026-10-25.
+# Run: Save & Run All, GPU L4 x4, started 2026-10-25 ~00:56 UTC, "Successfully ran in 12786.1s".
+# Setup log: "OOD45: 44 tasks, statement g1, wheel set x86_64-cp312, tasks d9963c0c6c59, harness 6d9e963a798e" (same pins as D13/D18/D19);
+# "ENV-05: sandbox venvs get a pytest launcher that runs under the venv interpreter";
+# "D23: A24 adapter installed from /kaggle/input/notebooks/jyifan/gemma-4-developer-agent-jyifan/g2_agent/adapters/a24 (sha256 f9eb182730cd...); served adapter variant A24".
+# The session ceiling (240 min) stopped the run after 32 of 44 tasks: tasks 33-44 (kedro_5793 ... great_tables_895) log "not run (session limit)" for both arms.
+# Bundle: /kaggle/working/d23_bundle.zip (56047891 bytes), not downloaded.
+# The log does not print the vLLM adapter list; A24's behaviour differs from A18 on every task, so the adapter route was active.
+# Extracted with a page script (RESULT lines and summary cells); '=' shown as ':'.
+
+Per-task status, task order as in the log (P passed, F test_failed, N not_verified):
+tasks: apprise_1747 cachetools_424 feast_6859 filesystem_spec_2169 great_tables_865 iceberg_python_3995 kedro_5790 kedro_viz_2786 nox_1188 pdm_3902 pint_2434 plotnine_1129 polars_29401 py_shiny_2505 pyjanitor_1739 tox_4094 feast_6860 filesystem_spec_2170 great_tables_867 iceberg_python_4005 kedro_5791 pint_2437 py_shiny_2510 pyjanitor_1741 tox_4097 feast_6874 filesystem_spec_2182 great_tables_869 kedro_5792 tox_4109 filesystem_spec_2183 great_tables_872
+A18: PFFPPFFFPPFPFFFFFPNPFNPFFFFNFFPF
+A24: PNFPPFNNPFFPNFNFFPFPFNPNNFPNNFPF
+
+Per task: status,calls,wall s,first edit call (A18 | A24)
+apprise_1747 P,8,77,6 | P,28,143,7
+cachetools_424 F,10,74,7 | N,28,219,None
+feast_6859 F,5,129,4 | F,28,325,18
+filesystem_spec_2169 P,6,133,5 | P,5,58,4
+great_tables_865 P,7,107,5 | P,11,67,10
+iceberg_python_3995 F,12,189,8 | F,28,108,6
+kedro_5790 F,8,88,4 | N,12,490,None
+kedro_viz_2786 F,14,124,13 | N,28,80,None
+nox_1188 P,7,40,5 | P,25,254,19
+pdm_3902 P,7,57,3 | F,16,491,6
+pint_2434 F,16,119,13 | F,28,493,18
+plotnine_1129 P,6,72,3 | P,9,57,6
+polars_29401 F,9,98,5 | N,28,124,None
+py_shiny_2505 F,13,149,12 | F,17,518,9
+pyjanitor_1739 F,9,180,5 | N,13,497,5
+tox_4094 F,7,140,3 | F,28,497,8
+feast_6860 F,8,90,4 | F,10,522,5
+filesystem_spec_2170 P,3,57,2 | P,3,56,2
+great_tables_867 N,20,255,10 | F,15,85,12
+iceberg_python_4005 P,5,70,3 | P,28,147,2
+kedro_5791 F,15,477,6 | F,14,518,6
+pint_2437 N,9,68,7 | N,28,84,None
+py_shiny_2510 P,7,92,3 | P,5,70,3
+pyjanitor_1741 F,12,105,9 | N,28,436,None
+tox_4097 F,11,91,11 | N,28,484,None
+feast_6874 F,10,131,7 | F,5,97,3
+filesystem_spec_2182 F,4,89,4 | P,28,272,6
+great_tables_869 N,8,365,None | N,28,176,None
+kedro_5792 F,10,121,10 | N,28,116,None
+tox_4109 F,3,80,3 | F,9,508,7
+filesystem_spec_2183 P,8,67,7 | P,5,63,4
+great_tables_872 F,9,106,None | F,12,115,7
+
+Summary cells:
+DEV_SUMMARY A18 run 32, resolved 10, verified 29, nonempty_patches 30, mean_wall 126.1, max_wall 476.9, runs_without_successful_edit 2, median_first_edit_call 5, parser_errors 1, projected_hours_upper_bound 4.2
+DEV_SUMMARY A24 run 32, resolved 10, verified 22, nonempty_patches 23, mean_wall 255.2, max_wall 521.5, runs_without_successful_edit 9, median_first_edit_call 6, parser_errors 0, projected_hours_upper_bound 8.51
+TIMING A18 mean 125.7 s, median 101.2, max 476.3, cap hits time 0 / calls 0 / turns 0, projected 4.82 h, meets time rule
+TIMING A24 mean 254.8 s, median 161.1, max 520.8, cap hits time 9 / calls 7 / turns 5, projected 9.77 h, meets time rule (5-min cap: 7.57 h, 10 passes)
+EDIT_SUMMARY A18 traced 32, broken_code [great_tables_867, pint_2437], median_first_source_edit 5, no_source_edit 3, reads 122, rereads 38, reread_share 0.311
+EDIT_SUMMARY A24 traced 32, broken_code [], median_first_source_edit 8, no_source_edit 9, reads 316, rereads 203, reread_share 0.642
+
+Paired on the 32 tasks run: A24 wins 1 (filesystem_spec_2182), loses 1 (pdm_3902), ties 30.
+Same 32 tasks in D19 (Version 28): A18 14/32 (here 10/32).

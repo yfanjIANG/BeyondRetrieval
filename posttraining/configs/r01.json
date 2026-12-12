@@ -1,0 +1,21 @@
+{
+ "experiment_id": "R01",
+ "dev_variants": [
+  "A18"
+ ],
+ "package_variant": "A18",
+ "controls_setup": true,
+ "task_ids": [
+  "fastapi_11194"
+ ],
+ "task_note": "R01 tasks: one T16 training task for the shared setup cells only; the training data is the D27 output.",
+ "model_name": "gemma-4-e4b-it-qat-w4a16-ct",
+ "session_ceiling_minutes": 150,
+ "run_copy_mode": "controls",
+ "wheel_dataset": "/kaggle/input/datasets/jyifan/gemma4-dev-test-wheels",
+ "intro": "# Gemma 4 Developer Agent\n\n## Current step: R01 \u2014 RFT baseline on Gemma 4 E4B (GRPO line)\n\nGRPO line (EXPERIMENTS.md, \"GRPO \u7ebf\"). SFT of base E4B on D27's passing samples of T16 training tasks (at most 2 distinct patches per task; held-out tasks never enter), on the exact tokens vLLM generated (thinking and answer) after the exact prompt tokens. G2's recipe: LoRA r 16 / alpha 16, AdamW lr 1e-4, 2 epochs, loss on response tokens only. It trains an adapter for D28; it is not a submission and does not evaluate anything.\n\n- **Data**: the D27 notebook output (Version 43, `d27_samples/samples.jsonl` and `prompt_token_ids.json`). The one listed task only feeds the shared setup cells; R01 does not use it.\n- **Outputs**: `/kaggle/working/r01_out/adapters/r01` (vLLM layout), `r01_out/r01_result.json` and `r01_bundle.zip`; the `R01_DATA` line also records D27's generated-token counts for sizing R02.\n- **Run**: GPU L4 x4; attach the competition data, the wheelhouse, jyifan/gemma4-dev-test-wheels, Gemma 4 E4B (gemma-4-e4b-it-qat-w4a16-ct, V2) and the D27 notebook output; keep `RUN_MODE = 'controls'` in the run copy; Save Version (Save & Run All).",
+ "sampling": {
+  "thinking": true,
+  "max_tokens": 8192
+ }
+}

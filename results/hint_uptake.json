@@ -1,0 +1,1998 @@
+{
+  "tasks": {
+    "apprise_1747": {
+      "a18": {
+        "resolved": true,
+        "status": "SUCCESS",
+        "source_files_changed": [
+          "apprise/plugins/office365.py"
+        ],
+        "hinted_files_touched": [
+          "apprise/plugins/office365.py"
+        ],
+        "file_uptake": true,
+        "scope_uptake": true,
+        "edited_scopes": {
+          "apprise/plugins/office365.py": [
+            "NotifyOffice365.send"
+          ]
+        },
+        "scope_method": {
+          "apprise/plugins/office365.py": "indent"
+        }
+      },
+      "a27": {
+        "resolved": true,
+        "status": "SUCCESS",
+        "source_files_changed": [
+          "apprise/plugins/office365.py"
+        ],
+        "hinted_files_touched": [
+          "apprise/plugins/office365.py"
+        ],
+        "file_uptake": true,
+        "scope_uptake": true,
+        "edited_scopes": {
+          "apprise/plugins/office365.py": [
+            "NotifyOffice365.send"
+          ]
+        },
+        "scope_method": {
+          "apprise/plugins/office365.py": "indent"
+        }
+      },
+      "hinted": [
+        {
+          "file": "apprise/plugins/office365.py",
+          "scopes": [
+            "NotifyOffice365.send"
+          ]
+        }
+      ]
+    },
+    "cachetools_424": {
+      "a18": {
+        "resolved": false,
+        "status": "SUCCESS",
+        "source_files_changed": [
+          "src/cachetools/__init__.py"
+        ],
+        "hinted_files_touched": [
+          "src/cachetools/__init__.py"
+        ],
+        "file_uptake": true,
+        "scope_uptake": true,
+        "edited_scopes": {
+          "src/cachetools/__init__.py": [
+            "RRCache.popitem"
+          ]
+        },
+        "scope_method": {
+          "src/cachetools/__init__.py": "indent"
+        }
+      },
+      "a27": {
+        "resolved": false,
+        "status": "SUCCESS",
+        "source_files_changed": [
+          "src/cachetools/__init__.py"
+        ],
+        "hinted_files_touched": [
+          "src/cachetools/__init__.py"
+        ],
+        "file_uptake": true,
+        "scope_uptake": null,
+        "edited_scopes": {
+          "src/cachetools/__init__.py": [
+            null
+          ]
+        },
+        "scope_method": {
+          "src/cachetools/__init__.py": "indent"
+        }
+      },
+      "hinted": [
+        {
+          "file": "src/cachetools/__init__.py",
+          "scopes": [
+            "RRCache.popitem"
+          ]
+        }
+      ]
+    },
+    "feast_6859": {
+      "a18": {
+        "resolved": true,
+        "status": "SUCCESS",
+        "source_files_changed": [
+          "sdk/python/feast/aggregation/__init__.py"
+        ],
+        "hinted_files_touched": [
+          "sdk/python/feast/aggregation/__init__.py"
+        ],
+        "file_uptake": true,
+        "scope_uptake": true,
+        "edited_scopes": {
+          "sdk/python/feast/aggregation/__init__.py": [
+            "Aggregation.from_proto"
+          ]
+        },
+        "scope_method": {
+          "sdk/python/feast/aggregation/__init__.py": "ast"
+        }
+      },
+      "a27": {
+        "resolved": true,
+        "status": "SUCCESS",
+        "source_files_changed": [
+          "sdk/python/feast/aggregation/__init__.py"
+        ],
+        "hinted_files_touched": [
+          "sdk/python/feast/aggregation/__init__.py"
+        ],
+        "file_uptake": true,
+        "scope_uptake": true,
+        "edited_scopes": {
+          "sdk/python/feast/aggregation/__init__.py": [
+            "Aggregation.from_proto"
+          ]
+        },
+        "scope_method": {
+          "sdk/python/feast/aggregation/__init__.py": "ast"
+        }
+      },
+      "hinted": [
+        {
+          "file": "sdk/python/feast/aggregation/__init__.py",
+          "scopes": [
+            "Aggregation.from_proto"
+          ]
+        }
+      ]
+    },
+    "feast_6860": {
+      "a18": {
+        "resolved": false,
+        "status": "SUCCESS",
+        "source_files_changed": [
+          "sdk/python/feast/online_response.py"
+        ],
+        "hinted_files_touched": [
+          "sdk/python/feast/online_response.py"
+        ],
+        "file_uptake": true,
+        "scope_uptake": true,
+        "edited_scopes": {
+          "sdk/python/feast/online_response.py": [
+            "OnlineResponse.to_tensor"
+          ]
+        },
+        "scope_method": {
+          "sdk/python/feast/online_response.py": "indent"
+        }
+      },
+      "a27": {
+        "resolved": false,
+        "status": "SUCCESS",
+        "source_files_changed": [
+          "sdk/python/feast/online_response.py"
+        ],
+        "hinted_files_touched": [
+          "sdk/python/feast/online_response.py"
+        ],
+        "file_uptake": true,
+        "scope_uptake": true,
+        "edited_scopes": {
+          "sdk/python/feast/online_response.py": [
+            "OnlineResponse.__init__",
+            "OnlineResponse.to_dict",
+            "OnlineResponse",
+            "OnlineResponse.to_tensor",
+            "module level",
+            "_convert_uuids_for_arrow"
+          ]
+        },
+        "scope_method": {
+          "sdk/python/feast/online_response.py": "indent"
+        }
+      },
+      "hinted": [
+        {
+          "file": "sdk/python/feast/online_response.py",
+          "scopes": [
+            "OnlineResponse.to_tensor"
+          ]
+        }
+      ]
+    },
+    "feast_6874": {
+      "a18": {
+        "resolved": false,
+        "status": "SUCCESS",
+        "source_files_changed": [
+          "sdk/python/feast/data_source.py"
+        ],
+        "hinted_files_touched": [
+          "sdk/python/feast/data_source.py"
+        ],
+        "file_uptake": true,
+        "scope_uptake": false,
+        "edited_scopes": {
+          "sdk/python/feast/data_source.py": [
+            "KafkaOptions.to_proto"
+          ]
+        },
+        "scope_method": {
+          "sdk/python/feast/data_source.py": "indent"
+        }
+      },
+      "a27": {
+        "resolved": false,
+        "status": "SUCCESS",
+        "source_files_changed": [
+          "sdk/python/feast/data_source.py"
+        ],
+        "hinted_files_touched": [
+          "sdk/python/feast/data_source.py"
+        ],
+        "file_uptake": true,
+        "scope_uptake": true,
+        "edited_scopes": {
+          "sdk/python/feast/data_source.py": [
+            "KafkaOptions.__init__"
+          ]
+        },
+        "scope_method": {
+          "sdk/python/feast/data_source.py": "indent"
+        }
+      },
+      "hinted": [
+        {
+          "file": "sdk/python/feast/data_source.py",
+          "scopes": [
+            "KafkaOptions.__init__",
+            "KafkaOptions.from_proto",
+            "KafkaSource.from_proto"
+          ]
+        }
+      ]
+    },
+    "filesystem_spec_2169": {
+      "a18": {
+        "resolved": true,
+        "status": "SUCCESS",
+        "source_files_changed": [
+          "fsspec/utils.py"
+        ],
+        "hinted_files_touched": [
+          "fsspec/utils.py"
+        ],
+        "file_uptake": true,
+        "scope_uptake": true,
+        "edited_scopes": {
+          "fsspec/utils.py": [
+            "get_file_extension"
+          ]
+        },
+        "scope_method": {
+          "fsspec/utils.py": "indent"
+        }
+      },
+      "a27": {
+        "resolved": true,
+        "status": "SUCCESS",
+        "source_files_changed": [
+          "fsspec/utils.py"
+        ],
+        "hinted_files_touched": [
+          "fsspec/utils.py"
+        ],
+        "file_uptake": true,
+        "scope_uptake": true,
+        "edited_scopes": {
+          "fsspec/utils.py": [
+            "get_file_extension"
+          ]
+        },
+        "scope_method": {
+          "fsspec/utils.py": "indent"
+        }
+      },
+      "hinted": [
+        {
+          "file": "fsspec/utils.py",
+          "scopes": [
+            "get_file_extension"
+          ]
+        }
+      ]
+    },
+    "filesystem_spec_2170": {
+      "a18": {
+        "resolved": true,
+        "status": "SUCCESS",
+        "source_files_changed": [
+          "fsspec/utils.py"
+        ],
+        "hinted_files_touched": [
+          "fsspec/utils.py"
+        ],
+        "file_uptake": true,
+        "scope_uptake": true,
+        "edited_scopes": {
+          "fsspec/utils.py": [
+            "infer_storage_options"
+          ]
+        },
+        "scope_method": {
+          "fsspec/utils.py": "indent"
+        }
+      },
+      "a27": {
+        "resolved": true,
+        "status": "SUCCESS",
+        "source_files_changed": [
+          "fsspec/utils.py"
+        ],
+        "hinted_files_touched": [
+          "fsspec/utils.py"
+        ],
+        "file_uptake": true,
+        "scope_uptake": true,
+        "edited_scopes": {
+          "fsspec/utils.py": [
+            "infer_storage_options"
+          ]
+        },
+        "scope_method": {
+          "fsspec/utils.py": "indent"
+        }
+      },
+      "hinted": [
+        {
+          "file": "fsspec/utils.py",
+          "scopes": [
+            "infer_storage_options"
+          ]
+        }
+      ]
+    },
+    "filesystem_spec_2182": {
+      "a18": {
+        "resolved": false,
+        "status": "SUCCESS",
+        "source_files_changed": [
+          "fsspec/implementations/cached.py"
+        ],
+        "hinted_files_touched": [
+          "fsspec/implementations/cached.py"
+        ],
+        "file_uptake": true,
+        "scope_uptake": null,
+        "edited_scopes": {
+          "fsspec/implementations/cached.py": [
+            null
+          ]
+        },
+        "scope_method": {
+          "fsspec/implementations/cached.py": "indent"
+        }
+      },
+      "a27": {
+        "resolved": true,
+        "status": "SUCCESS",
+        "source_files_changed": [
+          "fsspec/implementations/cached.py"
+        ],
+        "hinted_files_touched": [
+          "fsspec/implementations/cached.py"
+        ],
+        "file_uptake": true,
+        "scope_uptake": null,
+        "edited_scopes": {
+          "fsspec/implementations/cached.py": [
+            null
+          ]
+        },
+        "scope_method": {
+          "fsspec/implementations/cached.py": "indent"
+        }
+      },
+      "hinted": [
+        {
+          "file": "fsspec/implementations/cached.py",
+          "scopes": [
+            "CachingFileSystem.clear_expired_cache"
+          ]
+        }
+      ]
+    },
+    "filesystem_spec_2183": {
+      "a18": {
+        "resolved": true,
+        "status": "SUCCESS",
+        "source_files_changed": [
+          "fsspec/caching.py"
+        ],
+        "hinted_files_touched": [
+          "fsspec/caching.py"
+        ],
+        "file_uptake": true,
+        "scope_uptake": true,
+        "edited_scopes": {
+          "fsspec/caching.py": [
+            "BytesCache._fetch"
+          ]
+        },
+        "scope_method": {
+          "fsspec/caching.py": "indent"
+        }
+      },
+      "a27": {
+        "resolved": true,
+        "status": "SUCCESS",
+        "source_files_changed": [
+          "fsspec/caching.py"
+        ],
+        "hinted_files_touched": [
+          "fsspec/caching.py"
+        ],
+        "file_uptake": true,
+        "scope_uptake": true,
+        "edited_scopes": {
+          "fsspec/caching.py": [
+            "BytesCache._fetch"
+          ]
+        },
+        "scope_method": {
+          "fsspec/caching.py": "indent"
+        }
+      },
+      "hinted": [
+        {
+          "file": "fsspec/caching.py",
+          "scopes": [
+            "BytesCache._fetch"
+          ]
+        }
+      ]
+    },
+    "great_tables_865": {
+      "a18": {
+        "resolved": true,
+        "status": "SUCCESS",
+        "source_files_changed": [
+          "great_tables/_spanners.py"
+        ],
+        "hinted_files_touched": [
+          "great_tables/_spanners.py"
+        ],
+        "file_uptake": true,
+        "scope_uptake": true,
+        "edited_scopes": {
+          "great_tables/_spanners.py": [
+            "tab_spanner"
+          ]
+        },
+        "scope_method": {
+          "great_tables/_spanners.py": "indent"
+        }
+      },
+      "a27": {
+        "resolved": true,
+        "status": "SUCCESS",
+        "source_files_changed": [
+          "great_tables/_spanners.py"
+        ],
+        "hinted_files_touched": [
+          "great_tables/_spanners.py"
+        ],
+        "file_uptake": true,
+        "scope_uptake": true,
+        "edited_scopes": {
+          "great_tables/_spanners.py": [
+            "tab_spanner"
+          ]
+        },
+        "scope_method": {
+          "great_tables/_spanners.py": "indent"
+        }
+      },
+      "hinted": [
+        {
+          "file": "great_tables/_spanners.py",
+          "scopes": [
+            "tab_spanner"
+          ]
+        }
+      ]
+    },
+    "great_tables_867": {
+      "a18": {
+        "resolved": false,
+        "status": "SUCCESS",
+        "source_files_changed": [
+          "great_tables/_utils_nanoplots.py"
+        ],
+        "hinted_files_touched": [
+          "great_tables/_utils_nanoplots.py"
+        ],
+        "file_uptake": true,
+        "scope_uptake": true,
+        "edited_scopes": {
+          "great_tables/_utils_nanoplots.py": [
+            "module level",
+            "_generate_nanoplot"
+          ]
+        },
+        "scope_method": {
+          "great_tables/_utils_nanoplots.py": "indent"
+        }
+      },
+      "a27": {
+        "resolved": true,
+        "status": "SUCCESS",
+        "source_files_changed": [
+          "great_tables/_utils_nanoplots.py"
+        ],
+        "hinted_files_touched": [
+          "great_tables/_utils_nanoplots.py"
+        ],
+        "file_uptake": true,
+        "scope_uptake": true,
+        "edited_scopes": {
+          "great_tables/_utils_nanoplots.py": [
+            "module level",
+            "_generate_nanoplot"
+          ]
+        },
+        "scope_method": {
+          "great_tables/_utils_nanoplots.py": "indent"
+        }
+      },
+      "hinted": [
+        {
+          "file": "great_tables/_utils_nanoplots.py",
+          "scopes": [
+            "module level",
+            "_generate_nanoplot"
+          ]
+        }
+      ]
+    },
+    "great_tables_869": {
+      "a18": {
+        "resolved": false,
+        "status": "SUCCESS",
+        "source_files_changed": [],
+        "hinted_files_touched": [],
+        "file_uptake": false,
+        "scope_uptake": null,
+        "edited_scopes": {},
+        "scope_method": {}
+      },
+      "a27": {
+        "resolved": false,
+        "status": "SUCCESS",
+        "source_files_changed": [
+          "great_tables/_formats.py"
+        ],
+        "hinted_files_touched": [
+          "great_tables/_formats.py"
+        ],
+        "file_uptake": true,
+        "scope_uptake": true,
+        "edited_scopes": {
+          "great_tables/_formats.py": [
+            "_get_date_formats_dict"
+          ]
+        },
+        "scope_method": {
+          "great_tables/_formats.py": "indent"
+        }
+      },
+      "hinted": [
+        {
+          "file": "great_tables/_formats.py",
+          "scopes": [
+            "_get_date_formats_dict"
+          ]
+        }
+      ]
+    },
+    "great_tables_872": {
+      "a18": {
+        "resolved": false,
+        "status": "SUCCESS",
+        "source_files_changed": [
+          "great_tables/_text.py"
+        ],
+        "hinted_files_touched": [
+          "great_tables/_text.py"
+        ],
+        "file_uptake": true,
+        "scope_uptake": true,
+        "edited_scopes": {
+          "great_tables/_text.py": [
+            "_latex_escape"
+          ]
+        },
+        "scope_method": {
+          "great_tables/_text.py": "indent"
+        }
+      },
+      "a27": {
+        "resolved": false,
+        "status": "SUCCESS",
+        "source_files_changed": [
+          "great_tables/_text.py"
+        ],
+        "hinted_files_touched": [
+          "great_tables/_text.py"
+        ],
+        "file_uptake": true,
+        "scope_uptake": true,
+        "edited_scopes": {
+          "great_tables/_text.py": [
+            "_latex_escape"
+          ]
+        },
+        "scope_method": {
+          "great_tables/_text.py": "indent"
+        }
+      },
+      "hinted": [
+        {
+          "file": "great_tables/_text.py",
+          "scopes": [
+            "module level",
+            "_latex_escape"
+          ]
+        }
+      ]
+    },
+    "iceberg_python_3995": {
+      "a18": {
+        "resolved": true,
+        "status": "SUCCESS",
+        "source_files_changed": [
+          "pyiceberg/expressions/visitors.py"
+        ],
+        "hinted_files_touched": [
+          "pyiceberg/expressions/visitors.py"
+        ],
+        "file_uptake": true,
+        "scope_uptake": true,
+        "edited_scopes": {
+          "pyiceberg/expressions/visitors.py": [
+            "module level",
+            "_RewriteToDNF.visit_and"
+          ]
+        },
+        "scope_method": {
+          "pyiceberg/expressions/visitors.py": "indent"
+        }
+      },
+      "a27": {
+        "resolved": false,
+        "status": "SUCCESS",
+        "source_files_changed": [
+          "pyiceberg/expressions/visitors.py"
+        ],
+        "hinted_files_touched": [
+          "pyiceberg/expressions/visitors.py"
+        ],
+        "file_uptake": true,
+        "scope_uptake": "rewrite",
+        "edited_scopes": {
+          "pyiceberg/expressions/visitors.py": [
+            "module level",
+            "BooleanExpressionVisitor.visit_and",
+            "visit",
+            "_",
+            "bind",
+            "BindVisitor",
+            "BindVisitor.__init__",
+            "BindVisitor.visit_true",
+            "BindVisitor.visit_false",
+            "BindVisitor.visit_not",
+            "BindVisitor.visit_and",
+            "BindVisitor.visit_or",
+            "BindVisitor.visit_unbound_predicate",
+            "BindVisitor.visit_bound_predicate",
+            "BoundBooleanExpressionVisitor",
+            "BoundBooleanExpressionVisitor.visit_in",
+            "BoundBooleanExpressionVisitor.visit_not_in",
+            "BoundBooleanExpressionVisitor.visit_is_nan",
+            "BoundBooleanExpressionVisitor.visit_not_nan",
+            "BoundBooleanExpressionVisitor.visit_is_null",
+            "BoundBooleanExpressionVisitor.visit_not_null",
+            "BoundBooleanExpressionVisitor.visit_equal",
+            "BoundBooleanExpressionVisitor.visit_not_equal",
+            "BoundBooleanExpressionVisitor.visit_greater_than_or_equal",
+            "BoundBooleanExpressionVisitor.visit_greater_than",
+            "BoundBooleanExpressionVisitor.visit_less_than",
+            "BoundBooleanExpressionVisitor.visit_less_than_or_equal",
+            "BoundBooleanExpressionVisitor.visit_true",
+            "BoundBooleanExpressionVisitor.visit_false",
+            "BoundBooleanExpressionVisitor.visit_not",
+            "BoundBooleanExpressionVisitor.visit_and",
+            "BoundBooleanExpressionVisitor.visit_or",
+            "BoundBooleanExpressionVisitor.visit_starts_with",
+            "BoundBooleanExpressionVisitor.visit_not_starts_with",
+            "BoundBooleanExpressionVisitor.visit_unbound_predicate",
+            "BoundBooleanExpressionVisitor.visit_bound_predicate",
+            "visit_bound_predicate",
+            "rewrite_not",
+            "_RewriteNotVisitor",
+            "_RewriteNotVisitor.visit_true",
+            "_RewriteNotVisitor.visit_false",
+            "_RewriteNotVisitor.visit_not",
+            "_RewriteNotVisitor.visit_and",
+            "_RewriteNotVisitor.visit_or",
+            "_RewriteNotVisitor.visit_unbound_predicate",
+            "_RewriteNotVisitor.visit_bound_predicate",
+            "expression_evaluator",
+            "_ExpressionEvaluator",
+            "_ExpressionEvaluator.__init__",
+            "_ExpressionEvaluator.eval",
+            "_ExpressionEvaluationVisitor",
+            "_ExpressionEvaluationVisitor.__init__",
+            "_ExpressionEvaluationVisitor.visit_in",
+            "_ExpressionEvaluationVisitor.visit_not_in",
+            "_ExpressionEvaluationVisitor.visit_is_nan",
+            "_ExpressionEvaluationVisitor.visit_not_nan",
+            "_ExpressionEvaluationVisitor.visit_is_null",
+            "_ExpressionEvaluationVisitor.visit_not_null",
+            "_ExpressionEvaluationVisitor.visit_equal",
+            "_ExpressionEvaluationVisitor.visit_not_equal",
+            "_ExpressionEvaluationVisitor.visit_greater_than_or_equal",
+            "_ExpressionEvaluationVisitor.visit_greater_than",
+            "_ExpressionEvaluationVisitor.visit_less_than",
+            "_ExpressionEvaluationVisitor.visit_less_than_or_equal",
+            "_ExpressionEvaluationVisitor.visit_starts_with",
+            "_ExpressionEvaluationVisitor.visit_not_starts_with",
+            "_ExpressionEvaluationVisitor.visit_true",
+            "_ExpressionEvaluationVisitor.visit_false",
+            "_ExpressionEvaluationVisitor.visit_not",
+            "_ExpressionEvaluationVisitor.visit_and",
+            "_ExpressionEvaluationVisitor.visit_or",
+            "_from_byte_buffer",
+            "_ManifestEvalVisitor",
+            "_ManifestEvalVisitor.__init__",
+            "_ManifestEvalVisitor.eval",
+            "_ManifestEvalVisitor.visit_in",
+            "_ManifestEvalVisitor.visit_not_in",
+            "_ManifestEvalVisitor.visit_is_nan",
+            "_ManifestEvalVisitor.visit_not_nan",
+            "_ManifestEvalVisitor.visit_is_null",
+            "_ManifestEvalVisitor.visit_not_null",
+            "_ManifestEvalVisitor.visit_equal",
+            "_ManifestEvalVisitor.visit_not_equal",
+            "_ManifestEvalVisitor.visit_greater_than_or_equal",
+            "_ManifestEvalVisitor.visit_greater_than",
+            "_ManifestEvalVisitor.visit_less_than",
+            "_ManifestEvalVisitor.visit_less_than_or_equal",
+            "_ManifestEvalVisitor.visit_starts_with",
+            "_ManifestEvalVisitor.visit_not_starts_with",
+            "_ManifestEvalVisitor.visit_true",
+            "_ManifestEvalVisitor.visit_false",
+            "_ManifestEvalVisitor.visit_not",
+            "_ManifestEvalVisitor.visit_and",
+            "_ManifestEvalVisitor.visit_or",
+            "manifest_evaluator",
+            "ProjectionEvaluator",
+            "ProjectionEvaluator.__init__",
+            "ProjectionEvaluator.project",
+            "ProjectionEvaluator.visit_true",
+            "ProjectionEvaluator.visit_false",
+            "ProjectionEvaluator.visit_not",
+            "ProjectionEvaluator.visit_and",
+            "ProjectionEvaluator.visit_or",
+            "ProjectionEvaluator.visit_unbound_predicate",
+            "InclusiveProjection",
+            "InclusiveProjection.visit_bound_predicate",
+            "inclusive_projection",
+            "_ColumnNameTranslator",
+            "_ColumnNameTranslator.__init__",
+            "_ColumnNameTranslator.visit_true",
+            "_ColumnNameTranslator.visit_false",
+            "_ColumnNameTranslator.visit_not",
+            "_ColumnNameTranslator.visit_and",
+            "_ColumnNameTranslator.visit_or",
+            "_ColumnNameTranslator.visit_unbound_predicate",
+            "_ColumnNameTranslator.visit_bound_predicate",
+            "translate_column_names",
+            "_ExpressionFieldIDs",
+            "_ExpressionFieldIDs.visit_true",
+            "_ExpressionFieldIDs.visit_false",
+            "_ExpressionFieldIDs.visit_not",
+            "_ExpressionFieldIDs.visit_and",
+            "_ExpressionFieldIDs.visit_or",
+            "_ExpressionFieldIDs.visit_unbound_predicate",
+            "_ExpressionFieldIDs.visit_bound_predicate",
+            "extract_field_ids",
+            "_RewriteToDNF",
+            "_RewriteToDNF.visit_true",
+            "_RewriteToDNF.visit_false",
+            "_RewriteToDNF.visit_not",
+            "_RewriteToDNF.visit_and",
+            "_RewriteToDNF.visit_or",
+            "_RewriteToDNF.visit_unbound_predicate",
+            "_RewriteToDNF.visit_bound_predicate",
+            "rewrite_to_dnf",
+            "ExpressionToPlainFormat",
+            "ExpressionToPlainFormat.__init__",
+            "ExpressionToPlainFormat._cast_if_necessary",
+            "ExpressionToPlainFormat.visit_in",
+            "ExpressionToPlainFormat.visit_not_in",
+            "ExpressionToPlainFormat.visit_is_nan",
+            "ExpressionToPlainFormat.visit_not_nan",
+            "ExpressionToPlainFormat.visit_is_null",
+            "ExpressionToPlainFormat.visit_not_null",
+            "ExpressionToPlainFormat.visit_equal",
+            "ExpressionToPlainFormat.visit_not_equal",
+            "ExpressionToPlainFormat.visit_greater_than_or_equal",
+            "ExpressionToPlainFormat.visit_greater_than",
+            "ExpressionToPlainFormat.visit_less_than",
+            "ExpressionToPlainFormat.visit_less_than_or_equal",
+            "ExpressionToPlainFormat.visit_starts_with",
+            "ExpressionToPlainFormat.visit_not_starts_with",
+            "ExpressionToPlainFormat.visit_true",
+            "ExpressionToPlainFormat.visit_false",
+            "ExpressionToPlainFormat.visit_not",
+            "ExpressionToPlainFormat.visit_and",
+            "ExpressionToPlainFormat.visit_or",
+            "expression_to_plain_format",
+            "_MetricsEvaluationVisitor",
+            "_MetricsEvaluationVisitor.__init__",
+            "_MetricsEvaluationVisitor.visit_true",
+            "_MetricsEvaluationVisitor.visit_false",
+            "_MetricsEvaluationVisitor.visit_not",
+            "_MetricsEvaluationVisitor.visit_and",
+            "_MetricsEvaluationVisitor.visit_or",
+            "_MetricsEvaluationVisitor._contains_nulls_only",
+            "_MetricsEvaluationVisitor._contains_nans_only",
+            "_MetricsEvaluationVisitor._is_nan",
+            "_InclusiveMetricsEvaluator",
+            "_InclusiveMetricsEvaluator.__init__",
+            "_InclusiveMetricsEvaluator.eval",
+            "_InclusiveMetricsEvaluationVisitor",
+            "_InclusiveMetricsEvaluationVisitor._may_contain_null",
+            "_InclusiveMetricsEvaluationVisitor._contains_nans_only",
+            "_InclusiveMetricsEvaluationVisitor.visit_is_null",
+            "_InclusiveMetricsEvaluationVisitor.visit_not_null",
+            "_InclusiveMetricsEvaluationVisitor.visit_is_nan",
+            "_InclusiveMetricsEvaluationVisitor.visit_not_nan",
+            "_InclusiveMetricsEvaluationVisitor.visit_less_than",
+            "_InclusiveMetricsEvaluationVisitor.visit_less_than_or_equal",
+            "_InclusiveMetricsEvaluationVisitor.visit_greater_than",
+            "_InclusiveMetricsEvaluationVisitor.visit_greater_than_or_equal",
+            "_InclusiveMetricsEvaluationVisitor.visit_equal",
+            "_InclusiveMetricsEvaluationVisitor.visit_not_equal",
+            "_InclusiveMetricsEvaluationVisitor.visit_in",
+            "_InclusiveMetricsEvaluationVisitor.visit_not_in",
+            "_InclusiveMetricsEvaluationVisitor.visit_starts_with",
+            "_InclusiveMetricsEvaluationVisitor.visit_not_starts_with",
+            "strict_projection",
+            "StrictProjection",
+            "StrictProjection.visit_bound_predicate",
+            "_StrictMetricsEvaluator",
+            "_StrictMetricsEvaluator.__init__",
+            "_StrictMetricsEvaluator.eval",
+            "_StrictMetricsEvaluationVisitor",
+            "_StrictMetricsEvaluationVisitor.__init__",
+            "_StrictMetricsEvaluationVisitor.visit_is_null",
+            "_StrictMetricsEvaluationVisitor.visit_not_null",
+            "_StrictMetricsEvaluationVisitor.visit_is_nan",
+            "_StrictMetricsEvaluationVisitor.visit_not_nan",
+            "_StrictMetricsEvaluationVisitor.visit_less_than",
+            "_StrictMetricsEvaluationVisitor.visit_less_than_or_equal",
+            "_StrictMetricsEvaluationVisitor.visit_greater_than",
+            "_StrictMetricsEvaluationVisitor.visit_greater_than_or_equal",
+            "_StrictMetricsEvaluationVisitor.visit_equal",
+            "_StrictMetricsEvaluationVisitor.visit_not_equal",
+            "_StrictMetricsEvaluationVisitor.visit_in",
+            "_StrictMetricsEvaluationVisitor.visit_not_in",
+            "_StrictMetricsEvaluationVisitor.visit_starts_with",
+            "_StrictMetricsEvaluationVisitor.visit_not_starts_with",
+            "_StrictMetricsEvaluationVisitor._get_field",
+            "_StrictMetricsEvaluationVisitor._can_contain_nulls",
+            "_StrictMetricsEvaluationVisitor._can_contain_nans",
+            "ResidualVisitor",
+            "ResidualVisitor.__init__",
+            "ResidualVisitor.eval",
+            "ResidualVisitor.visit_true",
+            "ResidualVisitor.visit_false",
+            "ResidualVisitor.visit_not",
+            "ResidualVisitor.visit_and",
+            "ResidualVisitor.visit_or",
+            "ResidualVisitor.visit_is_null",
+            "ResidualVisitor.visit_not_null",
+            "ResidualVisitor.visit_is_nan",
+            "ResidualVisitor.visit_not_nan",
+            "ResidualVisitor.visit_less_than",
+            "ResidualVisitor.visit_less_than_or_equal",
+            "ResidualVisitor.visit_greater_than",
+            "ResidualVisitor.visit_greater_than_or_equal",
+            "ResidualVisitor.visit_equal",
+            "ResidualVisitor.visit_not_equal",
+            "ResidualVisitor.visit_in",
+            "ResidualVisitor.visit_not_in",
+            "ResidualVisitor.visit_starts_with",
+            "ResidualVisitor.visit_not_starts_with",
+            "ResidualVisitor.visit_bound_predicate",
+            "ResidualVisitor.visit_bound_predicate.struct_to_schema",
+            "ResidualVisitor.visit_unbound_predicate",
+            "ResidualEvaluator",
+            "ResidualEvaluator.residual_for",
+            "UnpartitionedResidualEvaluator",
+            "UnpartitionedResidualEvaluator.__init__",
+            "UnpartitionedResidualEvaluator.residual_for",
+            "residual_evaluator_of"
+          ]
+        },
+        "scope_method": {
+          "pyiceberg/expressions/visitors.py": "indent"
+        }
+      },
+      "hinted": [
+        {
+          "file": "pyiceberg/expressions/visitors.py",
+          "scopes": [
+            "module level",
+            "_RewriteToDNF.visit_and",
+            "rewrite_to_dnf"
+          ]
+        }
+      ]
+    },
+    "iceberg_python_4005": {
+      "a18": {
+        "resolved": true,
+        "status": "SUCCESS",
+        "source_files_changed": [
+          "pyiceberg/utils/config.py"
+        ],
+        "hinted_files_touched": [
+          "pyiceberg/utils/config.py"
+        ],
+        "file_uptake": true,
+        "scope_uptake": true,
+        "edited_scopes": {
+          "pyiceberg/utils/config.py": [
+            "merge_config"
+          ]
+        },
+        "scope_method": {
+          "pyiceberg/utils/config.py": "indent"
+        }
+      },
+      "a27": {
+        "resolved": true,
+        "status": "SUCCESS",
+        "source_files_changed": [
+          "pyiceberg/utils/config.py"
+        ],
+        "hinted_files_touched": [
+          "pyiceberg/utils/config.py"
+        ],
+        "file_uptake": true,
+        "scope_uptake": true,
+        "edited_scopes": {
+          "pyiceberg/utils/config.py": [
+            "merge_config"
+          ]
+        },
+        "scope_method": {
+          "pyiceberg/utils/config.py": "indent"
+        }
+      },
+      "hinted": [
+        {
+          "file": "pyiceberg/utils/config.py",
+          "scopes": [
+            "merge_config"
+          ]
+        }
+      ]
+    },
+    "kedro_5790": {
+      "a18": {
+        "resolved": false,
+        "status": "SUCCESS",
+        "source_files_changed": [
+          "kedro/pipeline/pipeline.py"
+        ],
+        "hinted_files_touched": [
+          "kedro/pipeline/pipeline.py"
+        ],
+        "file_uptake": true,
+        "scope_uptake": null,
+        "edited_scopes": {
+          "kedro/pipeline/pipeline.py": [
+            null
+          ]
+        },
+        "scope_method": {
+          "kedro/pipeline/pipeline.py": "indent"
+        }
+      },
+      "a27": {
+        "resolved": false,
+        "status": "SUCCESS",
+        "source_files_changed": [
+          "kedro/pipeline/pipeline.py"
+        ],
+        "hinted_files_touched": [
+          "kedro/pipeline/pipeline.py"
+        ],
+        "file_uptake": true,
+        "scope_uptake": null,
+        "edited_scopes": {
+          "kedro/pipeline/pipeline.py": [
+            null
+          ]
+        },
+        "scope_method": {
+          "kedro/pipeline/pipeline.py": "indent"
+        }
+      },
+      "hinted": [
+        {
+          "file": "kedro/pipeline/pipeline.py",
+          "scopes": [
+            "Pipeline.only_nodes_with_namespaces"
+          ]
+        }
+      ]
+    },
+    "kedro_5791": {
+      "a18": {
+        "resolved": false,
+        "status": "SUCCESS",
+        "source_files_changed": [
+          "kedro/framework/session/session.py"
+        ],
+        "hinted_files_touched": [
+          "kedro/framework/session/session.py"
+        ],
+        "file_uptake": true,
+        "scope_uptake": true,
+        "edited_scopes": {
+          "kedro/framework/session/session.py": [
+            "KedroSession.run"
+          ]
+        },
+        "scope_method": {
+          "kedro/framework/session/session.py": "indent"
+        }
+      },
+      "a27": {
+        "resolved": false,
+        "status": "SUCCESS",
+        "source_files_changed": [
+          "kedro/framework/session/service_session.py",
+          "kedro/framework/session/session.py"
+        ],
+        "hinted_files_touched": [
+          "kedro/framework/session/service_session.py",
+          "kedro/framework/session/session.py"
+        ],
+        "file_uptake": true,
+        "scope_uptake": true,
+        "edited_scopes": {
+          "kedro/framework/session/service_session.py": [
+            "KedroServiceSession.run"
+          ],
+          "kedro/framework/session/session.py": [
+            "KedroSession.run"
+          ]
+        },
+        "scope_method": {
+          "kedro/framework/session/service_session.py": "indent",
+          "kedro/framework/session/session.py": "indent"
+        }
+      },
+      "hinted": [
+        {
+          "file": "kedro/framework/session/service_session.py",
+          "scopes": [
+            "KedroServiceSession.run"
+          ]
+        },
+        {
+          "file": "kedro/framework/session/session.py",
+          "scopes": [
+            "KedroSession.run"
+          ]
+        }
+      ]
+    },
+    "kedro_5792": {
+      "a18": {
+        "resolved": false,
+        "status": "SUCCESS",
+        "source_files_changed": [],
+        "hinted_files_touched": [],
+        "file_uptake": false,
+        "scope_uptake": null,
+        "edited_scopes": {},
+        "scope_method": {}
+      },
+      "a27": {
+        "resolved": false,
+        "status": "SUCCESS",
+        "source_files_changed": [
+          "kedro/io/data_catalog.py"
+        ],
+        "hinted_files_touched": [
+          "kedro/io/data_catalog.py"
+        ],
+        "file_uptake": true,
+        "scope_uptake": null,
+        "edited_scopes": {
+          "kedro/io/data_catalog.py": [
+            "DataCatalog.__init__",
+            null
+          ]
+        },
+        "scope_method": {
+          "kedro/io/data_catalog.py": "indent"
+        }
+      },
+      "hinted": [
+        {
+          "file": "kedro/io/data_catalog.py",
+          "scopes": [
+            "DataCatalog.from_config"
+          ]
+        }
+      ]
+    },
+    "kedro_viz_2786": {
+      "a18": {
+        "resolved": true,
+        "status": "SUCCESS",
+        "source_files_changed": [
+          "package/kedro_viz/integrations/kedro/hooks_utils.py"
+        ],
+        "hinted_files_touched": [
+          "package/kedro_viz/integrations/kedro/hooks_utils.py"
+        ],
+        "file_uptake": true,
+        "scope_uptake": true,
+        "edited_scopes": {
+          "package/kedro_viz/integrations/kedro/hooks_utils.py": [
+            "is_sequential_runner"
+          ]
+        },
+        "scope_method": {
+          "package/kedro_viz/integrations/kedro/hooks_utils.py": "indent"
+        }
+      },
+      "a27": {
+        "resolved": false,
+        "status": "SUCCESS",
+        "source_files_changed": [
+          "package/kedro_viz/integrations/kedro/hooks_utils.py"
+        ],
+        "hinted_files_touched": [
+          "package/kedro_viz/integrations/kedro/hooks_utils.py"
+        ],
+        "file_uptake": true,
+        "scope_uptake": true,
+        "edited_scopes": {
+          "package/kedro_viz/integrations/kedro/hooks_utils.py": [
+            "is_sequential_runner"
+          ]
+        },
+        "scope_method": {
+          "package/kedro_viz/integrations/kedro/hooks_utils.py": "indent"
+        }
+      },
+      "hinted": [
+        {
+          "file": "package/kedro_viz/integrations/kedro/hooks_utils.py",
+          "scopes": [
+            "is_sequential_runner"
+          ]
+        }
+      ]
+    },
+    "nox_1188": {
+      "a18": {
+        "resolved": true,
+        "status": "SUCCESS",
+        "source_files_changed": [
+          "nox/sessions.py"
+        ],
+        "hinted_files_touched": [
+          "nox/sessions.py"
+        ],
+        "file_uptake": true,
+        "scope_uptake": true,
+        "edited_scopes": {
+          "nox/sessions.py": [
+            "Session.install_and_run_script"
+          ]
+        },
+        "scope_method": {
+          "nox/sessions.py": "indent"
+        }
+      },
+      "a27": {
+        "resolved": true,
+        "status": "SUCCESS",
+        "source_files_changed": [
+          "nox/sessions.py"
+        ],
+        "hinted_files_touched": [
+          "nox/sessions.py"
+        ],
+        "file_uptake": true,
+        "scope_uptake": true,
+        "edited_scopes": {
+          "nox/sessions.py": [
+            "Session.install_and_run_script"
+          ]
+        },
+        "scope_method": {
+          "nox/sessions.py": "indent"
+        }
+      },
+      "hinted": [
+        {
+          "file": "nox/sessions.py",
+          "scopes": [
+            "Session.install_and_run_script"
+          ]
+        }
+      ]
+    },
+    "pdm_3902": {
+      "a18": {
+        "resolved": true,
+        "status": "SUCCESS",
+        "source_files_changed": [
+          "src/pdm/models/markers.py"
+        ],
+        "hinted_files_touched": [
+          "src/pdm/models/markers.py"
+        ],
+        "file_uptake": true,
+        "scope_uptake": true,
+        "edited_scopes": {
+          "src/pdm/models/markers.py": [
+            "_build_pyspec_from_marker"
+          ]
+        },
+        "scope_method": {
+          "src/pdm/models/markers.py": "indent"
+        }
+      },
+      "a27": {
+        "resolved": true,
+        "status": "SUCCESS",
+        "source_files_changed": [
+          "src/pdm/models/markers.py"
+        ],
+        "hinted_files_touched": [
+          "src/pdm/models/markers.py"
+        ],
+        "file_uptake": true,
+        "scope_uptake": true,
+        "edited_scopes": {
+          "src/pdm/models/markers.py": [
+            "_build_pyspec_from_marker"
+          ]
+        },
+        "scope_method": {
+          "src/pdm/models/markers.py": "indent"
+        }
+      },
+      "hinted": [
+        {
+          "file": "src/pdm/models/markers.py",
+          "scopes": [
+            "_build_pyspec_from_marker"
+          ]
+        }
+      ]
+    },
+    "pint_2434": {
+      "a18": {
+        "resolved": false,
+        "status": "SUCCESS",
+        "source_files_changed": [
+          "pint/facets/numpy/quantity.py"
+        ],
+        "hinted_files_touched": [],
+        "file_uptake": false,
+        "scope_uptake": null,
+        "edited_scopes": {},
+        "scope_method": {}
+      },
+      "a27": {
+        "resolved": false,
+        "status": "SUCCESS",
+        "source_files_changed": [],
+        "hinted_files_touched": [],
+        "file_uptake": false,
+        "scope_uptake": null,
+        "edited_scopes": {},
+        "scope_method": {}
+      },
+      "hinted": [
+        {
+          "file": "pint/facets/numpy/numpy_func.py",
+          "scopes": [
+            "module level"
+          ]
+        }
+      ]
+    },
+    "pint_2437": {
+      "a18": {
+        "resolved": false,
+        "status": "SUCCESS",
+        "source_files_changed": [
+          "pint/facets/plain/definitions.py"
+        ],
+        "hinted_files_touched": [
+          "pint/facets/plain/definitions.py"
+        ],
+        "file_uptake": true,
+        "scope_uptake": true,
+        "edited_scopes": {
+          "pint/facets/plain/definitions.py": [
+            "UnitDefinition.__post_init__"
+          ]
+        },
+        "scope_method": {
+          "pint/facets/plain/definitions.py": "indent"
+        }
+      },
+      "a27": {
+        "resolved": false,
+        "status": "SUCCESS",
+        "source_files_changed": [
+          "pint/facets/plain/definitions.py"
+        ],
+        "hinted_files_touched": [
+          "pint/facets/plain/definitions.py"
+        ],
+        "file_uptake": true,
+        "scope_uptake": true,
+        "edited_scopes": {
+          "pint/facets/plain/definitions.py": [
+            "UnitDefinition.__post_init__"
+          ]
+        },
+        "scope_method": {
+          "pint/facets/plain/definitions.py": "indent"
+        }
+      },
+      "hinted": [
+        {
+          "file": "pint/facets/plain/definitions.py",
+          "scopes": [
+            "UnitDefinition.__post_init__"
+          ]
+        }
+      ]
+    },
+    "plotnine_1129": {
+      "a18": {
+        "resolved": false,
+        "status": "SUCCESS",
+        "source_files_changed": [
+          "plotnine/stats/stat_summary_bin.py"
+        ],
+        "hinted_files_touched": [
+          "plotnine/stats/stat_summary_bin.py"
+        ],
+        "file_uptake": true,
+        "scope_uptake": true,
+        "edited_scopes": {
+          "plotnine/stats/stat_summary_bin.py": [
+            "module level",
+            "stat_summary_bin.setup_params",
+            "stat_summary_bin.compute_group.func_wrapper",
+            "stat_summary_bin.compute_group"
+          ]
+        },
+        "scope_method": {
+          "plotnine/stats/stat_summary_bin.py": "indent"
+        }
+      },
+      "a27": {
+        "resolved": false,
+        "status": "SUCCESS",
+        "source_files_changed": [
+          "plotnine/stats/stat_summary_bin.py"
+        ],
+        "hinted_files_touched": [
+          "plotnine/stats/stat_summary_bin.py"
+        ],
+        "file_uptake": true,
+        "scope_uptake": true,
+        "edited_scopes": {
+          "plotnine/stats/stat_summary_bin.py": [
+            "module level",
+            "stat_summary_bin",
+            "stat_summary_bin.setup_params",
+            "stat_summary_bin.compute_group",
+            "stat_summary_bin.compute_group.func_wrapper"
+          ]
+        },
+        "scope_method": {
+          "plotnine/stats/stat_summary_bin.py": "indent"
+        }
+      },
+      "hinted": [
+        {
+          "file": "plotnine/stats/stat_summary_bin.py",
+          "scopes": [
+            "module level",
+            "stat_summary_bin.setup_params"
+          ]
+        }
+      ]
+    },
+    "polars_29401": {
+      "a18": {
+        "resolved": false,
+        "status": "SUCCESS",
+        "source_files_changed": [
+          "py-polars/src/polars/_utils/various.py"
+        ],
+        "hinted_files_touched": [
+          "py-polars/src/polars/_utils/various.py"
+        ],
+        "file_uptake": true,
+        "scope_uptake": true,
+        "edited_scopes": {
+          "py-polars/src/polars/_utils/various.py": [
+            "parse_version"
+          ]
+        },
+        "scope_method": {
+          "py-polars/src/polars/_utils/various.py": "indent"
+        }
+      },
+      "a27": {
+        "resolved": false,
+        "status": "SUCCESS",
+        "source_files_changed": [
+          "py-polars/src/polars/_utils/various.py"
+        ],
+        "hinted_files_touched": [
+          "py-polars/src/polars/_utils/various.py"
+        ],
+        "file_uptake": true,
+        "scope_uptake": true,
+        "edited_scopes": {
+          "py-polars/src/polars/_utils/various.py": [
+            "parse_version"
+          ]
+        },
+        "scope_method": {
+          "py-polars/src/polars/_utils/various.py": "indent"
+        }
+      },
+      "hinted": [
+        {
+          "file": "py-polars/src/polars/_utils/various.py",
+          "scopes": [
+            "parse_version"
+          ]
+        }
+      ]
+    },
+    "py_shiny_2505": {
+      "a18": {
+        "resolved": false,
+        "status": "SUCCESS",
+        "source_files_changed": [
+          "shiny/plotutils.py"
+        ],
+        "hinted_files_touched": [
+          "shiny/plotutils.py"
+        ],
+        "file_uptake": true,
+        "scope_uptake": true,
+        "edited_scopes": {
+          "shiny/plotutils.py": [
+            "to_float"
+          ]
+        },
+        "scope_method": {
+          "shiny/plotutils.py": "indent"
+        }
+      },
+      "a27": {
+        "resolved": true,
+        "status": "SUCCESS",
+        "source_files_changed": [
+          "shiny/plotutils.py"
+        ],
+        "hinted_files_touched": [
+          "shiny/plotutils.py"
+        ],
+        "file_uptake": true,
+        "scope_uptake": true,
+        "edited_scopes": {
+          "shiny/plotutils.py": [
+            "to_float"
+          ]
+        },
+        "scope_method": {
+          "shiny/plotutils.py": "indent"
+        }
+      },
+      "hinted": [
+        {
+          "file": "shiny/plotutils.py",
+          "scopes": [
+            "to_float"
+          ]
+        }
+      ]
+    },
+    "py_shiny_2510": {
+      "a18": {
+        "resolved": true,
+        "status": "SUCCESS",
+        "source_files_changed": [
+          "shiny/plotutils.py"
+        ],
+        "hinted_files_touched": [
+          "shiny/plotutils.py"
+        ],
+        "file_uptake": true,
+        "scope_uptake": true,
+        "edited_scopes": {
+          "shiny/plotutils.py": [
+            "near_points"
+          ]
+        },
+        "scope_method": {
+          "shiny/plotutils.py": "indent"
+        }
+      },
+      "a27": {
+        "resolved": false,
+        "status": "SUCCESS",
+        "source_files_changed": [
+          "shiny/plotutils.py"
+        ],
+        "hinted_files_touched": [
+          "shiny/plotutils.py"
+        ],
+        "file_uptake": true,
+        "scope_uptake": true,
+        "edited_scopes": {
+          "shiny/plotutils.py": [
+            "near_points"
+          ]
+        },
+        "scope_method": {
+          "shiny/plotutils.py": "indent"
+        }
+      },
+      "hinted": [
+        {
+          "file": "shiny/plotutils.py",
+          "scopes": [
+            "near_points"
+          ]
+        }
+      ]
+    },
+    "pyjanitor_1739": {
+      "a18": {
+        "resolved": false,
+        "status": "SUCCESS",
+        "source_files_changed": [
+          "janitor/functions/row_to_names.py",
+          "janitor/polars/row_to_names.py"
+        ],
+        "hinted_files_touched": [
+          "janitor/functions/row_to_names.py",
+          "janitor/polars/row_to_names.py"
+        ],
+        "file_uptake": true,
+        "scope_uptake": true,
+        "edited_scopes": {
+          "janitor/functions/row_to_names.py": [
+            "_row_to_names_dispatch"
+          ],
+          "janitor/polars/row_to_names.py": [
+            "_row_to_names_dispatch"
+          ]
+        },
+        "scope_method": {
+          "janitor/functions/row_to_names.py": "indent",
+          "janitor/polars/row_to_names.py": "indent"
+        }
+      },
+      "a27": {
+        "resolved": false,
+        "status": "SUCCESS",
+        "source_files_changed": [
+          "janitor/functions/row_to_names.py",
+          "janitor/polars/row_to_names.py"
+        ],
+        "hinted_files_touched": [
+          "janitor/functions/row_to_names.py",
+          "janitor/polars/row_to_names.py"
+        ],
+        "file_uptake": true,
+        "scope_uptake": true,
+        "edited_scopes": {
+          "janitor/functions/row_to_names.py": [
+            "_row_to_names_dispatch"
+          ],
+          "janitor/polars/row_to_names.py": [
+            "_row_to_names_dispatch"
+          ]
+        },
+        "scope_method": {
+          "janitor/functions/row_to_names.py": "indent",
+          "janitor/polars/row_to_names.py": "indent"
+        }
+      },
+      "hinted": [
+        {
+          "file": "janitor/functions/row_to_names.py",
+          "scopes": [
+            "_row_to_names_dispatch"
+          ]
+        },
+        {
+          "file": "janitor/polars/row_to_names.py",
+          "scopes": [
+            "_row_to_names_dispatch"
+          ]
+        }
+      ]
+    },
+    "pyjanitor_1741": {
+      "a18": {
+        "resolved": false,
+        "status": "SUCCESS",
+        "source_files_changed": [
+          "janitor/polars/clean_names.py"
+        ],
+        "hinted_files_touched": [
+          "janitor/polars/clean_names.py"
+        ],
+        "file_uptake": true,
+        "scope_uptake": true,
+        "edited_scopes": {
+          "janitor/polars/clean_names.py": [
+            "make_clean_names",
+            "module level",
+            "_change_case_expr",
+            "_normalize_expr",
+            "_remove_special_expr",
+            "_strip_accents_expr",
+            "_strip_underscores_func_expr",
+            "_clean_column_names",
+            "_clean_expr_names"
+          ]
+        },
+        "scope_method": {
+          "janitor/polars/clean_names.py": "indent"
+        }
+      },
+      "a27": {
+        "resolved": false,
+        "status": "SUCCESS",
+        "source_files_changed": [
+          "janitor/polars/clean_names.py"
+        ],
+        "hinted_files_touched": [
+          "janitor/polars/clean_names.py"
+        ],
+        "file_uptake": true,
+        "scope_uptake": true,
+        "edited_scopes": {
+          "janitor/polars/clean_names.py": [
+            "_clean_expr_names"
+          ]
+        },
+        "scope_method": {
+          "janitor/polars/clean_names.py": "indent"
+        }
+      },
+      "hinted": [
+        {
+          "file": "janitor/polars/clean_names.py",
+          "scopes": [
+            "_clean_expr_names"
+          ]
+        }
+      ]
+    },
+    "tox_4094": {
+      "a18": {
+        "resolved": false,
+        "status": "SUCCESS",
+        "source_files_changed": [
+          "src/tox/config/set_env.py"
+        ],
+        "hinted_files_touched": [
+          "src/tox/config/set_env.py"
+        ],
+        "file_uptake": true,
+        "scope_uptake": true,
+        "edited_scopes": {
+          "src/tox/config/set_env.py": [
+            "SetEnv.__init__"
+          ]
+        },
+        "scope_method": {
+          "src/tox/config/set_env.py": "indent"
+        }
+      },
+      "a27": {
+        "resolved": false,
+        "status": "SUCCESS",
+        "source_files_changed": [
+          "src/tox/config/set_env.py"
+        ],
+        "hinted_files_touched": [
+          "src/tox/config/set_env.py"
+        ],
+        "file_uptake": true,
+        "scope_uptake": true,
+        "edited_scopes": {
+          "src/tox/config/set_env.py": [
+            "SetEnv.__init__"
+          ]
+        },
+        "scope_method": {
+          "src/tox/config/set_env.py": "indent"
+        }
+      },
+      "hinted": [
+        {
+          "file": "src/tox/config/set_env.py",
+          "scopes": [
+            "module level",
+            "SetEnv.__init__",
+            "SetEnv._parse_dict"
+          ]
+        }
+      ]
+    },
+    "tox_4097": {
+      "a18": {
+        "resolved": false,
+        "status": "SUCCESS",
+        "source_files_changed": [
+          "src/tox/tox_env/python/pip/pip_install.py"
+        ],
+        "hinted_files_touched": [
+          "src/tox/tox_env/python/pip/pip_install.py"
+        ],
+        "file_uptake": true,
+        "scope_uptake": false,
+        "edited_scopes": {
+          "src/tox/tox_env/python/pip/pip_install.py": [
+            "Pip.post_process_install_command"
+          ]
+        },
+        "scope_method": {
+          "src/tox/tox_env/python/pip/pip_install.py": "indent"
+        }
+      },
+      "a27": {
+        "resolved": false,
+        "status": "SUCCESS",
+        "source_files_changed": [
+          "src/tox/tox_env/python/pip/pip_install.py"
+        ],
+        "hinted_files_touched": [
+          "src/tox/tox_env/python/pip/pip_install.py"
+        ],
+        "file_uptake": true,
+        "scope_uptake": false,
+        "edited_scopes": {
+          "src/tox/tox_env/python/pip/pip_install.py": [
+            "Pip.post_process_install_command"
+          ]
+        },
+        "scope_method": {
+          "src/tox/tox_env/python/pip/pip_install.py": "indent"
+        }
+      },
+      "hinted": [
+        {
+          "file": "src/tox/tox_env/python/pip/pip_install.py",
+          "scopes": [
+            "Pip.default_install_command"
+          ]
+        }
+      ]
+    },
+    "tox_4109": {
+      "a18": {
+        "resolved": false,
+        "status": "SUCCESS",
+        "source_files_changed": [
+          "src/tox/session/cmd/man.py"
+        ],
+        "hinted_files_touched": [
+          "src/tox/session/cmd/man.py"
+        ],
+        "file_uptake": true,
+        "scope_uptake": true,
+        "edited_scopes": {
+          "src/tox/session/cmd/man.py": [
+            "_print_manpath_instructions"
+          ]
+        },
+        "scope_method": {
+          "src/tox/session/cmd/man.py": "ast"
+        }
+      },
+      "a27": {
+        "resolved": false,
+        "status": "SUCCESS",
+        "source_files_changed": [
+          "src/tox/session/cmd/man.py"
+        ],
+        "hinted_files_touched": [
+          "src/tox/session/cmd/man.py"
+        ],
+        "file_uptake": true,
+        "scope_uptake": true,
+        "edited_scopes": {
+          "src/tox/session/cmd/man.py": [
+            "_print_manpath_instructions"
+          ]
+        },
+        "scope_method": {
+          "src/tox/session/cmd/man.py": "ast"
+        }
+      },
+      "hinted": [
+        {
+          "file": "src/tox/session/cmd/man.py",
+          "scopes": [
+            "module level",
+            "_print_manpath_instructions"
+          ]
+        }
+      ]
+    }
+  },
+  "summary": {
+    "a18": {
+      "runs": 32,
+      "resolved": 12,
+      "file_uptake": {
+        "runs": 29,
+        "resolved": 12
+      },
+      "no_hinted_file": {
+        "runs": 3,
+        "resolved": 0
+      },
+      "scope_uptake": {
+        "runs": 25,
+        "resolved": 12
+      },
+      "hinted_file_other_scope": {
+        "runs": 2,
+        "resolved": 0
+      },
+      "module_rewrite": {
+        "runs": 0,
+        "resolved": 0
+      },
+      "scope_unknown": {
+        "runs": 2,
+        "resolved": 0
+      },
+      "both_arms_in_hinted_scope": 23,
+      "in_scope_covers_all_hinted_scopes": {
+        "runs": 20,
+        "resolved": 11,
+        "partial_runs": 5,
+        "partial_resolved": 1
+      }
+    },
+    "a27": {
+      "runs": 32,
+      "resolved": 12,
+      "file_uptake": {
+        "runs": 31,
+        "resolved": 12
+      },
+      "no_hinted_file": {
+        "runs": 1,
+        "resolved": 0
+      },
+      "scope_uptake": {
+        "runs": 25,
+        "resolved": 11
+      },
+      "hinted_file_other_scope": {
+        "runs": 1,
+        "resolved": 0
+      },
+      "module_rewrite": {
+        "runs": 1,
+        "resolved": 0
+      },
+      "scope_unknown": {
+        "runs": 4,
+        "resolved": 1
+      },
+      "both_arms_in_hinted_scope": 23,
+      "in_scope_covers_all_hinted_scopes": {
+        "runs": 21,
+        "resolved": 11,
+        "partial_runs": 4,
+        "partial_resolved": 0
+      }
+    }
+  },
+  "transitions_A18_to_A27": {
+    "hinted_scope -> hinted_scope": {
+      "PP": 9,
+      "FF": 10,
+      "FP": 2,
+      "PF": 2
+    },
+    "unknown -> unknown": {
+      "FP": 1,
+      "FF": 1
+    },
+    "hinted_scope -> unknown": {
+      "FF": 1
+    },
+    "other_scope -> hinted_scope": {
+      "FF": 1
+    },
+    "no_hinted_file -> hinted_scope": {
+      "FF": 1
+    },
+    "hinted_scope -> module_rewrite": {
+      "PF": 1
+    },
+    "no_hinted_file -> unknown": {
+      "FF": 1
+    },
+    "no_hinted_file -> no_hinted_file": {
+      "FF": 1
+    },
+    "other_scope -> other_scope": {
+      "FF": 1
+    }
+  },
+  "a27_in_scope_failures": {
+    "runs": 14,
+    "edits_every_hinted_scope": 10,
+    "status": {
+      "SUCCESS": 14
+    },
+    "own_command_syntax_error": 4,
+    "misses_another_hinted_scope": 4,
+    "every_scope_failure_modes": {
+      "test_module_did_not_import": 2,
+      "assertions_only": 6,
+      "other_exception": 2
+    }
+  },
+  "indent_vs_ast_on_complete_reads": {
+    "blank_differ": 2,
+    "blank_agree": 266,
+    "code_differ": 48,
+    "code_agree": 856
+  }
+}

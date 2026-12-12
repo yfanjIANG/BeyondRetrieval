@@ -1,0 +1,143 @@
+{
+  "apply_fail": 0,
+  "arm": "baseline",
+  "by_arm": {
+    "baseline": {
+      "apply_fail": 0,
+      "dropped_files_runs": 0,
+      "infra_error": 0,
+      "parse_fail": 11,
+      "pass": 19,
+      "pytest_fail": 2,
+      "rates": {
+        "apply_pass_rate_given_parsed": 1.0,
+        "parse_pass_rate": 0.6562,
+        "pass_rate": 0.5938,
+        "pytest_pass_rate_given_applied": 0.9048
+      },
+      "subtypes": {
+        "none": 19,
+        "pytest_assert_fail": 2,
+        "truncated": 11
+      },
+      "total": 32,
+      "valid_total": 32
+    }
+  },
+  "by_split": {
+    "heldout": {
+      "apply_fail": 0,
+      "by_arm": {
+        "baseline": {
+          "apply_fail": 0,
+          "dropped_files_runs": 0,
+          "infra_error": 0,
+          "parse_fail": 5,
+          "pass": 5,
+          "pytest_fail": 1,
+          "rates": {
+            "apply_pass_rate_given_parsed": 1.0,
+            "parse_pass_rate": 0.5455,
+            "pass_rate": 0.4545,
+            "pytest_pass_rate_given_applied": 0.8333
+          },
+          "subtypes": {
+            "none": 5,
+            "pytest_assert_fail": 1,
+            "truncated": 5
+          },
+          "total": 11,
+          "valid_total": 11
+        }
+      },
+      "dropped_files_runs": 0,
+      "infra_error": 0,
+      "parse_fail": 5,
+      "pass": 5,
+      "pytest_fail": 1,
+      "rates": {
+        "apply_pass_rate_given_parsed": 1.0,
+        "parse_pass_rate": 0.5455,
+        "pass_rate": 0.4545,
+        "pytest_pass_rate_given_applied": 0.8333
+      },
+      "subtypes": {
+        "none": 5,
+        "pytest_assert_fail": 1,
+        "truncated": 5
+      },
+      "total": 11,
+      "valid_total": 11
+    },
+    "train_discriminative": {
+      "apply_fail": 0,
+      "by_arm": {
+        "baseline": {
+          "apply_fail": 0,
+          "dropped_files_runs": 0,
+          "infra_error": 0,
+          "parse_fail": 6,
+          "pass": 14,
+          "pytest_fail": 1,
+          "rates": {
+            "apply_pass_rate_given_parsed": 1.0,
+            "parse_pass_rate": 0.7143,
+            "pass_rate": 0.6667,
+            "pytest_pass_rate_given_applied": 0.9333
+          },
+          "subtypes": {
+            "none": 14,
+            "pytest_assert_fail": 1,
+            "truncated": 6
+          },
+          "total": 21,
+          "valid_total": 21
+        }
+      },
+      "dropped_files_runs": 0,
+      "infra_error": 0,
+      "parse_fail": 6,
+      "pass": 14,
+      "pytest_fail": 1,
+      "rates": {
+        "apply_pass_rate_given_parsed": 1.0,
+        "parse_pass_rate": 0.7143,
+        "pass_rate": 0.6667,
+        "pytest_pass_rate_given_applied": 0.9333
+      },
+      "subtypes": {
+        "none": 14,
+        "pytest_assert_fail": 1,
+        "truncated": 6
+      },
+      "total": 21,
+      "valid_total": 21
+    }
+  },
+  "dropped_files_runs": 0,
+  "infra_error": 0,
+  "model_id": "models/gemma-4-31b-it",
+  "parse_fail": 11,
+  "pass": 19,
+  "pytest_fail": 2,
+  "rates": {
+    "apply_pass_rate_given_parsed": 1.0,
+    "parse_pass_rate": 0.6562,
+    "pass_rate": 0.5938,
+    "pytest_pass_rate_given_applied": 0.9048
+  },
+  "subtypes": {
+    "none": 19,
+    "pytest_assert_fail": 2,
+    "truncated": 11
+  },
+  "telemetry_summary": {
+    "mean_attempts": 1.0,
+    "total_completion_tokens": 196780,
+    "total_model_latency_seconds": 5471.3959,
+    "total_prompt_tokens": 82853,
+    "total_tokens": 279633
+  },
+  "total": 32,
+  "valid_total": 32
+}

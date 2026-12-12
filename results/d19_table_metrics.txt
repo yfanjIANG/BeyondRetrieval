@@ -1,0 +1,14 @@
+| Arm | Pass | 95% CI | Calls | Time (s) | Proj (h) | SynErr | Empty | Overwrite | Mech (O+E+broken) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| A18 | 18/44 | 0.28–0.56 | 10.2 | 110.5 | 4.24 | 6 | 0 | 3 | 7 |
+| A20 | 17/44 | 0.26–0.53 | 11.0 | 124.4 | 4.77 | 6 | 1 | 2 | 8 |
+| A23 | 14/44 | 0.20–0.47 | 12.5 | 148.1 | 5.68 | 6 | 3 | 2 | 9 |
+
+A20 vs A18: win 5, loss 6, sign test p = 1.000; clear gain (pre-registered) = False
+
+A23 vs A18: win 5, loss 9, sign test p = 0.424; clear gain (pre-registered) = False
+
+LaTeX rows (Table 1 columns: Pass, Public, Calls, Time, SynErr, Empty):
+A18 & 18 & \tbd\ [\tbd] & 10.2 & 110.5 & 6/44 & 0/44 \\
+A20 & 17 & \tbd\ [\tbd] & 11.0 & 124.4 & 6/44 & 1/44 \\
+A23 & 14 & \tbd\ [\tbd] & 12.5 & 148.1 & 6/44 & 3/44 \\

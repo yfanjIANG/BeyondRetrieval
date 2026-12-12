@@ -1,0 +1,261 @@
+{
+  "run_dir": "runs/ab_gemma4_31b_aistudio_16k",
+  "subset_path": "configs/ab_subset.json",
+  "arms": [
+    "baseline",
+    "harness_v2_repair"
+  ],
+  "table1_funnel": {
+    "rows": [
+      {
+        "arm": "baseline",
+        "total": 32,
+        "valid_total": 32,
+        "parse_fail": 2,
+        "apply_fail": 2,
+        "pytest_fail": 4,
+        "pass": 24,
+        "infra_error": 0,
+        "parse_apply_fail_count": 4,
+        "parse_apply_fail_rate": 0.125,
+        "pass_rate": 0.75,
+        "subtypes": {
+          "none": 24,
+          "pytest_assert_fail": 4,
+          "search_not_found": 2,
+          "truncated": 2
+        }
+      },
+      {
+        "arm": "harness_v2_repair",
+        "total": 32,
+        "valid_total": 32,
+        "parse_fail": 0,
+        "apply_fail": 0,
+        "pytest_fail": 5,
+        "pass": 27,
+        "infra_error": 0,
+        "parse_apply_fail_count": 0,
+        "parse_apply_fail_rate": 0.0,
+        "pass_rate": 0.8438,
+        "subtypes": {
+          "none": 27,
+          "pytest_assert_fail": 5
+        }
+      }
+    ],
+    "all_subtypes": [
+      "none",
+      "pytest_assert_fail",
+      "search_not_found",
+      "truncated"
+    ]
+  },
+  "table2_breakdown": {
+    "by_split": {
+      "train_discriminative": {
+        "baseline": {
+          "total": 21,
+          "valid_total": 21,
+          "pass": 17,
+          "pass_rate": 0.8095
+        },
+        "harness_v2_repair": {
+          "total": 21,
+          "valid_total": 21,
+          "pass": 18,
+          "pass_rate": 0.8571
+        }
+      },
+      "heldout": {
+        "baseline": {
+          "total": 11,
+          "valid_total": 11,
+          "pass": 7,
+          "pass_rate": 0.6364
+        },
+        "harness_v2_repair": {
+          "total": 11,
+          "valid_total": 11,
+          "pass": 9,
+          "pass_rate": 0.8182
+        }
+      }
+    },
+    "by_repo": {
+      "Textualize/rich": {
+        "baseline": {
+          "total": 16,
+          "valid_total": 16,
+          "pass": 10,
+          "pass_rate": 0.625
+        },
+        "harness_v2_repair": {
+          "total": 16,
+          "valid_total": 16,
+          "pass": 12,
+          "pass_rate": 0.75
+        }
+      },
+      "encode/httpx": {
+        "baseline": {
+          "total": 1,
+          "valid_total": 1,
+          "pass": 0,
+          "pass_rate": 0.0
+        },
+        "harness_v2_repair": {
+          "total": 1,
+          "valid_total": 1,
+          "pass": 1,
+          "pass_rate": 1.0
+        }
+      },
+      "fastapi/fastapi": {
+        "baseline": {
+          "total": 12,
+          "valid_total": 12,
+          "pass": 11,
+          "pass_rate": 0.9167
+        },
+        "harness_v2_repair": {
+          "total": 12,
+          "valid_total": 12,
+          "pass": 11,
+          "pass_rate": 0.9167
+        }
+      },
+      "psf/requests": {
+        "baseline": {
+          "total": 3,
+          "valid_total": 3,
+          "pass": 3,
+          "pass_rate": 1.0
+        },
+        "harness_v2_repair": {
+          "total": 3,
+          "valid_total": 3,
+          "pass": 3,
+          "pass_rate": 1.0
+        }
+      }
+    }
+  },
+  "table3_paired": [
+    {
+      "anchor_arm": "baseline",
+      "treatment_arm": "harness_v2_repair",
+      "paired_total": 32,
+      "both_pass": 24,
+      "fixed": 3,
+      "regressed": 0,
+      "both_fail": 5,
+      "net_gain": 3,
+      "mcnemar_p_value": 0.25,
+      "fixed_ids": [
+        "httpx_3672",
+        "rich_3521",
+        "rich_4075"
+      ],
+      "regressed_ids": [],
+      "both_pass_ids": [
+        "fastapi_11194",
+        "fastapi_13537",
+        "fastapi_14372",
+        "fastapi_14458",
+        "fastapi_14463",
+        "fastapi_14786",
+        "fastapi_14794",
+        "fastapi_14873",
+        "fastapi_5624",
+        "fastapi_9425",
+        "fastapi_9753",
+        "requests_6644",
+        "requests_7205",
+        "requests_7427",
+        "rich_2725",
+        "rich_3006",
+        "rich_3063",
+        "rich_3067",
+        "rich_3454",
+        "rich_3718",
+        "rich_3777",
+        "rich_3882",
+        "rich_3894",
+        "rich_4077"
+      ]
+    }
+  ],
+  "table4_compute": {
+    "arms": [
+      {
+        "arm": "baseline",
+        "tasks": 32,
+        "passes": 24,
+        "total_prompt_tokens": 82853,
+        "avg_prompt_tokens": 2589.2,
+        "total_completion_tokens": 230171,
+        "avg_completion_tokens": 7192.8,
+        "total_tokens": 313024,
+        "avg_tokens": 9782.0,
+        "model_latency_seconds": 6380.753,
+        "grading_wall_seconds": 68.915,
+        "total_wall_seconds": 6449.668,
+        "avg_wall_seconds": 201.552,
+        "avg_attempts": 1.0,
+        "net_pass_gain_vs_baseline": 0,
+        "extra_tokens_vs_baseline": 0,
+        "marginal_tokens_per_net_pass": null
+      },
+      {
+        "arm": "harness_v2_repair",
+        "tasks": 32,
+        "passes": 27,
+        "total_prompt_tokens": 132773,
+        "avg_prompt_tokens": 4149.2,
+        "total_completion_tokens": 295361,
+        "avg_completion_tokens": 9230.0,
+        "total_tokens": 428134,
+        "avg_tokens": 13379.2,
+        "model_latency_seconds": 8198.026,
+        "grading_wall_seconds": 64.351,
+        "total_wall_seconds": 8262.377,
+        "avg_wall_seconds": 258.199,
+        "avg_attempts": 1.281,
+        "net_pass_gain_vs_baseline": 3,
+        "extra_tokens_vs_baseline": 115110,
+        "marginal_tokens_per_net_pass": 38370.0
+      }
+    ],
+    "bon_verifier_vs_oracle": null
+  },
+  "table5_gates": {
+    "gate1_aci_format_reliability": {
+      "passed": true,
+      "threshold_max_parse_apply_fail_rate": 0.05,
+      "best_harness_arm": "harness_v2_repair",
+      "observed_parse_apply_fail_rate": 0.0
+    },
+    "gate2_lossless_observability": {
+      "passed": true,
+      "total_records": 64,
+      "schema_error_count": 0,
+      "schema_errors": [],
+      "applied_records_checked": 60,
+      "missing_pytest_evidence_count": 0,
+      "missing_pytest_evidence_records": []
+    },
+    "gate3_base_pass_at_k_ceiling": {
+      "passed": true,
+      "threshold_min_pass_at_k": 0.15,
+      "ideal_target_pass_at_k": 0.2,
+      "meets_ideal_20pct": true,
+      "best_pass_at_k": 0.8438,
+      "baseline_pass_at_1": 0.75,
+      "repair_pass_at_1": 0.8438,
+      "bon_verifier_pass_at_1": null,
+      "bon_oracle_pass_at_n": null
+    },
+    "verdict": "ALL_GATES_PASSED"
+  }
+}

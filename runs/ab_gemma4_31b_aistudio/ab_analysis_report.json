@@ -1,0 +1,258 @@
+{
+  "run_dir": "runs/ab_gemma4_31b_aistudio",
+  "subset_path": "configs/ab_subset.json",
+  "arms": [
+    "baseline",
+    "harness_v2_repair"
+  ],
+  "table1_funnel": {
+    "rows": [
+      {
+        "arm": "baseline",
+        "total": 32,
+        "valid_total": 32,
+        "parse_fail": 11,
+        "apply_fail": 0,
+        "pytest_fail": 2,
+        "pass": 19,
+        "infra_error": 0,
+        "parse_apply_fail_count": 11,
+        "parse_apply_fail_rate": 0.3438,
+        "pass_rate": 0.5938,
+        "subtypes": {
+          "none": 19,
+          "pytest_assert_fail": 2,
+          "truncated": 11
+        }
+      },
+      {
+        "arm": "harness_v2_repair",
+        "total": 32,
+        "valid_total": 32,
+        "parse_fail": 5,
+        "apply_fail": 0,
+        "pytest_fail": 2,
+        "pass": 25,
+        "infra_error": 0,
+        "parse_apply_fail_count": 5,
+        "parse_apply_fail_rate": 0.1562,
+        "pass_rate": 0.7812,
+        "subtypes": {
+          "none": 25,
+          "pytest_assert_fail": 2,
+          "truncated": 5
+        }
+      }
+    ],
+    "all_subtypes": [
+      "none",
+      "pytest_assert_fail",
+      "truncated"
+    ]
+  },
+  "table2_breakdown": {
+    "by_split": {
+      "train_discriminative": {
+        "baseline": {
+          "total": 21,
+          "valid_total": 21,
+          "pass": 14,
+          "pass_rate": 0.6667
+        },
+        "harness_v2_repair": {
+          "total": 21,
+          "valid_total": 21,
+          "pass": 18,
+          "pass_rate": 0.8571
+        }
+      },
+      "heldout": {
+        "baseline": {
+          "total": 11,
+          "valid_total": 11,
+          "pass": 5,
+          "pass_rate": 0.4545
+        },
+        "harness_v2_repair": {
+          "total": 11,
+          "valid_total": 11,
+          "pass": 7,
+          "pass_rate": 0.6364
+        }
+      }
+    },
+    "by_repo": {
+      "Textualize/rich": {
+        "baseline": {
+          "total": 16,
+          "valid_total": 16,
+          "pass": 7,
+          "pass_rate": 0.4375
+        },
+        "harness_v2_repair": {
+          "total": 16,
+          "valid_total": 16,
+          "pass": 11,
+          "pass_rate": 0.6875
+        }
+      },
+      "encode/httpx": {
+        "baseline": {
+          "total": 1,
+          "valid_total": 1,
+          "pass": 0,
+          "pass_rate": 0.0
+        },
+        "harness_v2_repair": {
+          "total": 1,
+          "valid_total": 1,
+          "pass": 0,
+          "pass_rate": 0.0
+        }
+      },
+      "fastapi/fastapi": {
+        "baseline": {
+          "total": 12,
+          "valid_total": 12,
+          "pass": 10,
+          "pass_rate": 0.8333
+        },
+        "harness_v2_repair": {
+          "total": 12,
+          "valid_total": 12,
+          "pass": 11,
+          "pass_rate": 0.9167
+        }
+      },
+      "psf/requests": {
+        "baseline": {
+          "total": 3,
+          "valid_total": 3,
+          "pass": 2,
+          "pass_rate": 0.6667
+        },
+        "harness_v2_repair": {
+          "total": 3,
+          "valid_total": 3,
+          "pass": 3,
+          "pass_rate": 1.0
+        }
+      }
+    }
+  },
+  "table3_paired": [
+    {
+      "anchor_arm": "baseline",
+      "treatment_arm": "harness_v2_repair",
+      "paired_total": 32,
+      "both_pass": 19,
+      "fixed": 6,
+      "regressed": 0,
+      "both_fail": 7,
+      "net_gain": 6,
+      "mcnemar_p_value": 0.03125,
+      "fixed_ids": [
+        "fastapi_14794",
+        "requests_7427",
+        "rich_2725",
+        "rich_3521",
+        "rich_3777",
+        "rich_4075"
+      ],
+      "regressed_ids": [],
+      "both_pass_ids": [
+        "fastapi_11194",
+        "fastapi_13537",
+        "fastapi_14372",
+        "fastapi_14458",
+        "fastapi_14463",
+        "fastapi_14786",
+        "fastapi_14873",
+        "fastapi_5624",
+        "fastapi_9425",
+        "fastapi_9753",
+        "requests_6644",
+        "requests_7205",
+        "rich_3006",
+        "rich_3067",
+        "rich_3454",
+        "rich_3718",
+        "rich_3882",
+        "rich_3894",
+        "rich_4077"
+      ]
+    }
+  ],
+  "table4_compute": {
+    "arms": [
+      {
+        "arm": "baseline",
+        "tasks": 32,
+        "passes": 19,
+        "total_prompt_tokens": 82853,
+        "avg_prompt_tokens": 2589.2,
+        "total_completion_tokens": 196780,
+        "avg_completion_tokens": 6149.4,
+        "total_tokens": 279633,
+        "avg_tokens": 8738.5,
+        "model_latency_seconds": 5471.396,
+        "grading_wall_seconds": 28.796,
+        "total_wall_seconds": 5500.192,
+        "avg_wall_seconds": 171.881,
+        "avg_attempts": 1.0,
+        "net_pass_gain_vs_baseline": 0,
+        "extra_tokens_vs_baseline": 0,
+        "marginal_tokens_per_net_pass": null
+      },
+      {
+        "arm": "harness_v2_repair",
+        "tasks": 32,
+        "passes": 25,
+        "total_prompt_tokens": 159142,
+        "avg_prompt_tokens": 4973.2,
+        "total_completion_tokens": 325618,
+        "avg_completion_tokens": 10175.6,
+        "total_tokens": 484760,
+        "avg_tokens": 15148.8,
+        "model_latency_seconds": 9309.87,
+        "grading_wall_seconds": 51.202,
+        "total_wall_seconds": 9361.072,
+        "avg_wall_seconds": 292.533,
+        "avg_attempts": 1.688,
+        "net_pass_gain_vs_baseline": 6,
+        "extra_tokens_vs_baseline": 205127,
+        "marginal_tokens_per_net_pass": 34187.8
+      }
+    ],
+    "bon_verifier_vs_oracle": null
+  },
+  "table5_gates": {
+    "gate1_aci_format_reliability": {
+      "passed": false,
+      "threshold_max_parse_apply_fail_rate": 0.05,
+      "best_harness_arm": "harness_v2_repair",
+      "observed_parse_apply_fail_rate": 0.1562
+    },
+    "gate2_lossless_observability": {
+      "passed": true,
+      "total_records": 64,
+      "schema_error_count": 0,
+      "schema_errors": [],
+      "applied_records_checked": 48,
+      "missing_pytest_evidence_count": 0,
+      "missing_pytest_evidence_records": []
+    },
+    "gate3_base_pass_at_k_ceiling": {
+      "passed": true,
+      "threshold_min_pass_at_k": 0.15,
+      "ideal_target_pass_at_k": 0.2,
+      "meets_ideal_20pct": true,
+      "best_pass_at_k": 0.7812,
+      "baseline_pass_at_1": 0.5938,
+      "repair_pass_at_1": 0.7812,
+      "bon_verifier_pass_at_1": null,
+      "bon_oracle_pass_at_n": null
+    },
+    "verdict": "HOLD_POSTTRAINING_SHIP_HARNESS_MVP"
+  }
+}

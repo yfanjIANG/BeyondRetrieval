@@ -1,0 +1,81 @@
+{
+ "paired_58": {
+  "holm_vs_grep_k3": {
+   "R5 + dunder seeds query their class": 0.0378,
+   "R1 calls": 0.3775,
+   "R2 + attr": 0.4884,
+   "R3 + inherits, imports": 0.4884,
+   "R4a + resolved refs": 0.8842,
+   "R4 + ambiguous attr refs": 1.0
+  },
+  "raw_vs_grep_k3": {
+   "R1 calls": 0.0755,
+   "R2 + attr": 0.1221,
+   "R3 + inherits, imports": 0.1221,
+   "R4a + resolved refs": 0.4421,
+   "R4 + ambiguous attr refs": 1.0,
+   "R5 + dunder seeds query their class": 0.0063
+  }
+ },
+ "paired_without_dunder": {
+  "holm_vs_grep_k3": {
+   "R4 + ambiguous attr refs": 0.0702,
+   "R5 + dunder seeds query their class": 0.0702,
+   "R4a + resolved refs": 1.0,
+   "R1 calls": 1.0,
+   "R2 + attr": 1.0,
+   "R3 + inherits, imports": 1.0
+  },
+  "raw_vs_grep_k3": {
+   "R1 calls": 1.0,
+   "R2 + attr": 1.0,
+   "R3 + inherits, imports": 1.0,
+   "R4a + resolved refs": 0.3018,
+   "R4 + ambiguous attr refs": 0.0117,
+   "R5 + dunder seeds query their class": 0.0117
+  }
+ },
+ "task_level_k3": {
+  "tasks": 16,
+  "original": 10,
+  "grep": 11,
+  "R1 calls|k3": 10,
+  "R2 + attr|k3": 11,
+  "R3 + inherits, imports|k3": 11,
+  "R4a + resolved refs|k3": 11,
+  "R4 + ambiguous attr refs|k3": 12,
+  "R5 + dunder seeds query their class|k3": 12
+ },
+ "main_variant_by_k": {
+  "1": {
+   "reach": 40,
+   "mean_other_files_returned": 4.33,
+   "expected_reach_by_chance": 6.43,
+   "vs_grep_only_graph_only_grep_p": [
+    11,
+    1,
+    0.0063
+   ]
+  },
+  "3": {
+   "reach": 40,
+   "mean_other_files_returned": 5.74,
+   "expected_reach_by_chance": 7.95,
+   "vs_grep_only_graph_only_grep_p": [
+    11,
+    1,
+    0.0063
+   ]
+  },
+  "10": {
+   "reach": 40,
+   "mean_other_files_returned": 5.76,
+   "expected_reach_by_chance": 7.96,
+   "vs_grep_only_graph_only_grep_p": [
+    11,
+    1,
+    0.0063
+   ]
+  }
+ }
+}

@@ -1,0 +1,29 @@
+# D14 raw results, copied from the Kaggle log of Version 21 ("D14 dev run - A08 baseline on T14 (20 hard tasks)") on 2026-10-20.
+# Run: Save & Run All, GPU L4 x4, started 2026-10-20 about 14:23 UTC, "Successfully ran in 6848.3s"; vLLM ready at 554.1 s.
+# Log warnings: "agent timed out" for fastapi_14448, fastapi_14512, rich_3934, rich_3942; fastapi_14448 also "completed
+# without explicit submit_patch call and no working tree modifications". rich_3772 (not_verified, 622.7 s) did not time out
+# as an agent: its hidden test hangs without a correct fix (ENV-04: the empty patch also hit the 300 s grading timeout).
+# No Traceback lines. Output bundle d14_bundle.zip (526208 bytes) not downloaded.
+# Row format: task status calls wall_seconds first_edit_call parser_errors helpers | files | code
+fastapi_14306 collection_error 28 173.0 21 0 0 | ['fastapi/exceptions.py'] | RRCCRRRRRCRRCRCRRcCRERECCRRCrS
+rich_3468 test_failed 28 253.8 16 0 0 | ['repro_broken_pipe.py', 'rich/console.py'] | cRCRRRRcRcRRRCREECEWCWCRCRRRrS
+fastapi_14371 collection_error 28 243.2 27 0 0 | ['fastapi/dependencies/utils.py'] | CcRRCCCRCRRRRRRCRCRCRcCCRCERGeS
+fastapi_14372 passed 24 141.8 19 0 0 | ['fastapi/params.py'] | ccCRRCCRcCCCCCRRCRECcECCS
+rich_3535 test_failed 16 247.0 12 0 0 | ['repro.py', 'rich/cells.py'] | ccCRRRCRCWCECCCSC
+fastapi_14419 test_failed 28 319.2 28 4 0 | ['fastapi/dependencies/models.py'] | CRccCRCRRCRRRRCCRRRCCCRRCRRES
+rich_3675 test_failed 17 170.8 11 0 0 | ['rich/console.py'] | CRRRCcCCCREWCeWCCS
+fastapi_14448 not_verified 24 485.1 21 0 0 | [] | cCRcCCCCRCCCcCCCCRRREeWC
+rich_3676 test_failed 28 265.0 21 0 0 | ['rich/traceback.py'] | CrRrCrRCCCCCCCcCCCCRECCECCECeSeS
+fastapi_14459 passed 28 381.0 22 0 0 | ['fastapi/dependencies/models.py', 'repro.py'] | CRRRCRCRRCCRRCRCRRRCCEWceWCES
+rich_3772 not_verified 19 622.7 7 1 0 | ['rich/traceback.py'] | cRRRCREWWcWcWCEcECSCS
+fastapi_14512 setup_error 23 491.0 23 0 0 | ['fastapi/_compat/v2.py', 'repro.py'] | CCCRCRCRcCRCRCRRRRRCRRE
+rich_3777 test_failed 28 226.5 None 0 0 | [] | CRRRCCRRCRCRcRCCRRRcCCRCWCRCrSSS
+fastapi_14583 test_failed 20 198.8 10 0 0 | ['fastapi/_compat/shared.py'] | CRRCCRRRREEWcWcWCWCCS
+rich_3934 test_failed 21 492.2 None 0 0 | ['repro.py', 'repro_empty.py', 'repro_live_empty.py'] | RRRRCRWCWCCRCWCRRWCWC
+fastapi_14605 collection_error 28 185.7 3 0 0 | ['fastapi/dependencies/utils.py', 'fastapi/exceptions.py', 'fastapi/openapi/utils.py', 'fastapi/params.py', 'fastapi/routing.py', 'fastapi/temp_pydantic_v1_params.py', 'fastapi/utils.py'] | RCEREEREERCRECRECRRECECRECcReS
+rich_3938 test_failed 28 240.3 None 0 0 | [] | CRRRRcCRRCRRRRRcCCcCRRCRCRCReS
+rich_3942 test_failed 28 487.4 17 0 0 | ['rich/default_styles.py'] | RRRRRCcCRRCCRCCCEcCRRRReRREc
+fastapi_14953 setup_error 28 248.1 12 0 0 | ['fastapi/datastructures.py'] | CRRRCccccCRERRCCRcCRCRCRcRRCGS
+rich_4006 test_failed 28 402.4 11 0 0 | ['check_width.py', 'repro.py', 'repro_2.py', 'repro_3.py', 'repro_4.py', 'rich/cells.py'] | CRWcWCWcWCECCRWcECCWcWCRRRECS
+DEV_SUMMARY A08 {"planned": 20, "run": 20, "resolved": 2, "verified": 13, "nonempty_patches": 17, "implementation_modified": 16, "mean_wall_seconds": 313.8, "max_wall_seconds": 622.7, "runs_without_successful_edit": 3, "median_first_edit_call": 17, "parser_errors": 5, "helper_calls": 0, "projected_hours_for_hidden_tasks_upper_bound": 10.46}
+TIMING A08 {"runs": 20, "passes": 2, "mean_seconds": 313.7, "median_seconds": 250.9, "max_seconds": 622.7, "cap_hits": {"time": 4, "calls": 11, "turns": 0}, "projected_hours": 12.02, "meets_time_rule": false, "by_cap": [{"cap_minutes": 5.0, "projected_hours": 10.29, "passes": 1, "packageable": true}, {"cap_minutes": 5.5, "projected_hours": 10.69, "passes": 1, "packageable": true}, {"cap_minutes": 6.0, "projected_hours": 11.03, "passes": 1, "packageable": true}, {"cap_minutes": 6.5, "projected_hours": 11.32, "passes": 2, "packageable": true}, {"cap_minutes": 7.0, "projected_hours": 11.56, "passes": 2, "packageable": true}, {"cap_minutes": 7.5, "projected_hours": 11.79, "passes": 2, "packageable": true}, {"cap_minutes": 8.0, "projected_hours": 12.02, "passes": 2, "packageable": true}]}

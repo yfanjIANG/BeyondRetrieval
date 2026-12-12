@@ -1,0 +1,525 @@
+{
+ "tasks": 44,
+ "sims": 20000,
+ "seed": 0,
+ "passes": {
+  "D18": [
+   18,
+   44,
+   0.277,
+   0.556
+  ],
+  "D20": [
+   15,
+   44,
+   0.219,
+   0.489
+  ]
+ },
+ "concordance": {
+  "both": [
+   "feast_6859",
+   "feast_6860",
+   "filesystem_spec_2169",
+   "filesystem_spec_2170",
+   "filesystem_spec_2191",
+   "filesystem_spec_2218",
+   "great_tables_865",
+   "great_tables_893",
+   "iceberg_python_4005",
+   "nox_1188",
+   "pdm_3902"
+  ],
+  "D18_only": [
+   "apprise_1747",
+   "filesystem_spec_2183",
+   "filesystem_spec_2216",
+   "great_tables_876",
+   "kedro_5790",
+   "kedro_viz_2786",
+   "plotnine_1129"
+  ],
+  "D20_only": [
+   "great_tables_869",
+   "great_tables_873",
+   "great_tables_889",
+   "great_tables_895"
+  ],
+  "neither": 22,
+  "discordant": [
+   11,
+   44,
+   0.146,
+   0.394
+  ],
+  "mcnemar_exact_p": 0.549,
+  "cohen_kappa": 0.469
+ },
+ "noise": {
+  "single_run_sd_tasks": 2.35,
+  "two_run_difference_sd_tasks": 3.32,
+  "observed_difference": 3
+ },
+ "beta_binomial": {
+  "alpha": 0.429,
+  "beta": 0.714,
+  "rho": 0.467,
+  "counts_0_1_2": [
+   22,
+   11,
+   11
+  ]
+ },
+ "d19_rule": {
+  "null_0": {
+   "rule_fires": 0.021,
+   "mean_gain": -0.01,
+   "sign_test_fires": 0.024,
+   "net_gain_ge": {
+    "3": 0.219,
+    "4": 0.141,
+    "5": 0.087,
+    "6": 0.049,
+    "7": 0.024,
+    "8": 0.012
+   },
+   "sd_gain": 3.3,
+   "mean_wins": 5.49,
+   "mean_losses": 5.5,
+   "p_abs_gain_ge_3": 0.443
+  },
+  "fixed_1": {
+   "rule_fires": 0.029,
+   "mean_gain": 0.77,
+   "sign_test_fires": 0.039,
+   "net_gain_ge": {
+    "3": 0.302,
+    "4": 0.207,
+    "5": 0.131,
+    "6": 0.075,
+    "7": 0.041,
+    "8": 0.02
+   },
+   "sd_gain": 3.33,
+   "mean_wins": 6.2,
+   "mean_losses": 5.43,
+   "p_abs_gain_ge_3": 0.461
+  },
+  "fixed_2": {
+   "rule_fires": 0.039,
+   "mean_gain": 1.48,
+   "sign_test_fires": 0.058,
+   "net_gain_ge": {
+    "3": 0.376,
+    "4": 0.27,
+    "5": 0.184,
+    "6": 0.114,
+    "7": 0.065,
+    "8": 0.035
+   },
+   "sd_gain": 3.33,
+   "mean_wins": 6.86,
+   "mean_losses": 5.38,
+   "p_abs_gain_ge_3": 0.491
+  },
+  "fixed_3": {
+   "rule_fires": 0.052,
+   "mean_gain": 2.29,
+   "sign_test_fires": 0.088,
+   "net_gain_ge": {
+    "3": 0.478,
+    "4": 0.361,
+    "5": 0.254,
+    "6": 0.167,
+    "7": 0.102,
+    "8": 0.058
+   },
+   "sd_gain": 3.34,
+   "mean_wins": 7.57,
+   "mean_losses": 5.28,
+   "p_abs_gain_ge_3": 0.554
+  },
+  "fixed_4": {
+   "rule_fires": 0.064,
+   "mean_gain": 3.03,
+   "sign_test_fires": 0.121,
+   "net_gain_ge": {
+    "3": 0.566,
+    "4": 0.445,
+    "5": 0.329,
+    "6": 0.23,
+    "7": 0.148,
+    "8": 0.088
+   },
+   "sd_gain": 3.35,
+   "mean_wins": 8.26,
+   "mean_losses": 5.23,
+   "p_abs_gain_ge_3": 0.615
+  },
+  "fixed_5": {
+   "rule_fires": 0.082,
+   "mean_gain": 3.81,
+   "sign_test_fires": 0.172,
+   "net_gain_ge": {
+    "3": 0.653,
+    "4": 0.537,
+    "5": 0.416,
+    "6": 0.305,
+    "7": 0.211,
+    "8": 0.136
+   },
+   "sd_gain": 3.34,
+   "mean_wins": 8.94,
+   "mean_losses": 5.13,
+   "p_abs_gain_ge_3": 0.682
+  },
+  "fixed_6": {
+   "rule_fires": 0.09,
+   "mean_gain": 4.57,
+   "sign_test_fires": 0.223,
+   "net_gain_ge": {
+    "3": 0.735,
+    "4": 0.628,
+    "5": 0.514,
+    "6": 0.393,
+    "7": 0.281,
+    "8": 0.189
+   },
+   "sd_gain": 3.33,
+   "mean_wins": 9.63,
+   "mean_losses": 5.05,
+   "p_abs_gain_ge_3": 0.752
+  },
+  "fixed_8": {
+   "rule_fires": 0.111,
+   "mean_gain": 6.11,
+   "sign_test_fires": 0.361,
+   "net_gain_ge": {
+    "3": 0.861,
+    "4": 0.782,
+    "5": 0.683,
+    "6": 0.574,
+    "7": 0.457,
+    "8": 0.341
+   },
+   "sd_gain": 3.38,
+   "mean_wins": 11.02,
+   "mean_losses": 4.91,
+   "p_abs_gain_ge_3": 0.867
+  },
+  "fixed_10": {
+   "rule_fires": 0.126,
+   "mean_gain": 7.6,
+   "sign_test_fires": 0.511,
+   "net_gain_ge": {
+    "3": 0.935,
+    "4": 0.888,
+    "5": 0.824,
+    "6": 0.735,
+    "7": 0.631,
+    "8": 0.516
+   },
+   "sd_gain": 3.36,
+   "mean_wins": 12.34,
+   "mean_losses": 4.74,
+   "p_abs_gain_ge_3": 0.937
+  },
+  "diffuse_1": {
+   "rule_fires": 0.038,
+   "mean_gain": 0.98,
+   "sign_test_fires": 0.048,
+   "net_gain_ge": {
+    "3": 0.324,
+    "4": 0.224,
+    "5": 0.144,
+    "6": 0.086,
+    "7": 0.049,
+    "8": 0.026
+   },
+   "sd_gain": 3.35,
+   "mean_wins": 6.05,
+   "mean_losses": 5.07,
+   "p_abs_gain_ge_3": 0.472
+  },
+  "diffuse_2": {
+   "rule_fires": 0.066,
+   "mean_gain": 2.03,
+   "sign_test_fires": 0.087,
+   "net_gain_ge": {
+    "3": 0.444,
+    "4": 0.333,
+    "5": 0.232,
+    "6": 0.149,
+    "7": 0.09,
+    "8": 0.048
+   },
+   "sd_gain": 3.34,
+   "mean_wins": 6.66,
+   "mean_losses": 4.63,
+   "p_abs_gain_ge_3": 0.532
+  },
+  "diffuse_3": {
+   "rule_fires": 0.109,
+   "mean_gain": 3.06,
+   "sign_test_fires": 0.149,
+   "net_gain_ge": {
+    "3": 0.565,
+    "4": 0.446,
+    "5": 0.331,
+    "6": 0.233,
+    "7": 0.152,
+    "8": 0.094
+   },
+   "sd_gain": 3.36,
+   "mean_wins": 7.28,
+   "mean_losses": 4.22,
+   "p_abs_gain_ge_3": 0.612
+  },
+  "diffuse_4": {
+   "rule_fires": 0.159,
+   "mean_gain": 4.02,
+   "sign_test_fires": 0.222,
+   "net_gain_ge": {
+    "3": 0.676,
+    "4": 0.562,
+    "5": 0.443,
+    "6": 0.328,
+    "7": 0.228,
+    "8": 0.147
+   },
+   "sd_gain": 3.33,
+   "mean_wins": 7.85,
+   "mean_losses": 3.83,
+   "p_abs_gain_ge_3": 0.701
+  },
+  "diffuse_5": {
+   "rule_fires": 0.229,
+   "mean_gain": 5.01,
+   "sign_test_fires": 0.316,
+   "net_gain_ge": {
+    "3": 0.78,
+    "4": 0.675,
+    "5": 0.563,
+    "6": 0.442,
+    "7": 0.326,
+    "8": 0.228
+   },
+   "sd_gain": 3.33,
+   "mean_wins": 8.5,
+   "mean_losses": 3.48,
+   "p_abs_gain_ge_3": 0.793
+  },
+  "diffuse_6": {
+   "rule_fires": 0.307,
+   "mean_gain": 6.01,
+   "sign_test_fires": 0.424,
+   "net_gain_ge": {
+    "3": 0.857,
+    "4": 0.776,
+    "5": 0.677,
+    "6": 0.562,
+    "7": 0.441,
+    "8": 0.326
+   },
+   "sd_gain": 3.34,
+   "mean_wins": 9.16,
+   "mean_losses": 3.15,
+   "p_abs_gain_ge_3": 0.862
+  },
+  "diffuse_8": {
+   "rule_fires": 0.486,
+   "mean_gain": 7.98,
+   "sign_test_fires": 0.66,
+   "net_gain_ge": {
+    "3": 0.951,
+    "4": 0.913,
+    "5": 0.854,
+    "6": 0.777,
+    "7": 0.678,
+    "8": 0.559
+   },
+   "sd_gain": 3.31,
+   "mean_wins": 10.51,
+   "mean_losses": 2.53,
+   "p_abs_gain_ge_3": 0.952
+  }
+ },
+ "behaviour": {
+  "calls": {
+   "D18_median": 8.0,
+   "D20_median": 8.0,
+   "wilcoxon_p": 0.894,
+   "spearman_r": 0.492
+  },
+  "wall_seconds": {
+   "D18_mean": 99.4,
+   "D20_mean": 107.4,
+   "wilcoxon_p": 0.372,
+   "spearman_r": 0.581
+  },
+  "file_agreement": {
+   "same files": [
+    32,
+    8
+   ],
+   "overlapping": [
+    3,
+    0
+   ],
+   "disjoint": [
+    4,
+    1
+   ],
+   "one empty": [
+    5,
+    2
+   ]
+  },
+  "status_counts": {
+   "D18": {
+    "collection_error": 1,
+    "not_verified": 2,
+    "passed": 18,
+    "test_failed": 23
+   },
+   "D20": {
+    "collection_error": 3,
+    "not_verified": 3,
+    "passed": 15,
+    "setup_error": 1,
+    "test_failed": 22
+   }
+  },
+  "file_agreement_tasks": {
+   "overlapping": [
+    "feast_6859",
+    "great_tables_879",
+    "pyjanitor_1739"
+   ],
+   "disjoint": [
+    "apprise_1747",
+    "great_tables_874",
+    "great_tables_880",
+    "pint_2434"
+   ],
+   "one empty": [
+    "great_tables_872",
+    "great_tables_876",
+    "great_tables_889",
+    "kedro_5793",
+    "py_shiny_2505"
+   ]
+  }
+ },
+ "vs_31B": {
+  "31B pass": {
+   "0": 17,
+   "1": 10,
+   "2": 10
+  },
+  "31B fail": {
+   "0": 5,
+   "1": 1,
+   "2": 1
+  },
+  "E4B_unstable_tasks_by_31B": {
+   "31B pass": [
+    "apprise_1747",
+    "filesystem_spec_2183",
+    "filesystem_spec_2216",
+    "great_tables_869",
+    "great_tables_873",
+    "great_tables_876",
+    "great_tables_895",
+    "kedro_5790",
+    "kedro_viz_2786",
+    "plotnine_1129"
+   ],
+   "31B fail": [
+    "great_tables_889"
+   ]
+  }
+ },
+ "by_repo_D18_D20_n": {
+  "apprise": [
+   1,
+   0,
+   1
+  ],
+  "cachetools": [
+   0,
+   0,
+   1
+  ],
+  "feast": [
+   2,
+   2,
+   3
+  ],
+  "filesystem_spec": [
+   6,
+   4,
+   7
+  ],
+  "great_tables": [
+   3,
+   6,
+   12
+  ],
+  "iceberg_python": [
+   1,
+   1,
+   2
+  ],
+  "kedro": [
+   1,
+   0,
+   4
+  ],
+  "kedro_viz": [
+   1,
+   0,
+   1
+  ],
+  "nox": [
+   1,
+   1,
+   1
+  ],
+  "pdm": [
+   1,
+   1,
+   1
+  ],
+  "pint": [
+   0,
+   0,
+   2
+  ],
+  "plotnine": [
+   1,
+   0,
+   1
+  ],
+  "polars": [
+   0,
+   0,
+   1
+  ],
+  "py_shiny": [
+   0,
+   0,
+   2
+  ],
+  "pyjanitor": [
+   0,
+   0,
+   2
+  ],
+  "tox": [
+   0,
+   0,
+   3
+  ]
+ }
+}

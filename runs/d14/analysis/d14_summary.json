@@ -1,0 +1,409 @@
+{
+ "overall": {
+  "resolved": 2,
+  "tasks": 20,
+  "wilson_95": [
+   0.028,
+   0.301
+  ]
+ },
+ "by_repo": {
+  "fastapi": [
+   2,
+   10
+  ],
+  "rich": [
+   0,
+   10
+  ],
+  "fisher_p": 0.474
+ },
+ "by_statement": {
+  "le15_words": [
+   0,
+   9
+  ],
+  "gt15_words": [
+   2,
+   11
+  ],
+  "fisher_p": 0.479
+ },
+ "outcomes": {
+  "no source change": 4,
+  "not graded (time cap or hanging test)": 1,
+  "passed": 2,
+  "tests cannot be collected or set up": 5,
+  "tests fail": 8
+ },
+ "multi_file_coverage": {
+  "all reference files": 1,
+  "no reference file": 5,
+  "some reference files": 10
+ },
+ "multi_file_tasks": 16,
+ "caps": {
+  "call_cap_runs": 12,
+  "over_time_cap": 5,
+  "mean_wall": 313.8,
+  "median_wall": 250.95
+ },
+ "difficulty_vs_d13": {
+  "d13_a08": [
+   37,
+   44
+  ],
+  "d14_a08": [
+   2,
+   20
+  ],
+  "fisher_p": 1.8509877967872807e-08
+ },
+ "paired_sign_test": [
+  {
+   "losses": 0,
+   "wins_needed": 6
+  },
+  {
+   "losses": 1,
+   "wins_needed": 8
+  },
+  {
+   "losses": 2,
+   "wins_needed": 10
+  }
+ ],
+ "per_task": {
+  "fastapi_14306": {
+   "status": "collection_error",
+   "passed": false,
+   "calls": 28,
+   "wall": 173.0,
+   "files": [
+    "fastapi/exceptions.py"
+   ],
+   "repo": "fastapi",
+   "gold_files": 2,
+   "gold_lines": 137,
+   "touched": 1,
+   "coverage": "some reference files",
+   "outcome": "tests cannot be collected or set up",
+   "words": 314
+  },
+  "rich_3468": {
+   "status": "test_failed",
+   "passed": false,
+   "calls": 28,
+   "wall": 253.8,
+   "files": [
+    "repro_broken_pipe.py",
+    "rich/console.py"
+   ],
+   "repo": "rich",
+   "gold_files": 1,
+   "gold_lines": 42,
+   "touched": 1,
+   "coverage": "all reference files",
+   "outcome": "tests fail",
+   "words": 15
+  },
+  "fastapi_14371": {
+   "status": "collection_error",
+   "passed": false,
+   "calls": 28,
+   "wall": 243.2,
+   "files": [
+    "fastapi/dependencies/utils.py"
+   ],
+   "repo": "fastapi",
+   "gold_files": 4,
+   "gold_lines": 62,
+   "touched": 1,
+   "coverage": "some reference files",
+   "outcome": "tests cannot be collected or set up",
+   "words": 43
+  },
+  "fastapi_14372": {
+   "status": "passed",
+   "passed": true,
+   "calls": 24,
+   "wall": 141.8,
+   "files": [
+    "fastapi/params.py"
+   ],
+   "repo": "fastapi",
+   "gold_files": 2,
+   "gold_lines": 7,
+   "touched": 1,
+   "coverage": "some reference files",
+   "outcome": "passed",
+   "words": 184
+  },
+  "rich_3535": {
+   "status": "test_failed",
+   "passed": false,
+   "calls": 16,
+   "wall": 247.0,
+   "files": [
+    "repro.py",
+    "rich/cells.py"
+   ],
+   "repo": "rich",
+   "gold_files": 2,
+   "gold_lines": 8,
+   "touched": 1,
+   "coverage": "some reference files",
+   "outcome": "tests fail",
+   "words": 31
+  },
+  "fastapi_14419": {
+   "status": "test_failed",
+   "passed": false,
+   "calls": 28,
+   "wall": 319.2,
+   "files": [
+    "fastapi/dependencies/models.py"
+   ],
+   "repo": "fastapi",
+   "gold_files": 2,
+   "gold_lines": 62,
+   "touched": 1,
+   "coverage": "some reference files",
+   "outcome": "tests fail",
+   "words": 81
+  },
+  "rich_3675": {
+   "status": "test_failed",
+   "passed": false,
+   "calls": 17,
+   "wall": 170.8,
+   "files": [
+    "rich/console.py"
+   ],
+   "repo": "rich",
+   "gold_files": 2,
+   "gold_lines": 41,
+   "touched": 1,
+   "coverage": "some reference files",
+   "outcome": "tests fail",
+   "words": 12
+  },
+  "fastapi_14448": {
+   "status": "not_verified",
+   "passed": false,
+   "calls": 24,
+   "wall": 485.1,
+   "files": [],
+   "repo": "fastapi",
+   "gold_files": 2,
+   "gold_lines": 106,
+   "touched": 0,
+   "coverage": "no reference file",
+   "outcome": "no source change",
+   "words": 192
+  },
+  "rich_3676": {
+   "status": "test_failed",
+   "passed": false,
+   "calls": 28,
+   "wall": 265.0,
+   "files": [
+    "rich/traceback.py"
+   ],
+   "repo": "rich",
+   "gold_files": 2,
+   "gold_lines": 13,
+   "touched": 1,
+   "coverage": "some reference files",
+   "outcome": "tests fail",
+   "words": 5
+  },
+  "fastapi_14459": {
+   "status": "passed",
+   "passed": true,
+   "calls": 28,
+   "wall": 381.0,
+   "files": [
+    "fastapi/dependencies/models.py",
+    "repro.py"
+   ],
+   "repo": "fastapi",
+   "gold_files": 3,
+   "gold_lines": 71,
+   "touched": 1,
+   "coverage": "some reference files",
+   "outcome": "passed",
+   "words": 115
+  },
+  "rich_3772": {
+   "status": "not_verified",
+   "passed": false,
+   "calls": 19,
+   "wall": 622.7,
+   "files": [
+    "rich/traceback.py"
+   ],
+   "repo": "rich",
+   "gold_files": 1,
+   "gold_lines": 45,
+   "touched": 1,
+   "coverage": "all reference files",
+   "outcome": "not graded (time cap or hanging test)",
+   "words": 7
+  },
+  "fastapi_14512": {
+   "status": "setup_error",
+   "passed": false,
+   "calls": 23,
+   "wall": 491.0,
+   "files": [
+    "fastapi/_compat/v2.py",
+    "repro.py"
+   ],
+   "repo": "fastapi",
+   "gold_files": 1,
+   "gold_lines": 52,
+   "touched": 1,
+   "coverage": "all reference files",
+   "outcome": "tests cannot be collected or set up",
+   "words": 30
+  },
+  "rich_3777": {
+   "status": "test_failed",
+   "passed": false,
+   "calls": 28,
+   "wall": 226.5,
+   "files": [],
+   "repo": "rich",
+   "gold_files": 2,
+   "gold_lines": 13,
+   "touched": 0,
+   "coverage": "no reference file",
+   "outcome": "no source change",
+   "words": 54
+  },
+  "fastapi_14583": {
+   "status": "test_failed",
+   "passed": false,
+   "calls": 20,
+   "wall": 198.8,
+   "files": [
+    "fastapi/_compat/shared.py"
+   ],
+   "repo": "fastapi",
+   "gold_files": 2,
+   "gold_lines": 24,
+   "touched": 0,
+   "coverage": "no reference file",
+   "outcome": "tests fail",
+   "words": 14
+  },
+  "rich_3934": {
+   "status": "test_failed",
+   "passed": false,
+   "calls": 21,
+   "wall": 492.2,
+   "files": [
+    "repro.py",
+    "repro_empty.py",
+    "repro_live_empty.py"
+   ],
+   "repo": "rich",
+   "gold_files": 2,
+   "gold_lines": 20,
+   "touched": 0,
+   "coverage": "no reference file",
+   "outcome": "no source change",
+   "words": 4
+  },
+  "fastapi_14605": {
+   "status": "collection_error",
+   "passed": false,
+   "calls": 28,
+   "wall": 185.7,
+   "files": [
+    "fastapi/dependencies/utils.py",
+    "fastapi/exceptions.py",
+    "fastapi/openapi/utils.py",
+    "fastapi/params.py",
+    "fastapi/routing.py",
+    "fastapi/temp_pydantic_v1_params.py",
+    "fastapi/utils.py"
+   ],
+   "repo": "fastapi",
+   "gold_files": 7,
+   "gold_lines": 44,
+   "touched": 7,
+   "coverage": "all reference files",
+   "outcome": "tests cannot be collected or set up",
+   "words": 23
+  },
+  "rich_3938": {
+   "status": "test_failed",
+   "passed": false,
+   "calls": 28,
+   "wall": 240.3,
+   "files": [],
+   "repo": "rich",
+   "gold_files": 2,
+   "gold_lines": 45,
+   "touched": 0,
+   "coverage": "no reference file",
+   "outcome": "no source change",
+   "words": 8
+  },
+  "rich_3942": {
+   "status": "test_failed",
+   "passed": false,
+   "calls": 28,
+   "wall": 487.4,
+   "files": [
+    "rich/default_styles.py"
+   ],
+   "repo": "rich",
+   "gold_files": 2,
+   "gold_lines": 70,
+   "touched": 1,
+   "coverage": "some reference files",
+   "outcome": "tests fail",
+   "words": 8
+  },
+  "fastapi_14953": {
+   "status": "setup_error",
+   "passed": false,
+   "calls": 28,
+   "wall": 248.1,
+   "files": [
+    "fastapi/datastructures.py"
+   ],
+   "repo": "fastapi",
+   "gold_files": 2,
+   "gold_lines": 21,
+   "touched": 1,
+   "coverage": "some reference files",
+   "outcome": "tests cannot be collected or set up",
+   "words": 224
+  },
+  "rich_4006": {
+   "status": "test_failed",
+   "passed": false,
+   "calls": 28,
+   "wall": 402.4,
+   "files": [
+    "check_width.py",
+    "repro.py",
+    "repro_2.py",
+    "repro_3.py",
+    "repro_4.py",
+    "rich/cells.py"
+   ],
+   "repo": "rich",
+   "gold_files": 1,
+   "gold_lines": 45,
+   "touched": 1,
+   "coverage": "all reference files",
+   "outcome": "tests fail",
+   "words": 9
+  }
+ }
+}

@@ -1,0 +1,355 @@
+{
+  "ood45_tasks_solved_by_31B": 37,
+  "ood45_names_a_31B_file_by_path": 27,
+  "ood45_names_a_31B_file_by_path_or_name": 31,
+  "t14_tasks": 20,
+  "t14_multi_file": 16,
+  "t14_names_a_reference_file_by_path_or_name": 0,
+  "t14_multi_file_names_every_reference_file": 0,
+  "ood45_rows": [
+    {
+      "task": "apprise_1747",
+      "files": 1,
+      "path": 1,
+      "path_or_name": 1
+    },
+    {
+      "task": "feast_6859",
+      "files": 1,
+      "path": 0,
+      "path_or_name": 1
+    },
+    {
+      "task": "feast_6874",
+      "files": 1,
+      "path": 0,
+      "path_or_name": 0
+    },
+    {
+      "task": "filesystem_spec_2169",
+      "files": 1,
+      "path": 1,
+      "path_or_name": 1
+    },
+    {
+      "task": "filesystem_spec_2170",
+      "files": 1,
+      "path": 1,
+      "path_or_name": 1
+    },
+    {
+      "task": "filesystem_spec_2182",
+      "files": 1,
+      "path": 1,
+      "path_or_name": 1
+    },
+    {
+      "task": "filesystem_spec_2183",
+      "files": 1,
+      "path": 1,
+      "path_or_name": 1
+    },
+    {
+      "task": "filesystem_spec_2191",
+      "files": 1,
+      "path": 1,
+      "path_or_name": 1
+    },
+    {
+      "task": "filesystem_spec_2216",
+      "files": 1,
+      "path": 1,
+      "path_or_name": 1
+    },
+    {
+      "task": "filesystem_spec_2218",
+      "files": 1,
+      "path": 1,
+      "path_or_name": 1
+    },
+    {
+      "task": "great_tables_865",
+      "files": 1,
+      "path": 1,
+      "path_or_name": 1
+    },
+    {
+      "task": "great_tables_867",
+      "files": 1,
+      "path": 1,
+      "path_or_name": 1
+    },
+    {
+      "task": "great_tables_869",
+      "files": 1,
+      "path": 1,
+      "path_or_name": 1
+    },
+    {
+      "task": "great_tables_872",
+      "files": 1,
+      "path": 1,
+      "path_or_name": 1
+    },
+    {
+      "task": "great_tables_873",
+      "files": 1,
+      "path": 1,
+      "path_or_name": 1
+    },
+    {
+      "task": "great_tables_874",
+      "files": 1,
+      "path": 1,
+      "path_or_name": 1
+    },
+    {
+      "task": "great_tables_876",
+      "files": 1,
+      "path": 1,
+      "path_or_name": 1
+    },
+    {
+      "task": "great_tables_879",
+      "files": 2,
+      "path": 2,
+      "path_or_name": 2
+    },
+    {
+      "task": "great_tables_893",
+      "files": 1,
+      "path": 1,
+      "path_or_name": 1
+    },
+    {
+      "task": "great_tables_895",
+      "files": 1,
+      "path": 1,
+      "path_or_name": 1
+    },
+    {
+      "task": "iceberg_python_4005",
+      "files": 1,
+      "path": 1,
+      "path_or_name": 1
+    },
+    {
+      "task": "kedro_5790",
+      "files": 1,
+      "path": 1,
+      "path_or_name": 1
+    },
+    {
+      "task": "kedro_5791",
+      "files": 2,
+      "path": 0,
+      "path_or_name": 2
+    },
+    {
+      "task": "kedro_5792",
+      "files": 1,
+      "path": 1,
+      "path_or_name": 1
+    },
+    {
+      "task": "kedro_5793",
+      "files": 1,
+      "path": 1,
+      "path_or_name": 1
+    },
+    {
+      "task": "kedro_viz_2786",
+      "files": 1,
+      "path": 0,
+      "path_or_name": 0
+    },
+    {
+      "task": "nox_1188",
+      "files": 1,
+      "path": 1,
+      "path_or_name": 1
+    },
+    {
+      "task": "pdm_3902",
+      "files": 1,
+      "path": 0,
+      "path_or_name": 0
+    },
+    {
+      "task": "pint_2434",
+      "files": 1,
+      "path": 0,
+      "path_or_name": 1
+    },
+    {
+      "task": "pint_2437",
+      "files": 1,
+      "path": 0,
+      "path_or_name": 1
+    },
+    {
+      "task": "plotnine_1129",
+      "files": 1,
+      "path": 0,
+      "path_or_name": 0
+    },
+    {
+      "task": "polars_29401",
+      "files": 1,
+      "path": 0,
+      "path_or_name": 0
+    },
+    {
+      "task": "py_shiny_2505",
+      "files": 1,
+      "path": 1,
+      "path_or_name": 1
+    },
+    {
+      "task": "py_shiny_2510",
+      "files": 1,
+      "path": 1,
+      "path_or_name": 1
+    },
+    {
+      "task": "pyjanitor_1739",
+      "files": 2,
+      "path": 2,
+      "path_or_name": 2
+    },
+    {
+      "task": "pyjanitor_1741",
+      "files": 1,
+      "path": 1,
+      "path_or_name": 1
+    },
+    {
+      "task": "tox_4109",
+      "files": 1,
+      "path": 0,
+      "path_or_name": 0
+    }
+  ],
+  "t14_rows": [
+    {
+      "task": "rich_4006",
+      "files": 1,
+      "path": 0,
+      "path_or_name": 0
+    },
+    {
+      "task": "fastapi_14372",
+      "files": 2,
+      "path": 0,
+      "path_or_name": 0
+    },
+    {
+      "task": "fastapi_14512",
+      "files": 1,
+      "path": 0,
+      "path_or_name": 0
+    },
+    {
+      "task": "fastapi_14306",
+      "files": 2,
+      "path": 0,
+      "path_or_name": 0
+    },
+    {
+      "task": "fastapi_14459",
+      "files": 3,
+      "path": 0,
+      "path_or_name": 0
+    },
+    {
+      "task": "fastapi_14448",
+      "files": 2,
+      "path": 0,
+      "path_or_name": 0
+    },
+    {
+      "task": "fastapi_14419",
+      "files": 2,
+      "path": 0,
+      "path_or_name": 0
+    },
+    {
+      "task": "rich_3934",
+      "files": 2,
+      "path": 0,
+      "path_or_name": 0
+    },
+    {
+      "task": "rich_3942",
+      "files": 2,
+      "path": 0,
+      "path_or_name": 0
+    },
+    {
+      "task": "rich_3938",
+      "files": 2,
+      "path": 0,
+      "path_or_name": 0
+    },
+    {
+      "task": "fastapi_14371",
+      "files": 4,
+      "path": 0,
+      "path_or_name": 0
+    },
+    {
+      "task": "fastapi_14605",
+      "files": 7,
+      "path": 0,
+      "path_or_name": 0
+    },
+    {
+      "task": "fastapi_14583",
+      "files": 2,
+      "path": 0,
+      "path_or_name": 0
+    },
+    {
+      "task": "fastapi_14953",
+      "files": 3,
+      "path": 0,
+      "path_or_name": 0
+    },
+    {
+      "task": "rich_3777",
+      "files": 2,
+      "path": 0,
+      "path_or_name": 0
+    },
+    {
+      "task": "rich_3468",
+      "files": 1,
+      "path": 0,
+      "path_or_name": 0
+    },
+    {
+      "task": "rich_3772",
+      "files": 1,
+      "path": 0,
+      "path_or_name": 0
+    },
+    {
+      "task": "rich_3675",
+      "files": 2,
+      "path": 0,
+      "path_or_name": 0
+    },
+    {
+      "task": "rich_3676",
+      "files": 2,
+      "path": 0,
+      "path_or_name": 0
+    },
+    {
+      "task": "rich_3535",
+      "files": 2,
+      "path": 0,
+      "path_or_name": 0
+    }
+  ]
+}

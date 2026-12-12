@@ -1,0 +1,75 @@
+{
+  "experiment_id": "D30",
+  "dev_variants": [
+    "A18"
+  ],
+  "package_variant": "A18",
+  "controls_setup": true,
+  "task_ids": [
+    "apprise_1747",
+    "cachetools_424",
+    "feast_6859",
+    "filesystem_spec_2169",
+    "great_tables_865",
+    "iceberg_python_3995",
+    "kedro_5790",
+    "kedro_viz_2786",
+    "nox_1188",
+    "pdm_3902",
+    "pint_2434",
+    "plotnine_1129",
+    "polars_29401",
+    "py_shiny_2505",
+    "pyjanitor_1739",
+    "tox_4094",
+    "feast_6860",
+    "filesystem_spec_2170",
+    "great_tables_867",
+    "iceberg_python_4005",
+    "kedro_5791",
+    "pint_2437",
+    "py_shiny_2510",
+    "pyjanitor_1741",
+    "tox_4097",
+    "feast_6874",
+    "filesystem_spec_2182",
+    "great_tables_869",
+    "kedro_5792",
+    "tox_4109",
+    "filesystem_spec_2183",
+    "great_tables_872",
+    "kedro_5793",
+    "filesystem_spec_2191",
+    "great_tables_873",
+    "filesystem_spec_2216",
+    "great_tables_874",
+    "filesystem_spec_2218",
+    "great_tables_876",
+    "great_tables_879",
+    "great_tables_880",
+    "great_tables_889",
+    "great_tables_893",
+    "great_tables_895"
+  ],
+  "task_note": "D30 tasks: the 44 OOD-45 tasks of D28 in the same order (D13, D18, D19, D25, D26); urllib3_5279 needs Python 3.13. D30 then keeps the eligible ones (round-trip passes, no new file, prompt <= 12,288).",
+  "model_name": "gemma-4-e4b-it-qat-w4a16-ct",
+  "session_ceiling_minutes": 240,
+  "run_copy_mode": "controls",
+  "task_source": {
+    "name": "ood45",
+    "dataset": "/kaggle/input/datasets/rodrigospalma/ood45-bugfix-split",
+    "statement": "g1"
+  },
+  "sampling": {
+    "thinking": true,
+    "max_tokens": 8192
+  },
+  "stage_constants": {
+    "D28_ONLY": [
+      "base",
+      "grpo",
+      "grpo_step10"
+    ]
+  },
+  "intro": "# Gemma 4 Developer Agent\n\n## Current step: D30 — single-turn evaluation on OOD-45: base, GRPO final, GRPO step 10 (GRPO line)\n\nGRPO line (EXPERIMENTS.md, \"D30 登记\"). Gemma 4 E4B writes one SEARCH/REPLACE patch per prompt (thinking on, 8,192 output tokens, temperature 1.0) for the 44 OOD-45 tasks, 8 samples per eligible task, with three adapters in turn; applied patches are graded on the OOD-45 dev path (300 s test timeout). The evaluation cell is D28's; only the arm list differs. It is not a submission.\n\n- **Arms**: base (no adapter); GRPO (R02 after 20 steps, Version 46 output `r02_out/adapters/r02_final`); GRPO step 10 (`r02_out/adapters/step_10`). The RFT arm is dropped because R01's adapter is only in Version 44's output; GRPO vs RFT is compared across sessions with D28.\n- **Rule**: per-task pass-rate differences, mean over tasks, 95% bootstrap interval over tasks (10,000 resamples): above 0 = improvement, below 0 = regression, otherwise no detectable improvement. Decision 1 is GRPO vs base; GRPO step 10 vs base is secondary.\n- **Outputs**: `/kaggle/working/d30_eval/` (`summary.json`, one `<arm>_samples.jsonl` per arm) and `d30_bundle.zip`. Log lines keep the cell's `D28_ARM` and `D28_SUMMARY` prefixes; each `D28_ARM` line carries the arm's per-task pass rates.\n- **Run**: GPU L4 x4; attach the competition data, the wheelhouse, the OOD-45 dataset (rodrigospalma/ood45-bugfix-split), Gemma 4 E4B (gemma-4-e4b-it-qat-w4a16-ct, V2) and this notebook's output from Version 46 (R02's adapters); keep `RUN_MODE = 'controls'` in the run copy; Save Version (Save & Run All). The session ceiling is 240 minutes; an arm starts only when 1.25 x the longest earlier arm (50 minutes before the first) plus 10 minutes remain."
+}

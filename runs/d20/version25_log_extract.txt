@@ -1,0 +1,55 @@
+# D20 raw results, copied from the Kaggle log of Version 25 ("D20 dev run - A18 repeat on OOD-45 (44 tasks)") on 2026-10-21.
+# Run: Save & Run All, GPU L4 x4, scriptVersionId 360848064, started 2026-10-21 about 16:23 UTC, "Successfully ran in 5180.2s".
+# Same notebook, tasks, sampling, budget and dev environment as D18 (no ENV-05 fix); the only difference is sampling.
+# Output bundle /kaggle/working/d20_bundle.zip (914887 bytes) not downloaded.
+# Row format: task status calls wall_seconds first_edit_call parser_errors helpers | files | code
+apprise_1747 test_failed 4 62.3 3 0 0 | ['apprise/attachment/file.py'] | RREES
+cachetools_424 test_failed 10 63.9 8 0 0 | ['src/cachetools/__init__.py'] | CRRCRCRECCS
+feast_6859 passed 7 116.7 5 0 0 | ['sdk/python/feast/aggregation/__init__.py'] | CCCREWCS
+filesystem_spec_2169 passed 5 90.4 4 0 0 | ['fsspec/utils.py'] | RCRECS
+great_tables_865 passed 16 128.1 14 0 0 | ['great_tables/_spanners.py'] | CRRCRCRRCRRRCECcS
+iceberg_python_3995 test_failed 7 102.2 6 0 0 | ['pyiceberg/expressions/visitors.py'] | RCRCREES
+kedro_5790 collection_error 14 119.7 12 0 0 | ['kedro/pipeline/pipeline.py'] | RCRCRCeCeCRWCcS
+kedro_viz_2786 collection_error 27 147.9 None 1 0 | ['package/kedro_viz/integrations/kedro/hooks_utils.py'] | cCRCRcRCRcrCRRcCRCRCReReRRWS
+nox_1188 passed 6 40.7 5 0 0 | ['nox/sessions.py'] | CRCREcS
+pdm_3902 passed 5 59.5 3 0 0 | ['src/pdm/models/markers.py'] | CRECcS
+pint_2434 test_failed 8 93.3 7 0 0 | ['pint/facets/numpy/numpy_func.py'] | rCRRCREcS
+plotnine_1129 test_failed 5 62.6 3 0 0 | ['plotnine/stats/stat_summary_bin.py'] | CRECcS
+polars_29401 test_failed 5 61.7 3 0 0 | ['py-polars/src/polars/_utils/various.py'] | cREccS
+py_shiny_2505 test_failed 13 188.7 8 0 0 | ['shiny/plotutils.py'] | RCRRRCRECECECS
+pyjanitor_1739 test_failed 16 222.9 13 0 0 | ['janitor/functions/row_to_names.py', 'janitor/polars/row_to_names.py'] | RRRRCRRRReeRWRRWS
+tox_4094 test_failed 6 66.1 3 0 0 | ['src/tox/config/set_env.py'] | CRECCRS
+feast_6860 passed 4 85.1 4 0 0 | ['sdk/python/feast/online_response.py'] | CCRES
+filesystem_spec_2170 passed 4 53.4 3 0 0 | ['fsspec/utils.py'] | CRECS
+great_tables_867 not_verified 16 165.6 10 0 0 | ['great_tables/_utils_nanoplots.py'] | RCRRCRRCREeReeCcS
+iceberg_python_4005 passed 5 65.1 2 0 0 | ['pyiceberg/utils/config.py'] | RECCRS
+kedro_5791 test_failed 10 190.6 8 0 0 | ['kedro/framework/session/session.py'] | CRRRRReECcS
+pint_2437 test_failed 13 83.7 11 0 0 | ['pint/facets/plain/definitions.py'] | RRRRrrcRRREccS
+py_shiny_2510 test_failed 7 97.9 4 0 0 | ['shiny/plotutils.py'] | RRREWccS
+pyjanitor_1741 collection_error 18 226.6 2 0 0 | ['janitor/polars/clean_names.py'] | REcREcReeReWcREcEcS
+tox_4097 test_failed 7 81.6 5 0 0 | ['src/tox/tox_env/python/pip/pip_install.py'] | RRCRECcS
+feast_6874 test_failed 4 94.0 4 0 0 | ['sdk/python/feast/data_source.py'] | CRRES
+filesystem_spec_2182 test_failed 5 89.4 5 0 0 | ['fsspec/implementations/cached.py'] | CRCRES
+great_tables_869 passed 16 101.2 13 1 0 | ['great_tables/_formats.py'] | CRCRCRCRCCREECCCcS
+kedro_5792 setup_error 12 122.2 12 0 0 | ['kedro/io/data_catalog.py'] | CRRRCRRRRRRES
+tox_4109 test_failed 3 80.9 4 1 0 | ['src/tox/session/cmd/man.py'] | CREES
+filesystem_spec_2183 not_verified 5 88.0 5 0 0 | ['fsspec/caching.py'] | CRCRES
+great_tables_872 test_failed 8 83.4 None 0 0 | [] | RReRRReeS
+kedro_5793 test_failed 5 73.4 3 0 0 | ['kedro/validation/type_extractor.py'] | CRECcS
+filesystem_spec_2191 passed 6 65.5 5 0 0 | ['fsspec/caching.py'] | RRCREcS
+great_tables_873 passed 8 110.0 4 0 0 | ['great_tables/_utils.py'] | RCRECRCcS
+filesystem_spec_2216 test_failed 15 129.6 15 0 0 | ['fsspec/core.py'] | CRRRCCReReeReRES
+great_tables_874 test_failed 16 155.0 16 0 0 | ['great_tables/_locale.py'] | RRRRRRRRRRRrRenWS
+filesystem_spec_2218 passed 5 38.5 5 0 0 | ['fsspec/implementations/local.py'] | RRCRES
+great_tables_876 test_failed 21 159.1 None 0 0 | [] | CCRCRRRRcCRCRReeRReReS
+great_tables_879 not_verified 15 105.3 10 0 0 | ['great_tables/_options.py'] | CRCRCCRRREEECCcS
+great_tables_880 test_failed 15 133.3 10 0 0 | ['great_tables/_ihtml.py', 'great_tables/_utils_render_html.py'] | RRRCCRRCREREECcS
+great_tables_889 passed 14 155.7 13 0 0 | ['great_tables/_utils_nanoplots.py'] | RCRrCRCRRCRREcS
+great_tables_893 passed 13 87.0 10 0 0 | ['great_tables/_helpers.py'] | CRCRRRCRREEECS
+great_tables_895 passed 18 179.0 15 0 0 | ['great_tables/_formats.py'] | CRCRCRReeeReCRECCcS
+# Summary lines (verbatim):
+# DEV_SUMMARY A18 {"planned": 44, "run": 44, "resolved": 15, "verified": 37, "nonempty_patches": 42, "implementation_modified": 42, "mean_wall_seconds": 107.4, "max_wall_seconds": 226.6, "runs_without_successful_edit": 3, "median_first_edit_call": 5, "parser_errors": 3, "helper_calls": 0, "projected_hours_for_hidden_tasks_upper_bound": 3.58}
+# TIMING A18 {"runs": 44, "passes": 15, "mean_seconds": 106.9, "median_seconds": 93.3, "max_seconds": 226.4, "cap_hits": {"time": 0, "calls": 0, "turns": 0}, "projected_hours": 4.1, "meets_time_rule": true, ...}
+# OOD45_SUMMARY A18 {"tasks": 44, "run": 41, "resolved": 15, "by_repo": {"apache/iceberg-python": [1, 2], "caronc/apprise": [0, 1], "feast-dev/feast": [2, 3], "fsspec/filesystem_spec": [4, 6], "has2k1/plotnine": [0, 1], "hgrecco/pint": [0, 2], "kedro-org/kedro": [0, 4], "kedro-org/kedro-viz": [0, 1], "pdm-project/pdm": [1, 1], "pola-rs/polars": [0, 1], "posit-dev/great-tables": [6, 10], "posit-dev/py-shiny": [0, 2], "pyjanitor-devs/pyjanitor": [0, 2], "tkem/cachetools": [0, 1], "tox-dev/tox": [0, 3], "wntrblm/nox": [1, 1]}, "macro_resolved_rate": 0.277, "without_env_overlay": [9, 28], "without_spec_tasks": [14, 34], "tasks_with_input_access": ["great_tables_874"]}
+# (the input-access flag on great_tables_874 is a tool OUTPUT mentioning kaggle/input: a failed get_code_neighbors call returned the graph path; the agent did not read /kaggle)
+# EDIT_SUMMARY A18 {"tasks": 44, "traced": 44, "broken_code": ["kedro_5790", "kedro_viz_2786", "great_tables_867", "filesystem_spec_2183"], "median_first_source_edit": 6, "no_source_edit": 2, "rereads": 86, "reads": 199, "reread_share": 0.432, "compile_prefix_runs": 0, "change_list_runs": 0}

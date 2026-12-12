@@ -1,0 +1,856 @@
+{
+ "tasks": 20,
+ "patch_context_mismatches": 0,
+ "coverage": {
+  "Textualize/rich": {
+   "graphs": 10,
+   "nodes_median": 1978.5,
+   "test_node_share_median": 0.419,
+   "class": {
+    "present": 1869,
+    "total": 1869,
+    "share_ci": [
+     1.0,
+     0.998,
+     1.0
+    ],
+    "per_graph_range": [
+     1.0,
+     1.0
+    ]
+   },
+   "function": {
+    "present": 996,
+    "total": 996,
+    "share_ci": [
+     1.0,
+     0.996,
+     1.0
+    ],
+    "per_graph_range": [
+     1.0,
+     1.0
+    ]
+   },
+   "async function": {
+    "present": 0,
+    "total": 0,
+    "share_ci": null,
+    "per_graph_range": null
+   },
+   "method": {
+    "present": 7720,
+    "total": 7720,
+    "share_ci": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "per_graph_range": [
+     1.0,
+     1.0
+    ]
+   },
+   "async method": {
+    "present": 0,
+    "total": 0,
+    "share_ci": null,
+    "per_graph_range": null
+   },
+   "package_edges": {
+    "containment": 8060,
+    "other": 21766,
+    "forward": 9519,
+    "reverse_only": 11879,
+    "neither": 368,
+    "forward_ci": [
+     0.437,
+     0.431,
+     0.444
+    ],
+    "neither_ci": [
+     0.017,
+     0.015,
+     0.019
+    ]
+   }
+  },
+  "fastapi/fastapi": {
+   "graphs": 10,
+   "nodes_median": 3965.5,
+   "test_node_share_median": 0.642,
+   "class": {
+    "present": 1203,
+    "total": 1217,
+    "share_ci": [
+     0.988,
+     0.981,
+     0.993
+    ],
+    "per_graph_range": [
+     0.984,
+     1.0
+    ]
+   },
+   "function": {
+    "present": 1386,
+    "total": 1386,
+    "share_ci": [
+     1.0,
+     0.997,
+     1.0
+    ],
+    "per_graph_range": [
+     1.0,
+     1.0
+    ]
+   },
+   "async function": {
+    "present": 0,
+    "total": 100,
+    "share_ci": [
+     0.0,
+     0.0,
+     0.037
+    ],
+    "per_graph_range": [
+     0.0,
+     0.0
+    ]
+   },
+   "method": {
+    "present": 1330,
+    "total": 1330,
+    "share_ci": [
+     1.0,
+     0.997,
+     1.0
+    ],
+    "per_graph_range": [
+     1.0,
+     1.0
+    ]
+   },
+   "async method": {
+    "present": 0,
+    "total": 176,
+    "share_ci": [
+     0.0,
+     0.0,
+     0.021
+    ],
+    "per_graph_range": [
+     0.0,
+     0.0
+    ]
+   },
+   "package_edges": {
+    "containment": 1350,
+    "other": 7314,
+    "forward": 3708,
+    "reverse_only": 3456,
+    "neither": 150,
+    "forward_ci": [
+     0.507,
+     0.496,
+     0.518
+    ],
+    "neither_ci": [
+     0.021,
+     0.018,
+     0.024
+    ]
+   }
+  }
+ },
+ "gold": {
+  "touched": 117,
+  "module_level": 24,
+  "new_in_patch": 24,
+  "at_base": 69,
+  "in_graph_ci": [
+   0.928,
+   0.841,
+   0.969
+  ],
+  "by_kind": {
+   "method": {
+    "in_graph": 35,
+    "total": 35
+   },
+   "class": {
+    "in_graph": 9,
+    "total": 9
+   },
+   "function": {
+    "in_graph": 20,
+    "total": 20
+   },
+   "async function": {
+    "in_graph": 0,
+    "total": 5
+   }
+  },
+  "tasks": 20,
+  "tasks_with_a_missing_gold_symbol": [
+   "fastapi_14306",
+   "fastapi_14371",
+   "fastapi_14419",
+   "fastapi_14448"
+  ],
+  "tasks_with_no_gold_symbol_in_graph": [],
+  "missing": [
+   "fastapi.routing.serialize_response",
+   "fastapi.dependencies.utils._extract_form_body",
+   "fastapi.dependencies.utils.request_body_to_args",
+   "fastapi.dependencies.utils.solve_dependencies",
+   "fastapi.dependencies.utils._solve_generator"
+  ]
+ },
+ "resolution": {
+  "in_graph:full": {
+   "n": 64,
+   "own_node": 64,
+   "other_node": 0,
+   "none": 0,
+   "examples_other": []
+  },
+  "in_graph:class_method": {
+   "n": 35,
+   "own_node": 33,
+   "other_node": 2,
+   "none": 0,
+   "examples_other": [
+    [
+     "fastapi.temp_pydantic_v1_params.Body.__init__",
+     "fastapi.params.Body.__init__"
+    ],
+    [
+     "fastapi.temp_pydantic_v1_params.Param.__init__",
+     "fastapi.params.Param.__init__"
+    ]
+   ]
+  },
+  "in_graph:bare": {
+   "n": 64,
+   "own_node": 45,
+   "other_node": 19,
+   "none": 0,
+   "examples_other": [
+    [
+     "fastapi.exceptions.RequestValidationError.__init__",
+     "fastapi.params.Body.__init__"
+    ],
+    [
+     "fastapi.exceptions.ResponseValidationError.__init__",
+     "fastapi.params.Body.__init__"
+    ],
+    [
+     "fastapi.exceptions.ResponseValidationError.__str__",
+     "tests.test_inherited_custom_class.MyUuid.__str__"
+    ],
+    [
+     "fastapi.exceptions.ValidationException.__init__",
+     "fastapi.params.Body.__init__"
+    ],
+    [
+     "fastapi._compat.v2.get_schema_from_model_field",
+     "fastapi._compat.v1.get_schema_from_model_field"
+    ],
+    [
+     "fastapi.params.Param.__init__",
+     "fastapi.params.Body.__init__"
+    ]
+   ]
+  },
+  "in_graph_dunder:full": {
+   "n": 20,
+   "own_node": 20,
+   "other_node": 0,
+   "none": 0,
+   "examples_other": []
+  },
+  "in_graph_dunder:class_method": {
+   "n": 20,
+   "own_node": 18,
+   "other_node": 2,
+   "none": 0,
+   "examples_other": [
+    [
+     "fastapi.temp_pydantic_v1_params.Body.__init__",
+     "fastapi.params.Body.__init__"
+    ],
+    [
+     "fastapi.temp_pydantic_v1_params.Param.__init__",
+     "fastapi.params.Param.__init__"
+    ]
+   ]
+  },
+  "in_graph_dunder:bare": {
+   "n": 20,
+   "own_node": 4,
+   "other_node": 16,
+   "none": 0,
+   "examples_other": [
+    [
+     "fastapi.exceptions.RequestValidationError.__init__",
+     "fastapi.params.Body.__init__"
+    ],
+    [
+     "fastapi.exceptions.ResponseValidationError.__init__",
+     "fastapi.params.Body.__init__"
+    ],
+    [
+     "fastapi.exceptions.ResponseValidationError.__str__",
+     "tests.test_inherited_custom_class.MyUuid.__str__"
+    ],
+    [
+     "fastapi.exceptions.ValidationException.__init__",
+     "fastapi.params.Body.__init__"
+    ],
+    [
+     "fastapi.params.Param.__init__",
+     "fastapi.params.Body.__init__"
+    ],
+    [
+     "rich.console.Console.__init__",
+     "rich.bar.Bar.__init__"
+    ]
+   ]
+  },
+  "in_graph_plain:full": {
+   "n": 44,
+   "own_node": 44,
+   "other_node": 0,
+   "none": 0,
+   "examples_other": []
+  },
+  "in_graph_plain:class_method": {
+   "n": 15,
+   "own_node": 15,
+   "other_node": 0,
+   "none": 0,
+   "examples_other": []
+  },
+  "in_graph_plain:bare": {
+   "n": 44,
+   "own_node": 41,
+   "other_node": 3,
+   "none": 0,
+   "examples_other": [
+    [
+     "fastapi._compat.v2.get_schema_from_model_field",
+     "fastapi._compat.v1.get_schema_from_model_field"
+    ],
+    [
+     "rich.traceback.Stack",
+     "rich._stack.Stack"
+    ],
+    [
+     "rich.console.Console.print",
+     "rich.print"
+    ]
+   ]
+  },
+  "absent:full": {
+   "n": 5,
+   "own_node": 0,
+   "other_node": 0,
+   "none": 5,
+   "examples_other": []
+  },
+  "absent:class_method": {
+   "n": 0,
+   "own_node": 0,
+   "other_node": 0,
+   "none": 0,
+   "examples_other": []
+  },
+  "absent:bare": {
+   "n": 5,
+   "own_node": 0,
+   "other_node": 1,
+   "none": 4,
+   "examples_other": [
+    [
+     "fastapi.routing.serialize_response",
+     "tests.test_serialize_response.Item"
+    ]
+   ]
+  }
+ },
+ "absent_calls": {
+  "symbols": [
+   {
+    "task": "fastapi_14306",
+    "id": "fastapi.routing.serialize_response",
+    "full": {
+     "neighbors_status": "ok",
+     "neighbors": 0,
+     "similar_status": "ok",
+     "similar_top3": [
+      "fastapi.routing.APIRouter",
+      "fastapi.routing.APIRouter.include_router",
+      "fastapi.routing.get_request_handler"
+     ]
+    },
+    "bare": {
+     "neighbors_status": "ok",
+     "neighbors": 0,
+     "similar_status": "ok",
+     "similar_top3": [
+      "additional_responses.tutorial001.Item",
+      "additional_responses.tutorial002.Item",
+      "additional_responses.tutorial003.Item"
+     ]
+    }
+   },
+   {
+    "task": "fastapi_14371",
+    "id": "fastapi.dependencies.utils._extract_form_body",
+    "full": {
+     "neighbors_status": "ok",
+     "neighbors": 0,
+     "similar_status": "ok",
+     "similar_top3": [
+      "fastapi.dependencies.utils.get_dependant",
+      "fastapi.dependencies.utils._get_signature",
+      "fastapi.dependencies.utils.analyze_param"
+     ]
+    },
+    "bare": {
+     "neighbors_status": "ok",
+     "neighbors": 0,
+     "similar_status": "ok",
+     "similar_top3": []
+    }
+   },
+   {
+    "task": "fastapi_14371",
+    "id": "fastapi.dependencies.utils.request_body_to_args",
+    "full": {
+     "neighbors_status": "ok",
+     "neighbors": 0,
+     "similar_status": "ok",
+     "similar_top3": [
+      "fastapi.dependencies.utils.get_dependant",
+      "fastapi.dependencies.utils._get_signature",
+      "fastapi.dependencies.utils.analyze_param"
+     ]
+    },
+    "bare": {
+     "neighbors_status": "ok",
+     "neighbors": 0,
+     "similar_status": "ok",
+     "similar_top3": []
+    }
+   },
+   {
+    "task": "fastapi_14419",
+    "id": "fastapi.dependencies.utils.solve_dependencies",
+    "full": {
+     "neighbors_status": "ok",
+     "neighbors": 0,
+     "similar_status": "ok",
+     "similar_top3": [
+      "fastapi.dependencies.utils.get_dependant",
+      "fastapi.dependencies.utils.analyze_param",
+      "fastapi.dependencies.utils.get_flat_dependant"
+     ]
+    },
+    "bare": {
+     "neighbors_status": "ok",
+     "neighbors": 0,
+     "similar_status": "ok",
+     "similar_top3": [
+      "fastapi.routing.get_request_handler",
+      "fastapi.routing.get_websocket_app"
+     ]
+    }
+   },
+   {
+    "task": "fastapi_14448",
+    "id": "fastapi.dependencies.utils._solve_generator",
+    "full": {
+     "neighbors_status": "ok",
+     "neighbors": 0,
+     "similar_status": "ok",
+     "similar_top3": [
+      "fastapi.dependencies.utils.get_dependant",
+      "fastapi.dependencies.utils.analyze_param",
+      "fastapi.dependencies.utils.get_flat_dependant"
+     ]
+    },
+    "bare": {
+     "neighbors_status": "ok",
+     "neighbors": 0,
+     "similar_status": "ok",
+     "similar_top3": []
+    }
+   }
+  ],
+  "subgraph_requests_with_absent_symbols": [
+   {
+    "task": "fastapi_14306",
+    "requested": 8,
+    "status": "ok",
+    "nodes": 7
+   },
+   {
+    "task": "fastapi_14371",
+    "requested": 8,
+    "status": "ok",
+    "nodes": 6
+   },
+   {
+    "task": "fastapi_14419",
+    "requested": 5,
+    "status": "ok",
+    "nodes": 4
+   },
+   {
+    "task": "fastapi_14448",
+    "requested": 5,
+    "status": "ok",
+    "nodes": 4
+   }
+  ]
+ },
+ "reach": {
+  "symbols": 58,
+  "tasks": 16,
+  "neighbors_reach_ci": [
+   0.345,
+   0.236,
+   0.473
+  ],
+  "grep_reach_ci": [
+   0.517,
+   0.392,
+   0.641
+  ],
+  "similar_reach_ci": [
+   0.362,
+   0.251,
+   0.491
+  ],
+  "paired_neighbors_vs_grep": {
+   "both": 12,
+   "neighbors_only": 8,
+   "grep_only": 18,
+   "neither": 20,
+   "exact_mcnemar_p": 0.0755,
+   "difference_neighbors_minus_grep": -0.172
+  },
+  "without_dunder_methods": {
+   "symbols": 39,
+   "neighbors_reach_ci": [
+    0.462,
+    0.316,
+    0.614
+   ],
+   "grep_reach_ci": [
+    0.462,
+    0.316,
+    0.614
+   ],
+   "neighbors_only": 7,
+   "grep_only": 7,
+   "exact_mcnemar_p": 1.0
+  },
+  "grep_or_neighbors_reach_ci": [
+   0.655,
+   0.527,
+   0.764
+  ],
+  "grep_or_any_graph_tool_reach_ci": [
+   0.69,
+   0.562,
+   0.794
+  ],
+  "tasks_reached_by_any_symbol": {
+   "neighbors": 10,
+   "grep": 11,
+   "similar": 9
+  },
+  "mean_share_of_other_files_reached": {
+   "neighbors": 0.259,
+   "grep": 0.408,
+   "similar": 0.23
+  },
+  "neighbor_count_median": 2.0,
+  "neighbor_count_zero": 0,
+  "neighbors_truncated": 0,
+  "neighbor_test_share": 0.019,
+  "grep_files_median": 1.0
+ },
+ "similarity": {
+  "queries": 57,
+  "tasks": 13,
+  "top10_hits_observed": 33,
+  "top10_hits_expected_random": 0.684,
+  "top10_hits_same_file": 25,
+  "top10_hits_same_file_expected_random": 0.326,
+  "top10_hits_in_another_file": 8,
+  "top10_hits_in_another_file_expected_random": 0.358,
+  "tasks_with_a_cross_file_hit": [
+   "fastapi_14419",
+   "fastapi_14583",
+   "fastapi_14605"
+  ],
+  "permutation_p_one_sided_upper_bound": 5e-06,
+  "queries_with_a_hit_ci": [
+   0.368,
+   0.255,
+   0.498
+  ],
+  "nearest_gold_rank_pct_median": 0.0081,
+  "random_expected_rank_pct_median": 0.25,
+  "nearest_better_than_random": 56,
+  "nearest_better_expected_random": 33.14,
+  "nearest_better_exact_p": 1.4956486004906542e-12,
+  "top10_test_share": 0.289,
+  "top10_same_file_share": 0.214
+ },
+ "subgraph": {
+  "tasks": 13,
+  "tasks_with_no_edge": 4,
+  "tasks_fully_connected": 1,
+  "rows": [
+   {
+    "task": "fastapi_14306",
+    "nodes": 7,
+    "edges": 2,
+    "components": 6
+   },
+   {
+    "task": "rich_3468",
+    "nodes": 3,
+    "edges": 0,
+    "components": 3
+   },
+   {
+    "task": "fastapi_14371",
+    "nodes": 6,
+    "edges": 2,
+    "components": 5
+   },
+   {
+    "task": "fastapi_14372",
+    "nodes": 3,
+    "edges": 2,
+    "components": 2
+   },
+   {
+    "task": "fastapi_14419",
+    "nodes": 4,
+    "edges": 6,
+    "components": 2
+   },
+   {
+    "task": "rich_3675",
+    "nodes": 4,
+    "edges": 0,
+    "components": 4
+   },
+   {
+    "task": "fastapi_14448",
+    "nodes": 4,
+    "edges": 0,
+    "components": 4
+   },
+   {
+    "task": "rich_3676",
+    "nodes": 4,
+    "edges": 4,
+    "components": 2
+   },
+   {
+    "task": "fastapi_14459",
+    "nodes": 6,
+    "edges": 12,
+    "components": 2
+   },
+   {
+    "task": "rich_3777",
+    "nodes": 2,
+    "edges": 0,
+    "components": 2
+   },
+   {
+    "task": "fastapi_14583",
+    "nodes": 2,
+    "edges": 4,
+    "components": 1
+   },
+   {
+    "task": "fastapi_14605",
+    "nodes": 8,
+    "edges": 6,
+    "components": 6
+   },
+   {
+    "task": "rich_3942",
+    "nodes": 4,
+    "edges": 2,
+    "components": 3
+   }
+  ]
+ },
+ "d14_missed_files": {
+  "runs": 10,
+  "runs_where_a_missed_file_is_named": {
+   "neighbors": 3,
+   "grep": 5,
+   "similar": 3
+  },
+  "any_graph_tool": 4,
+  "graph_tool_but_not_grep": 1,
+  "rows": [
+   {
+    "task": "fastapi_14306",
+    "resolved": false,
+    "missed": [
+     "fastapi/routing.py"
+    ],
+    "queried_symbols": 5,
+    "neighbors": [
+     "fastapi/routing.py"
+    ],
+    "grep": [
+     "fastapi/routing.py"
+    ],
+    "similar": []
+   },
+   {
+    "task": "fastapi_14371",
+    "resolved": false,
+    "missed": [
+     "fastapi/_compat/v2.py",
+     "fastapi/openapi/utils.py",
+     "fastapi/params.py"
+    ],
+    "queried_symbols": 2,
+    "neighbors": [],
+    "grep": [],
+    "similar": [
+     "fastapi/openapi/utils.py"
+    ]
+   },
+   {
+    "task": "fastapi_14372",
+    "resolved": true,
+    "missed": [
+     "fastapi/dependencies/utils.py"
+    ],
+    "queried_symbols": 2,
+    "neighbors": [],
+    "grep": [
+     "fastapi/dependencies/utils.py"
+    ],
+    "similar": []
+   },
+   {
+    "task": "rich_3535",
+    "resolved": false,
+    "missed": [
+     "rich/segment.py"
+    ],
+    "queried_symbols": 0,
+    "neighbors": [],
+    "grep": [],
+    "similar": []
+   },
+   {
+    "task": "fastapi_14419",
+    "resolved": false,
+    "missed": [
+     "fastapi/dependencies/utils.py"
+    ],
+    "queried_symbols": 2,
+    "neighbors": [
+     "fastapi/dependencies/utils.py"
+    ],
+    "grep": [
+     "fastapi/dependencies/utils.py"
+    ],
+    "similar": [
+     "fastapi/dependencies/utils.py"
+    ]
+   },
+   {
+    "task": "rich_3675",
+    "resolved": false,
+    "missed": [
+     "rich/diagnose.py"
+    ],
+    "queried_symbols": 3,
+    "neighbors": [],
+    "grep": [
+     "rich/diagnose.py"
+    ],
+    "similar": []
+   },
+   {
+    "task": "rich_3676",
+    "resolved": false,
+    "missed": [
+     "rich/default_styles.py"
+    ],
+    "queried_symbols": 4,
+    "neighbors": [],
+    "grep": [],
+    "similar": []
+   },
+   {
+    "task": "fastapi_14459",
+    "resolved": true,
+    "missed": [
+     "fastapi/dependencies/utils.py",
+     "fastapi/openapi/utils.py"
+    ],
+    "queried_symbols": 3,
+    "neighbors": [
+     "fastapi/dependencies/utils.py"
+    ],
+    "grep": [
+     "fastapi/dependencies/utils.py",
+     "fastapi/openapi/utils.py"
+    ],
+    "similar": [
+     "fastapi/dependencies/utils.py"
+    ]
+   },
+   {
+    "task": "rich_3942",
+    "resolved": false,
+    "missed": [
+     "rich/markdown.py"
+    ],
+    "queried_symbols": 0,
+    "neighbors": [],
+    "grep": [],
+    "similar": []
+   },
+   {
+    "task": "fastapi_14953",
+    "resolved": false,
+    "missed": [
+     "fastapi/_compat/v2.py"
+    ],
+    "queried_symbols": 1,
+    "neighbors": [],
+    "grep": [],
+    "similar": []
+   }
+  ]
+ },
+ "latency": {
+  "first_load_s_median": 0.15,
+  "first_load_s_max": 0.43,
+  "neighbors_call_ms_median": 0.09,
+  "neighbors_call_ms_max": 0.85,
+  "similar_call_ms_median": 7.2,
+  "similar_call_ms_max": 18.15
+ }
+}

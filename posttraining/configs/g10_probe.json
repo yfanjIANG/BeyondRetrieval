@@ -1,0 +1,20 @@
+{
+ "experiment_id": "G10",
+ "dev_variants": [
+  "A18"
+ ],
+ "package_variant": "A18",
+ "task_ids": [
+  "fastapi_11194"
+ ],
+ "task_note": "G10: one public competition task for the shared setup cells only; the probe tasks are the SWE-Gym candidates in posttraining/configs/g10_tasks.json that pass the G10-ENV controls.",
+ "model_name": "gemma-4-e4b-it-qat-w4a16-ct",
+ "session_ceiling_minutes": 85,
+ "run_copy_mode": "controls",
+ "wheel_dataset": "/kaggle/input/datasets/jyifan/gemma4-dev-test-wheels",
+ "intro": "# Gemma 4 Developer Agent\n\n## Current step: G10 \u2014 multi-turn agent probe on SWE-Gym (Gemma 4 E4B, base)\n\nG10 (EXPERIMENTS.md) asks whether the multi-turn coding agent gets trainable signal on SWE-Gym before any formal RFT/GRPO comparison. It is not a submission.\n\n- **Tasks**: the development tasks that passed the G10-ENV controls (bokeh, conan, hydra, pydantic; at most 10), each x 4 base trajectories with independent seeds and fresh roots.\n- **Agent**: A28's tools (run_command, read_file, edit_file, write_file) with Gemma 4 native tool calling; thinking off, temperature 1.0; at most 16 tool calls, 8,192 generated tokens and 600 s per trajectory (raised once after the first probe, as the design allows after its truncation check). Every turn's exact prompt and generated token ids are saved.\n- **Grading**: the final diff (test and CI paths dropped) in a clean clone, SWE-Gym's test command and log parser; reward 1 only for FULL resolution. Controls are repeated offline.\n- **Training checks** (vLLM asleep): backward pass on the longest turn, merged vs per-turn gradients, two-engine log-probabilities, one AdamW update, adapter reload in both engines. The smoke adapter never trains further.\n- **Run**: GPU L4 x4, Internet off; attach the competition data, the wheelhouse, jyifan/gemma4-dev-test-wheels, Gemma 4 E4B (gemma-4-e4b-it-qat-w4a16-ct, V2) and this notebook's G10-ENV version output; keep `RUN_MODE = 'controls'` in the run copy; Save Version (Save & Run All).",
+ "sampling": {
+  "thinking": false,
+  "max_tokens": 8192
+ }
+}

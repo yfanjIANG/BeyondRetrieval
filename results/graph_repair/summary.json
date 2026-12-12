@@ -1,0 +1,1503 @@
+{
+ "parse_errors": 0,
+ "coverage_repaired": {
+  "fastapi/fastapi": {
+   "module": 525,
+   "function": 1386,
+   "class": 1217,
+   "method": 1330,
+   "async method": 176,
+   "async function": 100
+  },
+  "Textualize/rich": {
+   "module": 958,
+   "class": 1869,
+   "method": 7720,
+   "function": 996
+  }
+ },
+ "original_edge_symmetry": {
+  "fastapi/fastapi": {
+   "edges": 5962,
+   "with_reverse": 5962
+  },
+  "Textualize/rich": {
+   "edges": 12828,
+   "with_reverse": 12828
+  }
+ },
+ "original_edges_in_typed_terms": {
+  "fastapi/fastapi": {
+   "calls forward": 1770,
+   "no typed relation": 1116,
+   "inherits": 1286,
+   "calls reversed": 1770,
+   "reference": 20
+  },
+  "Textualize/rich": {
+   "calls forward": 5524,
+   "calls reversed": 5524,
+   "inherits": 1380,
+   "no typed relation": 320,
+   "reference": 80
+  }
+ },
+ "k_values": [
+  1,
+  3,
+  10
+ ],
+ "main_k": 3,
+ "paired_58": {
+  "n": 58,
+  "original": {
+   "reach": 20,
+   "reach_ci": [
+    0.345,
+    0.236,
+    0.473
+   ],
+   "median_other_files_returned": 1.0,
+   "mean_other_files_returned": 1.47,
+   "expected_reach_by_chance": 2.63
+  },
+  "grep": {
+   "reach": 30,
+   "reach_ci": [
+    0.517,
+    0.392,
+    0.641
+   ],
+   "median_other_files_returned": 1.0,
+   "mean_other_files_returned": 4.53,
+   "expected_reach_by_chance": 6.07
+  },
+  "R1 calls|k1": {
+   "reach": 20,
+   "n": 58,
+   "reach_ci": [
+    0.345,
+    0.236,
+    0.473
+   ],
+   "median_other_files_returned": 1.0,
+   "mean_other_files_returned": 1.22,
+   "expected_reach_by_chance": 2.15,
+   "vs_grep_only_graph_only_grep_p": [
+    8,
+    18,
+    0.0755
+   ],
+   "vs_original_new_lost_p": [
+    0,
+    0,
+    null
+   ],
+   "union_with_grep": 38
+  },
+  "R1 calls|k3": {
+   "reach": 20,
+   "n": 58,
+   "reach_ci": [
+    0.345,
+    0.236,
+    0.473
+   ],
+   "median_other_files_returned": 1.0,
+   "mean_other_files_returned": 1.22,
+   "expected_reach_by_chance": 2.15,
+   "vs_grep_only_graph_only_grep_p": [
+    8,
+    18,
+    0.0755
+   ],
+   "vs_original_new_lost_p": [
+    0,
+    0,
+    null
+   ],
+   "union_with_grep": 38
+  },
+  "R1 calls|k10": {
+   "reach": 20,
+   "n": 58,
+   "reach_ci": [
+    0.345,
+    0.236,
+    0.473
+   ],
+   "median_other_files_returned": 1.0,
+   "mean_other_files_returned": 1.22,
+   "expected_reach_by_chance": 2.15,
+   "vs_grep_only_graph_only_grep_p": [
+    8,
+    18,
+    0.0755
+   ],
+   "vs_original_new_lost_p": [
+    0,
+    0,
+    null
+   ],
+   "union_with_grep": 38
+  },
+  "R2 + attr|k1": {
+   "reach": 21,
+   "n": 58,
+   "reach_ci": [
+    0.362,
+    0.251,
+    0.491
+   ],
+   "median_other_files_returned": 1.0,
+   "mean_other_files_returned": 1.4,
+   "expected_reach_by_chance": 2.25,
+   "vs_grep_only_graph_only_grep_p": [
+    9,
+    18,
+    0.1221
+   ],
+   "vs_original_new_lost_p": [
+    1,
+    0,
+    1.0
+   ],
+   "union_with_grep": 39
+  },
+  "R2 + attr|k3": {
+   "reach": 21,
+   "n": 58,
+   "reach_ci": [
+    0.362,
+    0.251,
+    0.491
+   ],
+   "median_other_files_returned": 1.0,
+   "mean_other_files_returned": 2.57,
+   "expected_reach_by_chance": 3.22,
+   "vs_grep_only_graph_only_grep_p": [
+    9,
+    18,
+    0.1221
+   ],
+   "vs_original_new_lost_p": [
+    1,
+    0,
+    1.0
+   ],
+   "union_with_grep": 39
+  },
+  "R2 + attr|k10": {
+   "reach": 21,
+   "n": 58,
+   "reach_ci": [
+    0.362,
+    0.251,
+    0.491
+   ],
+   "median_other_files_returned": 1.0,
+   "mean_other_files_returned": 2.6,
+   "expected_reach_by_chance": 3.24,
+   "vs_grep_only_graph_only_grep_p": [
+    9,
+    18,
+    0.1221
+   ],
+   "vs_original_new_lost_p": [
+    1,
+    0,
+    1.0
+   ],
+   "union_with_grep": 39
+  },
+  "R3 + inherits, imports|k1": {
+   "reach": 21,
+   "n": 58,
+   "reach_ci": [
+    0.362,
+    0.251,
+    0.491
+   ],
+   "median_other_files_returned": 1.0,
+   "mean_other_files_returned": 1.52,
+   "expected_reach_by_chance": 2.43,
+   "vs_grep_only_graph_only_grep_p": [
+    9,
+    18,
+    0.1221
+   ],
+   "vs_original_new_lost_p": [
+    1,
+    0,
+    1.0
+   ],
+   "union_with_grep": 39
+  },
+  "R3 + inherits, imports|k3": {
+   "reach": 21,
+   "n": 58,
+   "reach_ci": [
+    0.362,
+    0.251,
+    0.491
+   ],
+   "median_other_files_returned": 1.5,
+   "mean_other_files_returned": 2.69,
+   "expected_reach_by_chance": 3.39,
+   "vs_grep_only_graph_only_grep_p": [
+    9,
+    18,
+    0.1221
+   ],
+   "vs_original_new_lost_p": [
+    1,
+    0,
+    1.0
+   ],
+   "union_with_grep": 39
+  },
+  "R3 + inherits, imports|k10": {
+   "reach": 21,
+   "n": 58,
+   "reach_ci": [
+    0.362,
+    0.251,
+    0.491
+   ],
+   "median_other_files_returned": 1.5,
+   "mean_other_files_returned": 2.72,
+   "expected_reach_by_chance": 3.41,
+   "vs_grep_only_graph_only_grep_p": [
+    9,
+    18,
+    0.1221
+   ],
+   "vs_original_new_lost_p": [
+    1,
+    0,
+    1.0
+   ],
+   "union_with_grep": 39
+  },
+  "R4a + resolved refs|k1": {
+   "reach": 25,
+   "n": 58,
+   "reach_ci": [
+    0.431,
+    0.312,
+    0.559
+   ],
+   "median_other_files_returned": 2.0,
+   "mean_other_files_returned": 2.19,
+   "expected_reach_by_chance": 3.57,
+   "vs_grep_only_graph_only_grep_p": [
+    11,
+    16,
+    0.4421
+   ],
+   "vs_original_new_lost_p": [
+    5,
+    0,
+    0.0625
+   ],
+   "union_with_grep": 41
+  },
+  "R4a + resolved refs|k3": {
+   "reach": 25,
+   "n": 58,
+   "reach_ci": [
+    0.431,
+    0.312,
+    0.559
+   ],
+   "median_other_files_returned": 2.0,
+   "mean_other_files_returned": 3.36,
+   "expected_reach_by_chance": 4.51,
+   "vs_grep_only_graph_only_grep_p": [
+    11,
+    16,
+    0.4421
+   ],
+   "vs_original_new_lost_p": [
+    5,
+    0,
+    0.0625
+   ],
+   "union_with_grep": 41
+  },
+  "R4a + resolved refs|k10": {
+   "reach": 25,
+   "n": 58,
+   "reach_ci": [
+    0.431,
+    0.312,
+    0.559
+   ],
+   "median_other_files_returned": 2.0,
+   "mean_other_files_returned": 3.4,
+   "expected_reach_by_chance": 4.53,
+   "vs_grep_only_graph_only_grep_p": [
+    11,
+    16,
+    0.4421
+   ],
+   "vs_original_new_lost_p": [
+    5,
+    0,
+    0.0625
+   ],
+   "union_with_grep": 41
+  },
+  "R4 + ambiguous attr refs|k1": {
+   "reach": 29,
+   "n": 58,
+   "reach_ci": [
+    0.5,
+    0.375,
+    0.625
+   ],
+   "median_other_files_returned": 2.0,
+   "mean_other_files_returned": 2.31,
+   "expected_reach_by_chance": 3.7,
+   "vs_grep_only_graph_only_grep_p": [
+    11,
+    12,
+    1.0
+   ],
+   "vs_original_new_lost_p": [
+    9,
+    0,
+    0.0039
+   ],
+   "union_with_grep": 41
+  },
+  "R4 + ambiguous attr refs|k3": {
+   "reach": 29,
+   "n": 58,
+   "reach_ci": [
+    0.5,
+    0.375,
+    0.625
+   ],
+   "median_other_files_returned": 2.0,
+   "mean_other_files_returned": 3.79,
+   "expected_reach_by_chance": 5.27,
+   "vs_grep_only_graph_only_grep_p": [
+    11,
+    12,
+    1.0
+   ],
+   "vs_original_new_lost_p": [
+    9,
+    0,
+    0.0039
+   ],
+   "union_with_grep": 41
+  },
+  "R4 + ambiguous attr refs|k10": {
+   "reach": 29,
+   "n": 58,
+   "reach_ci": [
+    0.5,
+    0.375,
+    0.625
+   ],
+   "median_other_files_returned": 2.0,
+   "mean_other_files_returned": 3.81,
+   "expected_reach_by_chance": 5.28,
+   "vs_grep_only_graph_only_grep_p": [
+    11,
+    12,
+    1.0
+   ],
+   "vs_original_new_lost_p": [
+    9,
+    0,
+    0.0039
+   ],
+   "union_with_grep": 41
+  },
+  "R5 + dunder seeds query their class|k1": {
+   "reach": 40,
+   "n": 58,
+   "reach_ci": [
+    0.69,
+    0.562,
+    0.794
+   ],
+   "median_other_files_returned": 2.0,
+   "mean_other_files_returned": 4.33,
+   "expected_reach_by_chance": 6.43,
+   "vs_grep_only_graph_only_grep_p": [
+    11,
+    1,
+    0.0063
+   ],
+   "vs_original_new_lost_p": [
+    20,
+    0,
+    0.0
+   ],
+   "union_with_grep": 41
+  },
+  "R5 + dunder seeds query their class|k3": {
+   "reach": 40,
+   "n": 58,
+   "reach_ci": [
+    0.69,
+    0.562,
+    0.794
+   ],
+   "median_other_files_returned": 3.0,
+   "mean_other_files_returned": 5.74,
+   "expected_reach_by_chance": 7.95,
+   "vs_grep_only_graph_only_grep_p": [
+    11,
+    1,
+    0.0063
+   ],
+   "vs_original_new_lost_p": [
+    20,
+    0,
+    0.0
+   ],
+   "union_with_grep": 41
+  },
+  "R5 + dunder seeds query their class|k10": {
+   "reach": 40,
+   "n": 58,
+   "reach_ci": [
+    0.69,
+    0.562,
+    0.794
+   ],
+   "median_other_files_returned": 3.0,
+   "mean_other_files_returned": 5.76,
+   "expected_reach_by_chance": 7.96,
+   "vs_grep_only_graph_only_grep_p": [
+    11,
+    1,
+    0.0063
+   ],
+   "vs_original_new_lost_p": [
+    20,
+    0,
+    0.0
+   ],
+   "union_with_grep": 41
+  }
+ },
+ "paired_without_dunder": {
+  "n": 39,
+  "original": {
+   "reach": 18,
+   "reach_ci": [
+    0.462,
+    0.316,
+    0.614
+   ],
+   "median_other_files_returned": 1,
+   "mean_other_files_returned": 1.54,
+   "expected_reach_by_chance": 1.96
+  },
+  "grep": {
+   "reach": 18,
+   "reach_ci": [
+    0.462,
+    0.316,
+    0.614
+   ],
+   "median_other_files_returned": 1,
+   "mean_other_files_returned": 2.82,
+   "expected_reach_by_chance": 1.93
+  },
+  "R1 calls|k1": {
+   "reach": 18,
+   "n": 39,
+   "reach_ci": [
+    0.462,
+    0.316,
+    0.614
+   ],
+   "median_other_files_returned": 1,
+   "mean_other_files_returned": 1.33,
+   "expected_reach_by_chance": 1.73,
+   "vs_grep_only_graph_only_grep_p": [
+    7,
+    7,
+    1.0
+   ],
+   "vs_original_new_lost_p": [
+    0,
+    0,
+    null
+   ],
+   "union_with_grep": 25
+  },
+  "R1 calls|k3": {
+   "reach": 18,
+   "n": 39,
+   "reach_ci": [
+    0.462,
+    0.316,
+    0.614
+   ],
+   "median_other_files_returned": 1,
+   "mean_other_files_returned": 1.33,
+   "expected_reach_by_chance": 1.73,
+   "vs_grep_only_graph_only_grep_p": [
+    7,
+    7,
+    1.0
+   ],
+   "vs_original_new_lost_p": [
+    0,
+    0,
+    null
+   ],
+   "union_with_grep": 25
+  },
+  "R1 calls|k10": {
+   "reach": 18,
+   "n": 39,
+   "reach_ci": [
+    0.462,
+    0.316,
+    0.614
+   ],
+   "median_other_files_returned": 1,
+   "mean_other_files_returned": 1.33,
+   "expected_reach_by_chance": 1.73,
+   "vs_grep_only_graph_only_grep_p": [
+    7,
+    7,
+    1.0
+   ],
+   "vs_original_new_lost_p": [
+    0,
+    0,
+    null
+   ],
+   "union_with_grep": 25
+  },
+  "R2 + attr|k1": {
+   "reach": 19,
+   "n": 39,
+   "reach_ci": [
+    0.487,
+    0.339,
+    0.638
+   ],
+   "median_other_files_returned": 1,
+   "mean_other_files_returned": 1.54,
+   "expected_reach_by_chance": 1.81,
+   "vs_grep_only_graph_only_grep_p": [
+    8,
+    7,
+    1.0
+   ],
+   "vs_original_new_lost_p": [
+    1,
+    0,
+    1.0
+   ],
+   "union_with_grep": 26
+  },
+  "R2 + attr|k3": {
+   "reach": 19,
+   "n": 39,
+   "reach_ci": [
+    0.487,
+    0.339,
+    0.638
+   ],
+   "median_other_files_returned": 1,
+   "mean_other_files_returned": 3.1,
+   "expected_reach_by_chance": 2.6,
+   "vs_grep_only_graph_only_grep_p": [
+    8,
+    7,
+    1.0
+   ],
+   "vs_original_new_lost_p": [
+    1,
+    0,
+    1.0
+   ],
+   "union_with_grep": 26
+  },
+  "R2 + attr|k10": {
+   "reach": 19,
+   "n": 39,
+   "reach_ci": [
+    0.487,
+    0.339,
+    0.638
+   ],
+   "median_other_files_returned": 1,
+   "mean_other_files_returned": 3.15,
+   "expected_reach_by_chance": 2.62,
+   "vs_grep_only_graph_only_grep_p": [
+    8,
+    7,
+    1.0
+   ],
+   "vs_original_new_lost_p": [
+    1,
+    0,
+    1.0
+   ],
+   "union_with_grep": 26
+  },
+  "R3 + inherits, imports|k1": {
+   "reach": 19,
+   "n": 39,
+   "reach_ci": [
+    0.487,
+    0.339,
+    0.638
+   ],
+   "median_other_files_returned": 1,
+   "mean_other_files_returned": 1.72,
+   "expected_reach_by_chance": 1.98,
+   "vs_grep_only_graph_only_grep_p": [
+    8,
+    7,
+    1.0
+   ],
+   "vs_original_new_lost_p": [
+    1,
+    0,
+    1.0
+   ],
+   "union_with_grep": 26
+  },
+  "R3 + inherits, imports|k3": {
+   "reach": 19,
+   "n": 39,
+   "reach_ci": [
+    0.487,
+    0.339,
+    0.638
+   ],
+   "median_other_files_returned": 2,
+   "mean_other_files_returned": 3.28,
+   "expected_reach_by_chance": 2.77,
+   "vs_grep_only_graph_only_grep_p": [
+    8,
+    7,
+    1.0
+   ],
+   "vs_original_new_lost_p": [
+    1,
+    0,
+    1.0
+   ],
+   "union_with_grep": 26
+  },
+  "R3 + inherits, imports|k10": {
+   "reach": 19,
+   "n": 39,
+   "reach_ci": [
+    0.487,
+    0.339,
+    0.638
+   ],
+   "median_other_files_returned": 2,
+   "mean_other_files_returned": 3.33,
+   "expected_reach_by_chance": 2.79,
+   "vs_grep_only_graph_only_grep_p": [
+    8,
+    7,
+    1.0
+   ],
+   "vs_original_new_lost_p": [
+    1,
+    0,
+    1.0
+   ],
+   "union_with_grep": 26
+  },
+  "R4a + resolved refs|k1": {
+   "reach": 23,
+   "n": 39,
+   "reach_ci": [
+    0.59,
+    0.434,
+    0.729
+   ],
+   "median_other_files_returned": 2,
+   "mean_other_files_returned": 2.44,
+   "expected_reach_by_chance": 2.91,
+   "vs_grep_only_graph_only_grep_p": [
+    10,
+    5,
+    0.3018
+   ],
+   "vs_original_new_lost_p": [
+    5,
+    0,
+    0.0625
+   ],
+   "union_with_grep": 28
+  },
+  "R4a + resolved refs|k3": {
+   "reach": 23,
+   "n": 39,
+   "reach_ci": [
+    0.59,
+    0.434,
+    0.729
+   ],
+   "median_other_files_returned": 3,
+   "mean_other_files_returned": 4,
+   "expected_reach_by_chance": 3.69,
+   "vs_grep_only_graph_only_grep_p": [
+    10,
+    5,
+    0.3018
+   ],
+   "vs_original_new_lost_p": [
+    5,
+    0,
+    0.0625
+   ],
+   "union_with_grep": 28
+  },
+  "R4a + resolved refs|k10": {
+   "reach": 23,
+   "n": 39,
+   "reach_ci": [
+    0.59,
+    0.434,
+    0.729
+   ],
+   "median_other_files_returned": 3,
+   "mean_other_files_returned": 4.05,
+   "expected_reach_by_chance": 3.71,
+   "vs_grep_only_graph_only_grep_p": [
+    10,
+    5,
+    0.3018
+   ],
+   "vs_original_new_lost_p": [
+    5,
+    0,
+    0.0625
+   ],
+   "union_with_grep": 28
+  },
+  "R4 + ambiguous attr refs|k1": {
+   "reach": 27,
+   "n": 39,
+   "reach_ci": [
+    0.692,
+    0.536,
+    0.814
+   ],
+   "median_other_files_returned": 2,
+   "mean_other_files_returned": 2.62,
+   "expected_reach_by_chance": 3.04,
+   "vs_grep_only_graph_only_grep_p": [
+    10,
+    1,
+    0.0117
+   ],
+   "vs_original_new_lost_p": [
+    9,
+    0,
+    0.0039
+   ],
+   "union_with_grep": 28
+  },
+  "R4 + ambiguous attr refs|k3": {
+   "reach": 27,
+   "n": 39,
+   "reach_ci": [
+    0.692,
+    0.536,
+    0.814
+   ],
+   "median_other_files_returned": 3,
+   "mean_other_files_returned": 4.64,
+   "expected_reach_by_chance": 4.45,
+   "vs_grep_only_graph_only_grep_p": [
+    10,
+    1,
+    0.0117
+   ],
+   "vs_original_new_lost_p": [
+    9,
+    0,
+    0.0039
+   ],
+   "union_with_grep": 28
+  },
+  "R4 + ambiguous attr refs|k10": {
+   "reach": 27,
+   "n": 39,
+   "reach_ci": [
+    0.692,
+    0.536,
+    0.814
+   ],
+   "median_other_files_returned": 3,
+   "mean_other_files_returned": 4.67,
+   "expected_reach_by_chance": 4.46,
+   "vs_grep_only_graph_only_grep_p": [
+    10,
+    1,
+    0.0117
+   ],
+   "vs_original_new_lost_p": [
+    9,
+    0,
+    0.0039
+   ],
+   "union_with_grep": 28
+  },
+  "R5 + dunder seeds query their class|k1": {
+   "reach": 27,
+   "n": 39,
+   "reach_ci": [
+    0.692,
+    0.536,
+    0.814
+   ],
+   "median_other_files_returned": 2,
+   "mean_other_files_returned": 2.62,
+   "expected_reach_by_chance": 3.04,
+   "vs_grep_only_graph_only_grep_p": [
+    10,
+    1,
+    0.0117
+   ],
+   "vs_original_new_lost_p": [
+    9,
+    0,
+    0.0039
+   ],
+   "union_with_grep": 28
+  },
+  "R5 + dunder seeds query their class|k3": {
+   "reach": 27,
+   "n": 39,
+   "reach_ci": [
+    0.692,
+    0.536,
+    0.814
+   ],
+   "median_other_files_returned": 3,
+   "mean_other_files_returned": 4.64,
+   "expected_reach_by_chance": 4.45,
+   "vs_grep_only_graph_only_grep_p": [
+    10,
+    1,
+    0.0117
+   ],
+   "vs_original_new_lost_p": [
+    9,
+    0,
+    0.0039
+   ],
+   "union_with_grep": 28
+  },
+  "R5 + dunder seeds query their class|k10": {
+   "reach": 27,
+   "n": 39,
+   "reach_ci": [
+    0.692,
+    0.536,
+    0.814
+   ],
+   "median_other_files_returned": 3,
+   "mean_other_files_returned": 4.67,
+   "expected_reach_by_chance": 4.46,
+   "vs_grep_only_graph_only_grep_p": [
+    10,
+    1,
+    0.0117
+   ],
+   "vs_original_new_lost_p": [
+    9,
+    0,
+    0.0039
+   ],
+   "union_with_grep": 28
+  }
+ },
+ "all_seeds_incl_async": {
+  "n": 63,
+  "R1 calls|k1": {
+   "reach": 21,
+   "n": 63,
+   "reach_ci": [
+    0.333,
+    0.229,
+    0.456
+   ],
+   "median_other_files_returned": 1,
+   "mean_other_files_returned": 1.22,
+   "expected_reach_by_chance": 2.26
+  },
+  "R1 calls|k3": {
+   "reach": 21,
+   "n": 63,
+   "reach_ci": [
+    0.333,
+    0.229,
+    0.456
+   ],
+   "median_other_files_returned": 1,
+   "mean_other_files_returned": 1.22,
+   "expected_reach_by_chance": 2.26
+  },
+  "R1 calls|k10": {
+   "reach": 21,
+   "n": 63,
+   "reach_ci": [
+    0.333,
+    0.229,
+    0.456
+   ],
+   "median_other_files_returned": 1,
+   "mean_other_files_returned": 1.22,
+   "expected_reach_by_chance": 2.26
+  },
+  "R2 + attr|k1": {
+   "reach": 22,
+   "n": 63,
+   "reach_ci": [
+    0.349,
+    0.243,
+    0.472
+   ],
+   "median_other_files_returned": 1,
+   "mean_other_files_returned": 1.4,
+   "expected_reach_by_chance": 2.43
+  },
+  "R2 + attr|k3": {
+   "reach": 22,
+   "n": 63,
+   "reach_ci": [
+    0.349,
+    0.243,
+    0.472
+   ],
+   "median_other_files_returned": 1,
+   "mean_other_files_returned": 2.56,
+   "expected_reach_by_chance": 3.56
+  },
+  "R2 + attr|k10": {
+   "reach": 22,
+   "n": 63,
+   "reach_ci": [
+    0.349,
+    0.243,
+    0.472
+   ],
+   "median_other_files_returned": 1,
+   "mean_other_files_returned": 2.62,
+   "expected_reach_by_chance": 3.62
+  },
+  "R3 + inherits, imports|k1": {
+   "reach": 22,
+   "n": 63,
+   "reach_ci": [
+    0.349,
+    0.243,
+    0.472
+   ],
+   "median_other_files_returned": 1,
+   "mean_other_files_returned": 1.51,
+   "expected_reach_by_chance": 2.6
+  },
+  "R3 + inherits, imports|k3": {
+   "reach": 22,
+   "n": 63,
+   "reach_ci": [
+    0.349,
+    0.243,
+    0.472
+   ],
+   "median_other_files_returned": 2,
+   "mean_other_files_returned": 2.67,
+   "expected_reach_by_chance": 3.73
+  },
+  "R3 + inherits, imports|k10": {
+   "reach": 22,
+   "n": 63,
+   "reach_ci": [
+    0.349,
+    0.243,
+    0.472
+   ],
+   "median_other_files_returned": 2,
+   "mean_other_files_returned": 2.73,
+   "expected_reach_by_chance": 3.79
+  },
+  "R4a + resolved refs|k1": {
+   "reach": 27,
+   "n": 63,
+   "reach_ci": [
+    0.429,
+    0.314,
+    0.551
+   ],
+   "median_other_files_returned": 2,
+   "mean_other_files_returned": 2.16,
+   "expected_reach_by_chance": 3.85
+  },
+  "R4a + resolved refs|k3": {
+   "reach": 27,
+   "n": 63,
+   "reach_ci": [
+    0.429,
+    0.314,
+    0.551
+   ],
+   "median_other_files_returned": 2,
+   "mean_other_files_returned": 3.32,
+   "expected_reach_by_chance": 4.96
+  },
+  "R4a + resolved refs|k10": {
+   "reach": 27,
+   "n": 63,
+   "reach_ci": [
+    0.429,
+    0.314,
+    0.551
+   ],
+   "median_other_files_returned": 2,
+   "mean_other_files_returned": 3.38,
+   "expected_reach_by_chance": 5.02
+  },
+  "R4 + ambiguous attr refs|k1": {
+   "reach": 33,
+   "n": 63,
+   "reach_ci": [
+    0.524,
+    0.403,
+    0.642
+   ],
+   "median_other_files_returned": 2,
+   "mean_other_files_returned": 2.32,
+   "expected_reach_by_chance": 4.04
+  },
+  "R4 + ambiguous attr refs|k3": {
+   "reach": 34,
+   "n": 63,
+   "reach_ci": [
+    0.54,
+    0.418,
+    0.657
+   ],
+   "median_other_files_returned": 3,
+   "mean_other_files_returned": 3.83,
+   "expected_reach_by_chance": 5.99
+  },
+  "R4 + ambiguous attr refs|k10": {
+   "reach": 34,
+   "n": 63,
+   "reach_ci": [
+    0.54,
+    0.418,
+    0.657
+   ],
+   "median_other_files_returned": 3,
+   "mean_other_files_returned": 3.87,
+   "expected_reach_by_chance": 6.03
+  },
+  "R5 + dunder seeds query their class|k1": {
+   "reach": 44,
+   "n": 63,
+   "reach_ci": [
+    0.698,
+    0.576,
+    0.798
+   ],
+   "median_other_files_returned": 2,
+   "mean_other_files_returned": 4.17,
+   "expected_reach_by_chance": 6.77
+  },
+  "R5 + dunder seeds query their class|k3": {
+   "reach": 45,
+   "n": 63,
+   "reach_ci": [
+    0.714,
+    0.593,
+    0.811
+   ],
+   "median_other_files_returned": 3,
+   "mean_other_files_returned": 5.62,
+   "expected_reach_by_chance": 8.67
+  },
+  "R5 + dunder seeds query their class|k10": {
+   "reach": 45,
+   "n": 63,
+   "reach_ci": [
+    0.714,
+    0.593,
+    0.811
+   ],
+   "median_other_files_returned": 3,
+   "mean_other_files_returned": 5.67,
+   "expected_reach_by_chance": 8.71
+  }
+ },
+ "async_seeds": [
+  {
+   "task": "fastapi_14306",
+   "id": "fastapi.routing.serialize_response",
+   "R1 calls": true,
+   "R2 + attr": true,
+   "R3 + inherits, imports": true,
+   "R4a + resolved refs": true,
+   "R4 + ambiguous attr refs": true,
+   "R5 + dunder seeds query their class": true
+  },
+  {
+   "task": "fastapi_14371",
+   "id": "fastapi.dependencies.utils._extract_form_body",
+   "R1 calls": false,
+   "R2 + attr": false,
+   "R3 + inherits, imports": false,
+   "R4a + resolved refs": true,
+   "R4 + ambiguous attr refs": true,
+   "R5 + dunder seeds query their class": true
+  },
+  {
+   "task": "fastapi_14371",
+   "id": "fastapi.dependencies.utils.request_body_to_args",
+   "R1 calls": false,
+   "R2 + attr": false,
+   "R3 + inherits, imports": false,
+   "R4a + resolved refs": false,
+   "R4 + ambiguous attr refs": true,
+   "R5 + dunder seeds query their class": true
+  },
+  {
+   "task": "fastapi_14419",
+   "id": "fastapi.dependencies.utils.solve_dependencies",
+   "R1 calls": false,
+   "R2 + attr": false,
+   "R3 + inherits, imports": false,
+   "R4a + resolved refs": false,
+   "R4 + ambiguous attr refs": true,
+   "R5 + dunder seeds query their class": true
+  },
+  {
+   "task": "fastapi_14448",
+   "id": "fastapi.dependencies.utils._solve_generator",
+   "R1 calls": false,
+   "R2 + attr": false,
+   "R3 + inherits, imports": false,
+   "R4a + resolved refs": false,
+   "R4 + ambiguous attr refs": true,
+   "R5 + dunder seeds query their class": true
+  }
+ ],
+ "connectivity_main_k": {
+  "tasks": 13,
+  "fully_connected": 4,
+  "rows": [
+   {
+    "task": "fastapi_14306",
+    "symbols": 8,
+    "components": 6
+   },
+   {
+    "task": "rich_3468",
+    "symbols": 3,
+    "components": 3
+   },
+   {
+    "task": "fastapi_14371",
+    "symbols": 8,
+    "components": 5
+   },
+   {
+    "task": "fastapi_14372",
+    "symbols": 3,
+    "components": 1
+   },
+   {
+    "task": "fastapi_14419",
+    "symbols": 5,
+    "components": 1
+   },
+   {
+    "task": "rich_3675",
+    "symbols": 4,
+    "components": 3
+   },
+   {
+    "task": "fastapi_14448",
+    "symbols": 5,
+    "components": 1
+   },
+   {
+    "task": "rich_3676",
+    "symbols": 4,
+    "components": 2
+   },
+   {
+    "task": "fastapi_14459",
+    "symbols": 6,
+    "components": 3
+   },
+   {
+    "task": "rich_3777",
+    "symbols": 2,
+    "components": 2
+   },
+   {
+    "task": "fastapi_14583",
+    "symbols": 2,
+    "components": 1
+   },
+   {
+    "task": "fastapi_14605",
+    "symbols": 8,
+    "components": 6
+   },
+   {
+    "task": "rich_3942",
+    "symbols": 4,
+    "components": 4
+   }
+  ]
+ },
+ "d14_replay_main_k": {
+  "runs": 10,
+  "named_a_missed_file": {
+   "R1 calls": 3,
+   "R2 + attr": 3,
+   "R3 + inherits, imports": 3,
+   "R4a + resolved refs": 5,
+   "R4 + ambiguous attr refs": 5,
+   "R5 + dunder seeds query their class": 6
+  },
+  "grep": 5,
+  "repaired_but_not_grep": {
+   "R1 calls": 0,
+   "R2 + attr": 0,
+   "R3 + inherits, imports": 0,
+   "R4a + resolved refs": 1,
+   "R4 + ambiguous attr refs": 1,
+   "R5 + dunder seeds query their class": 1
+  },
+  "rows": [
+   {
+    "task": "fastapi_14306",
+    "missed": [
+     "fastapi/routing.py"
+    ],
+    "seeds": 5,
+    "R1 calls": [
+     "fastapi/routing.py"
+    ],
+    "R2 + attr": [
+     "fastapi/routing.py"
+    ],
+    "R3 + inherits, imports": [
+     "fastapi/routing.py"
+    ],
+    "R4a + resolved refs": [
+     "fastapi/routing.py"
+    ],
+    "R4 + ambiguous attr refs": [
+     "fastapi/routing.py"
+    ],
+    "R5 + dunder seeds query their class": [
+     "fastapi/routing.py"
+    ],
+    "grep": [
+     "fastapi/routing.py"
+    ]
+   },
+   {
+    "task": "fastapi_14371",
+    "missed": [
+     "fastapi/_compat/v2.py",
+     "fastapi/openapi/utils.py",
+     "fastapi/params.py"
+    ],
+    "seeds": 4,
+    "R1 calls": [],
+    "R2 + attr": [],
+    "R3 + inherits, imports": [],
+    "R4a + resolved refs": [
+     "fastapi/params.py"
+    ],
+    "R4 + ambiguous attr refs": [
+     "fastapi/_compat/v2.py",
+     "fastapi/params.py"
+    ],
+    "R5 + dunder seeds query their class": [
+     "fastapi/_compat/v2.py",
+     "fastapi/params.py"
+    ],
+    "grep": []
+   },
+   {
+    "task": "fastapi_14372",
+    "missed": [
+     "fastapi/dependencies/utils.py"
+    ],
+    "seeds": 2,
+    "R1 calls": [],
+    "R2 + attr": [],
+    "R3 + inherits, imports": [],
+    "R4a + resolved refs": [
+     "fastapi/dependencies/utils.py"
+    ],
+    "R4 + ambiguous attr refs": [
+     "fastapi/dependencies/utils.py"
+    ],
+    "R5 + dunder seeds query their class": [
+     "fastapi/dependencies/utils.py"
+    ],
+    "grep": [
+     "fastapi/dependencies/utils.py"
+    ]
+   },
+   {
+    "task": "rich_3535",
+    "missed": [
+     "rich/segment.py"
+    ],
+    "seeds": 0,
+    "R1 calls": [],
+    "R2 + attr": [],
+    "R3 + inherits, imports": [],
+    "R4a + resolved refs": [],
+    "R4 + ambiguous attr refs": [],
+    "R5 + dunder seeds query their class": [],
+    "grep": []
+   },
+   {
+    "task": "fastapi_14419",
+    "missed": [
+     "fastapi/dependencies/utils.py"
+    ],
+    "seeds": 2,
+    "R1 calls": [
+     "fastapi/dependencies/utils.py"
+    ],
+    "R2 + attr": [
+     "fastapi/dependencies/utils.py"
+    ],
+    "R3 + inherits, imports": [
+     "fastapi/dependencies/utils.py"
+    ],
+    "R4a + resolved refs": [
+     "fastapi/dependencies/utils.py"
+    ],
+    "R4 + ambiguous attr refs": [
+     "fastapi/dependencies/utils.py"
+    ],
+    "R5 + dunder seeds query their class": [
+     "fastapi/dependencies/utils.py"
+    ],
+    "grep": [
+     "fastapi/dependencies/utils.py"
+    ]
+   },
+   {
+    "task": "rich_3675",
+    "missed": [
+     "rich/diagnose.py"
+    ],
+    "seeds": 3,
+    "R1 calls": [],
+    "R2 + attr": [],
+    "R3 + inherits, imports": [],
+    "R4a + resolved refs": [],
+    "R4 + ambiguous attr refs": [],
+    "R5 + dunder seeds query their class": [
+     "rich/diagnose.py"
+    ],
+    "grep": [
+     "rich/diagnose.py"
+    ]
+   },
+   {
+    "task": "rich_3676",
+    "missed": [
+     "rich/default_styles.py"
+    ],
+    "seeds": 4,
+    "R1 calls": [],
+    "R2 + attr": [],
+    "R3 + inherits, imports": [],
+    "R4a + resolved refs": [],
+    "R4 + ambiguous attr refs": [],
+    "R5 + dunder seeds query their class": [],
+    "grep": []
+   },
+   {
+    "task": "fastapi_14459",
+    "missed": [
+     "fastapi/dependencies/utils.py",
+     "fastapi/openapi/utils.py"
+    ],
+    "seeds": 3,
+    "R1 calls": [
+     "fastapi/dependencies/utils.py"
+    ],
+    "R2 + attr": [
+     "fastapi/dependencies/utils.py"
+    ],
+    "R3 + inherits, imports": [
+     "fastapi/dependencies/utils.py",
+     "fastapi/openapi/utils.py"
+    ],
+    "R4a + resolved refs": [
+     "fastapi/dependencies/utils.py",
+     "fastapi/openapi/utils.py"
+    ],
+    "R4 + ambiguous attr refs": [
+     "fastapi/dependencies/utils.py",
+     "fastapi/openapi/utils.py"
+    ],
+    "R5 + dunder seeds query their class": [
+     "fastapi/dependencies/utils.py",
+     "fastapi/openapi/utils.py"
+    ],
+    "grep": [
+     "fastapi/dependencies/utils.py",
+     "fastapi/openapi/utils.py"
+    ]
+   },
+   {
+    "task": "rich_3942",
+    "missed": [
+     "rich/markdown.py"
+    ],
+    "seeds": 0,
+    "R1 calls": [],
+    "R2 + attr": [],
+    "R3 + inherits, imports": [],
+    "R4a + resolved refs": [],
+    "R4 + ambiguous attr refs": [],
+    "R5 + dunder seeds query their class": [],
+    "grep": []
+   },
+   {
+    "task": "fastapi_14953",
+    "missed": [
+     "fastapi/_compat/v2.py"
+    ],
+    "seeds": 1,
+    "R1 calls": [],
+    "R2 + attr": [],
+    "R3 + inherits, imports": [],
+    "R4a + resolved refs": [],
+    "R4 + ambiguous attr refs": [],
+    "R5 + dunder seeds query their class": [],
+    "grep": []
+   }
+  ]
+ }
+}

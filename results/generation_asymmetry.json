@@ -1,0 +1,49 @@
+{
+  "31B_D13": {
+    "all": {
+      "runs": 44,
+      "median_steps": 18.0,
+      "median_completion_tokens": 5250.5,
+      "median_tokens_per_step": 240.71875,
+      "median_max_step_tokens": 1381.5
+    },
+    "resolved": {
+      "runs": 37,
+      "median_steps": 18,
+      "median_completion_tokens": 5123,
+      "median_tokens_per_step": 233.17857142857142,
+      "median_max_step_tokens": 1318
+    },
+    "failed": {
+      "runs": 7,
+      "median_steps": 21,
+      "median_completion_tokens": 7423,
+      "median_tokens_per_step": 307.11764705882354,
+      "median_max_step_tokens": 2322
+    }
+  },
+  "E4B_D18": {
+    "all": {
+      "runs": 44,
+      "median_steps": 10.0,
+      "median_completion_tokens": 4747.5,
+      "median_tokens_per_step": 401.3068181818182,
+      "median_max_step_tokens": 1990.5
+    },
+    "resolved": {
+      "runs": 18,
+      "median_steps": 9.0,
+      "median_completion_tokens": 3513.0,
+      "median_tokens_per_step": 458.5,
+      "median_max_step_tokens": 1952.5
+    },
+    "failed": {
+      "runs": 26,
+      "median_steps": 14.0,
+      "median_completion_tokens": 5163.0,
+      "median_tokens_per_step": 375.85,
+      "median_max_step_tokens": 1990.5
+    }
+  },
+  "trace_totals_match": true
+}

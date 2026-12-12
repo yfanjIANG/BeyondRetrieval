@@ -1,0 +1,33 @@
+{
+  "tasks_solved_by_31B": 37,
+  "runs": {
+    "D18": {
+      "runs": 37,
+      "agree": 33,
+      "agree_pass": 17,
+      "disagree": 4,
+      "disagree_pass": 0,
+      "empty": 2
+    },
+    "D20": {
+      "runs": 37,
+      "agree": 33,
+      "agree_pass": 13,
+      "disagree": 4,
+      "disagree_pass": 0,
+      "empty": 2
+    }
+  },
+  "pooled": {
+    "runs": 74,
+    "agree": 66,
+    "agree_pass": 30,
+    "disagree": 8,
+    "disagree_pass": 0,
+    "empty": 4
+  },
+  "agreement_rate": 0.892,
+  "pass_rate_given_agreement": 0.455,
+  "pass_rate_given_disagreement": 0.0,
+  "tasks_31B_patch_without_source_file": []
+}

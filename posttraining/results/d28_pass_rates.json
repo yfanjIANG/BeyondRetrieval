@@ -1,0 +1,191 @@
+{
+ "source": "Kaggle Version 45 log (D28_ARM lines), read in the browser 2026-11-03; not downloaded",
+ "excluded": [
+  "cachetools_424 (round-trip fails)"
+ ],
+ "samples_per_task": 8,
+ "pass_rates": {
+  "base": {
+   "apprise_1747": 0.875,
+   "feast_6859": 0.875,
+   "feast_6860": 0.5,
+   "feast_6874": 0.0,
+   "filesystem_spec_2169": 1.0,
+   "filesystem_spec_2170": 0.75,
+   "filesystem_spec_2182": 0.125,
+   "filesystem_spec_2183": 0.875,
+   "filesystem_spec_2191": 0.75,
+   "filesystem_spec_2216": 0.375,
+   "filesystem_spec_2218": 0.625,
+   "great_tables_865": 0.625,
+   "great_tables_867": 0.625,
+   "great_tables_869": 0.625,
+   "great_tables_872": 0.75,
+   "great_tables_873": 0.75,
+   "great_tables_874": 0.0,
+   "great_tables_876": 1.0,
+   "great_tables_879": 0.0,
+   "great_tables_880": 0.0,
+   "great_tables_889": 0.75,
+   "great_tables_893": 0.875,
+   "great_tables_895": 0.5,
+   "iceberg_python_3995": 0.25,
+   "iceberg_python_4005": 1.0,
+   "kedro_5790": 1.0,
+   "kedro_5791": 0.0,
+   "kedro_5792": 0.0,
+   "kedro_5793": 0.0,
+   "kedro_viz_2786": 0.875,
+   "nox_1188": 1.0,
+   "pdm_3902": 0.625,
+   "pint_2434": 1.0,
+   "pint_2437": 0.5,
+   "plotnine_1129": 0.5,
+   "polars_29401": 0.625,
+   "py_shiny_2505": 0.0,
+   "py_shiny_2510": 0.375,
+   "pyjanitor_1739": 0.0,
+   "pyjanitor_1741": 0.625,
+   "tox_4094": 0.0,
+   "tox_4097": 0.0,
+   "tox_4109": 0.0
+  },
+  "sft31b": {
+   "apprise_1747": 0.875,
+   "feast_6859": 0.25,
+   "feast_6860": 0.5,
+   "feast_6874": 0.125,
+   "filesystem_spec_2169": 1.0,
+   "filesystem_spec_2170": 0.5,
+   "filesystem_spec_2182": 0.0,
+   "filesystem_spec_2183": 0.875,
+   "filesystem_spec_2191": 0.125,
+   "filesystem_spec_2216": 0.5,
+   "filesystem_spec_2218": 0.625,
+   "great_tables_865": 1.0,
+   "great_tables_867": 0.125,
+   "great_tables_869": 0.375,
+   "great_tables_872": 0.25,
+   "great_tables_873": 0.625,
+   "great_tables_874": 0.0,
+   "great_tables_876": 1.0,
+   "great_tables_879": 0.0,
+   "great_tables_880": 0.0,
+   "great_tables_889": 0.625,
+   "great_tables_893": 0.875,
+   "great_tables_895": 0.75,
+   "iceberg_python_3995": 0.125,
+   "iceberg_python_4005": 0.875,
+   "kedro_5790": 0.625,
+   "kedro_5791": 0.0,
+   "kedro_5792": 0.0,
+   "kedro_5793": 0.0,
+   "kedro_viz_2786": 0.875,
+   "nox_1188": 0.875,
+   "pdm_3902": 0.125,
+   "pint_2434": 0.75,
+   "pint_2437": 0.5,
+   "plotnine_1129": 0.25,
+   "polars_29401": 0.625,
+   "py_shiny_2505": 0.0,
+   "py_shiny_2510": 0.875,
+   "pyjanitor_1739": 0.0,
+   "pyjanitor_1741": 0.125,
+   "tox_4094": 0.0,
+   "tox_4097": 0.25,
+   "tox_4109": 0.0
+  },
+  "rft": {
+   "apprise_1747": 0.75,
+   "feast_6859": 0.875,
+   "feast_6860": 0.875,
+   "feast_6874": 0.0,
+   "filesystem_spec_2169": 1.0,
+   "filesystem_spec_2170": 1.0,
+   "filesystem_spec_2182": 0.0,
+   "filesystem_spec_2183": 1.0,
+   "filesystem_spec_2191": 0.25,
+   "filesystem_spec_2216": 0.375,
+   "filesystem_spec_2218": 0.875,
+   "great_tables_865": 0.75,
+   "great_tables_867": 0.5,
+   "great_tables_869": 0.375,
+   "great_tables_872": 0.5,
+   "great_tables_873": 0.75,
+   "great_tables_874": 0.0,
+   "great_tables_876": 1.0,
+   "great_tables_879": 0.0,
+   "great_tables_880": 0.0,
+   "great_tables_889": 0.75,
+   "great_tables_893": 1.0,
+   "great_tables_895": 0.5,
+   "iceberg_python_3995": 0.0,
+   "iceberg_python_4005": 1.0,
+   "kedro_5790": 0.875,
+   "kedro_5791": 0.0,
+   "kedro_5792": 0.0,
+   "kedro_5793": 0.0,
+   "kedro_viz_2786": 0.875,
+   "nox_1188": 1.0,
+   "pdm_3902": 0.625,
+   "pint_2434": 1.0,
+   "pint_2437": 0.25,
+   "plotnine_1129": 0.625,
+   "polars_29401": 0.25,
+   "py_shiny_2505": 0.125,
+   "py_shiny_2510": 0.375,
+   "pyjanitor_1739": 0.0,
+   "pyjanitor_1741": 0.25,
+   "tox_4094": 0.125,
+   "tox_4097": 0.0,
+   "tox_4109": 0.0
+  }
+ },
+ "arm_meta_source": "Per-arm outcome counts from the D28_ARM lines of the same Version 45 log, as transcribed into the lab notes on 2026-11-03. sft31b's four classes sum to 343 of 344 samples; the class of the remaining sample was not transcribed.",
+ "arm_meta": {
+  "base": {
+   "outcomes": {
+    "applied": 314,
+    "truncated": 16,
+    "apply_fail": 11,
+    "parse_fail": 3
+   }
+  },
+  "sft31b": {
+   "adapter_sha256_prefix": "f9eb1827",
+   "outcomes": {
+    "applied": 277,
+    "truncated": 20,
+    "apply_fail": 30,
+    "parse_fail": 16
+   }
+  },
+  "rft": {
+   "adapter_sha256_prefix": "fabfc986be43",
+   "outcomes": {
+    "applied": 318,
+    "truncated": 14,
+    "apply_fail": 10,
+    "parse_fail": 2
+   }
+  }
+ },
+ "comparisons_logged": {
+  "rft_vs_base": {
+   "mean_diff": -0.02616279069767442,
+   "ci95": [
+    -0.0755813953488372,
+    0.023255813953488372
+   ],
+   "verdict": "no detectable improvement"
+  },
+  "sft31b_vs_base": {
+   "mean_diff": -0.0872093023255814,
+   "ci95": [
+    -0.15988372093023256,
+    -0.014534883720930232
+   ],
+   "verdict": "regression"
+  }
+ }
+}

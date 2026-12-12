@@ -1,0 +1,33 @@
+# D19 raw results, read from the Kaggle log of Version 28 ("D19 dev run - A18/A20/A23 (E4B) on OOD-45") on 2026-10-24 ~14:20 UTC.
+# Run: Save & Run All, GPU L4 x4, started 2026-10-24 ~01:45 UTC, "Successfully ran in 17379.9s"; vLLM ready at 429.3 s (tp=4).
+# Setup log: "OOD45: 44 tasks, statement g1, wheel set x86_64-cp312, tasks d9963c0c6c59, harness 6d9e963a798e" (same pins as D13/D18);
+# "ENV-05: sandbox venvs get a pytest launcher that runs under the venv interpreter". Bundle: /kaggle/working/d19_bundle.zip (2781648 bytes), not downloaded yet.
+# Extracted with a page script (RESULT lines and summary cells); '=' shown as ':'.
+
+Per-task status, task order as in the log (P passed, F test_failed, N not_verified, C collection_error, X setup_error):
+tasks: apprise_1747 cachetools_424 feast_6859 filesystem_spec_2169 great_tables_865 iceberg_python_3995 kedro_5790 kedro_viz_2786 nox_1188 pdm_3902 pint_2434 plotnine_1129 polars_29401 py_shiny_2505 pyjanitor_1739 tox_4094 feast_6860 filesystem_spec_2170 great_tables_867 iceberg_python_4005 kedro_5791 pint_2437 py_shiny_2510 pyjanitor_1741 tox_4097 feast_6874 filesystem_spec_2182 great_tables_869 kedro_5792 tox_4109 filesystem_spec_2183 great_tables_872 kedro_5793 filesystem_spec_2191 great_tables_873 filesystem_spec_2216 great_tables_874 filesystem_spec_2218 great_tables_876 great_tables_879 great_tables_880 great_tables_889 great_tables_893 great_tables_895
+A18: PPPPFFPFPPFPFFFFNPPPFFPPFFPFFFNFFFPNFFPNNNPP
+A20: PFPPPFCFPNFPFPFFFPPPFFFCFFPFPXFFFPPFFPPFFNFP
+A23: PFPPFFPFPNNPPCFFFPFNFNPFFFFFFFPNFPFPNPFNFFFP
+
+Per arm (from RESULT lines): pass / mean wall s / max wall s / mean calls / runs without edit / parser errors / statuses
+A18: 18/44  111.1  297.0  10.3  0  1  passed 18, test_failed 20, not_verified 6
+A20: 17/44  124.9  359.0  11.0  1  5  passed 17, test_failed 22, collection_error 2, not_verified 2, setup_error 1
+A23: 14/44  148.7  310.1  12.5  3  2  passed 14, test_failed 22, not_verified 7, collection_error 1
+
+Summary cells:
+DEV_SUMMARY A18 verified 38, nonempty_patches 44, runs_without_successful_edit 0, median_first_edit_call 6
+DEV_SUMMARY A20 verified 39, nonempty_patches 43, runs_without_successful_edit 1, median_first_edit_call 6
+DEV_SUMMARY A23 verified 36, nonempty_patches 41, runs_without_successful_edit 3, median_first_edit_call 6
+TIMING A18 mean 110.5 s, median 94.1, max 296.4, cap hits time 0 / calls 0 / turns 0, projected 4.24 h, meets time rule
+TIMING A20 mean 124.4 s, median 113.2, max 358.2, cap hits time 0 / calls 2 / turns 0, projected 4.77 h, meets time rule
+TIMING A23 mean 148.1 s, median 137.4, max 310.0, cap hits time 1 / calls 2 / turns 0, projected 5.68 h, meets time rule
+EDIT_SUMMARY A18 broken_code 4, no_source_edit 0, compile_prefix_runs 0
+EDIT_SUMMARY A20 broken_code 5, no_source_edit 1, compile_prefix_runs 0
+EDIT_SUMMARY A23 broken_code 4, no_source_edit 3, compile_prefix_runs 14
+
+Paired (computed locally from the status strings; exact two-sided sign test on discordant pairs):
+A20 vs A18: win 5, loss 6, p 1.0
+A23 vs A18: win 5, loss 9, p 0.424
+A23 vs A20: win 5, loss 8, p 0.581
+Passed by all three: 7; passed by at least one: 26

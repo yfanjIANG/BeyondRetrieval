@@ -1,0 +1,32 @@
+{
+  "tasks": 44,
+  "pass": {
+    "A18": 18,
+    "A20": 17,
+    "A23": 14
+  },
+  "passed_by_all": 7,
+  "passed_by_any": 26,
+  "A20_vs_A18": {
+    "wins": 5,
+    "losses": 6,
+    "discordant": 11,
+    "difference": -1,
+    "ci95": [
+      -7.5,
+      5.5
+    ],
+    "sign_test_p": 1.0
+  },
+  "A23_vs_A18": {
+    "wins": 5,
+    "losses": 9,
+    "discordant": 14,
+    "difference": -4,
+    "ci95": [
+      -11.2,
+      3.2
+    ],
+    "sign_test_p": 0.424
+  }
+}

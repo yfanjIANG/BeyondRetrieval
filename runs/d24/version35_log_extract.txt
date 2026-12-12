@@ -1,0 +1,59 @@
+# D24 raw results, read from the Kaggle log of Version 35 ("D24 dev run - A18 vs A27 (oracle hint), OOD-45 x32",
+# log?scriptVersionId=362556126) on 2026-10-26. Save & Run All, GPU L4 x4, started 16:14-16:18 UTC, "Successfully ran in 7537.8s".
+# (Start time bracketed by commits 770e40a, 16:14 UTC, and 431746f, 16:18 UTC; corrected 2026-10-27 from "~14:35 UTC".)
+# Setup log: "OOD45: 32 tasks, statement g1, wheel set x86_64-cp312, tasks d9963c0c6c59, harness 6d9e963a798e";
+# "ENV-05: sandbox venvs get a pytest launcher that runs under the venv interpreter";
+# "D24: hints for 32 tasks in 92 s; unresolved scopes: 0"; first hint: `apprise/plugins/office365.py`: `NotifyOffice365.send`;
+# "vLLM server started on http://127.0.0.1:8000/v1 (tp:4)". All 32 tasks ran for both arms (no session-limit cut).
+# Bundle: /kaggle/working/d24_bundle.zip (1209259 bytes), contains d24_hints.json; not downloaded.
+# Extracted with a page script (RESULT lines and summary cells); '=' shown as ':'.
+
+Per-task status, task order as in the log (P passed, F test_failed, N not_verified):
+tasks: apprise_1747 cachetools_424 feast_6859 filesystem_spec_2169 great_tables_865 iceberg_python_3995 kedro_5790 kedro_viz_2786 nox_1188 pdm_3902 pint_2434 plotnine_1129 polars_29401 py_shiny_2505 pyjanitor_1739 tox_4094 feast_6860 filesystem_spec_2170 great_tables_867 iceberg_python_4005 kedro_5791 pint_2437 py_shiny_2510 pyjanitor_1741 tox_4097 feast_6874 filesystem_spec_2182 great_tables_869 kedro_5792 tox_4109 filesystem_spec_2183 great_tables_872
+A18: PFPPPPFPPPFNFFFFFPFPFFPFFFFFFFPN
+A27: PFPPPNFFPPFNFPFFNPPPFFFFFFPFFFPN
+
+Per task: status,calls,wall s,first edit call (A18 | A27)
+apprise_1747 P,12,77,10 | P,9,59,8
+cachetools_424 F,8,58,6 | F,4,45,3
+feast_6859 P,6,145,4 | P,2,78,2
+filesystem_spec_2169 P,5,168,4 | P,4,63,3
+great_tables_865 P,4,102,3 | P,26,292,6
+iceberg_python_3995 P,9,135,8 | N,14,146,5
+kedro_5790 F,6,100,4 | F,7,88,5
+kedro_viz_2786 P,7,100,5 | F,5,107,4
+nox_1188 P,5,32,5 | P,4,33,4
+pdm_3902 P,8,66,2 | P,4,40,2
+pint_2434 F,18,102,17 | F,11,111,None
+plotnine_1129 N,9,123,6 | N,19,153,2
+polars_29401 F,8,60,6 | F,4,48,4
+py_shiny_2505 F,8,165,6 | P,7,114,4
+pyjanitor_1739 F,9,140,3 | F,15,145,12
+tox_4094 F,7,135,3 | F,5,61,2
+feast_6860 F,4,104,4 | N,8,176,9
+filesystem_spec_2170 P,3,79,2 | P,4,56,2
+great_tables_867 F,9,113,6 | P,8,108,5
+iceberg_python_4005 P,5,65,2 | P,5,68,2
+kedro_5791 F,9,309,8 | F,8,186,4
+pint_2437 F,8,64,7 | F,3,55,2
+py_shiny_2510 P,7,94,3 | F,4,52,3
+pyjanitor_1741 F,12,146,10 | F,9,91,5
+tox_4097 F,7,65,4 | F,4,60,2
+feast_6874 F,10,147,4 | F,2,72,2
+filesystem_spec_2182 F,6,91,5 | P,6,89,4
+great_tables_869 F,15,128,None | F,5,74,5
+kedro_5792 F,14,198,None | F,11,133,7
+tox_4109 F,10,156,13 | F,6,300,2
+filesystem_spec_2183 P,20,108,19 | P,7,67,5
+great_tables_872 N,5,78,3 | N,13,148,2
+
+Summary cells:
+DEV_SUMMARY A18 run 32, resolved 12, verified 30, nonempty_patches 30, mean_wall 114.1, max_wall 308.8, runs_without_successful_edit 2, median_first_edit_call 5, parser_errors 5, projected_hours_upper_bound 3.8
+DEV_SUMMARY A27 run 32, resolved 12, verified 28, nonempty_patches 31, mean_wall 103.7, max_wall 299.9, runs_without_successful_edit 1, median_first_edit_call 4, parser_errors 4, projected_hours_upper_bound 3.46
+TIMING A18 mean 113.7 s, median 102.7, max 308.2, cap hits 0/0/0, projected 4.36 h
+TIMING A27 mean 103.2 s, median 82.7, max 299.7, cap hits 0/0/0, projected 3.96 h
+EDIT_SUMMARY A18 broken_code [plotnine_1129, great_tables_872], median_first_source_edit 5, no_source_edit 1, reads 119, rereads 43, reread_share 0.361
+EDIT_SUMMARY A27 broken_code [plotnine_1129, great_tables_872], median_first_source_edit 4, no_source_edit 0, reads 101, rereads 35, reread_share 0.347
+
+Paired (local): A18 12/32, A27 12/32; A27 wins 3 (py_shiny_2505, great_tables_867, filesystem_spec_2182), loses 3 (iceberg_python_3995, kedro_viz_2786, py_shiny_2510); exact sign test p = 1.0.
+Same 32 tasks, earlier ENV-05 A18 runs: D19 14/32, D23 10/32.

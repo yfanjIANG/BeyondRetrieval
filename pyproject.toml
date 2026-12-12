@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "beyond-retrieval"
+version = "1.0.0"
+description = "Code, agent configurations and evidence for the paper Beyond Retrieval (Kaggle Gemma 4 Developer Agent, paper track)"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Yifan Jiang" }]
+dependencies = []  # the analysis scripts use only the standard library
+
+[project.optional-dependencies]
+# make_figures.py, graph_repair_report.py and the run-level analyses under runs/
+figures = ["matplotlib", "numpy", "scipy", "SciencePlots==2.2.2", "pubfig"]
+test = ["pytest"]
+# tests for posttraining/grpo_lib.py and posttraining/g2_lib.py
+posttraining = ["torch"]
+
+[tool.setuptools]
+packages = []  # nothing to install; the extras only pull in dependencies
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

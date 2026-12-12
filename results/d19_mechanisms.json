@@ -1,0 +1,2825 @@
+{
+ "A18": {
+  "summary": {
+   "arm": "A18",
+   "runs": 44,
+   "passed": 18,
+   "failed_edits": 20,
+   "reread_after_failed_edit": 10,
+   "runs_with_overwrite": 3,
+   "runs_with_compile_check": 0,
+   "checked_after_last_edit": 29,
+   "fixed_after_failed_check": 2,
+   "own_check_vs_hidden": {
+    "own_fail/hidden_fail": 7,
+    "own_fail/hidden_pass": 1,
+    "own_ok/hidden_fail": 6,
+    "own_ok/hidden_pass": 15
+   }
+  },
+  "rows": [
+   {
+    "task": "apprise_1747",
+    "passed": true,
+    "calls": 10,
+    "calls_by_author": {
+     "swe_agent": 10
+    },
+    "source_edits": 1,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 1,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": true,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "cachetools_424",
+    "passed": true,
+    "calls": 13,
+    "calls_by_author": {
+     "swe_agent": 13
+    },
+    "source_edits": 1,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 1,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": true,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "feast_6859",
+    "passed": true,
+    "calls": 6,
+    "calls_by_author": {
+     "swe_agent": 6
+    },
+    "source_edits": 1,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 1,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": true,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "filesystem_spec_2169",
+    "passed": true,
+    "calls": 6,
+    "calls_by_author": {
+     "swe_agent": 6
+    },
+    "source_edits": 1,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 1,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": true,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "great_tables_865",
+    "passed": false,
+    "calls": 14,
+    "calls_by_author": {
+     "swe_agent": 14
+    },
+    "source_edits": 1,
+    "failed_edits": 3,
+    "reread_after_failed_edit": 2,
+    "overwrites": 0,
+    "checks": 2,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": false,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "iceberg_python_3995",
+    "passed": false,
+    "calls": 10,
+    "calls_by_author": {
+     "swe_agent": 10
+    },
+    "source_edits": 2,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 0,
+    "compile_checks": 0,
+    "checked_after_last_edit": false,
+    "last_check_ok": null,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "kedro_5790",
+    "passed": true,
+    "calls": 7,
+    "calls_by_author": {
+     "swe_agent": 7
+    },
+    "source_edits": 1,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 1,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": true,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "kedro_viz_2786",
+    "passed": false,
+    "calls": 26,
+    "calls_by_author": {
+     "swe_agent": 26
+    },
+    "source_edits": 1,
+    "failed_edits": 2,
+    "reread_after_failed_edit": 2,
+    "overwrites": 1,
+    "checks": 0,
+    "compile_checks": 0,
+    "checked_after_last_edit": false,
+    "last_check_ok": null,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "nox_1188",
+    "passed": true,
+    "calls": 7,
+    "calls_by_author": {
+     "swe_agent": 7
+    },
+    "source_edits": 1,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 3,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": false,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "pdm_3902",
+    "passed": true,
+    "calls": 5,
+    "calls_by_author": {
+     "swe_agent": 5
+    },
+    "source_edits": 1,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 1,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": true,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "pint_2434",
+    "passed": false,
+    "calls": 10,
+    "calls_by_author": {
+     "swe_agent": 10
+    },
+    "source_edits": 1,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 1,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": true,
+    "fixed_after_failed_check": false,
+    "submitted_by": null,
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "plotnine_1129",
+    "passed": true,
+    "calls": 6,
+    "calls_by_author": {
+     "swe_agent": 6
+    },
+    "source_edits": 2,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 1,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": true,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "polars_29401",
+    "passed": false,
+    "calls": 6,
+    "calls_by_author": {
+     "swe_agent": 6
+    },
+    "source_edits": 1,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 1,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": true,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "py_shiny_2505",
+    "passed": false,
+    "calls": 7,
+    "calls_by_author": {
+     "swe_agent": 7
+    },
+    "source_edits": 1,
+    "failed_edits": 1,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 0,
+    "compile_checks": 0,
+    "checked_after_last_edit": false,
+    "last_check_ok": null,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "pyjanitor_1739",
+    "passed": false,
+    "calls": 6,
+    "calls_by_author": {
+     "swe_agent": 6
+    },
+    "source_edits": 1,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 1,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": true,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "tox_4094",
+    "passed": false,
+    "calls": 5,
+    "calls_by_author": {
+     "swe_agent": 5
+    },
+    "source_edits": 1,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 2,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": true,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "feast_6860",
+    "passed": false,
+    "calls": 12,
+    "calls_by_author": {
+     "swe_agent": 12
+    },
+    "source_edits": 2,
+    "failed_edits": 3,
+    "reread_after_failed_edit": 2,
+    "overwrites": 1,
+    "checks": 2,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": false,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "filesystem_spec_2170",
+    "passed": true,
+    "calls": 4,
+    "calls_by_author": {
+     "swe_agent": 4
+    },
+    "source_edits": 1,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 1,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": true,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "great_tables_867",
+    "passed": true,
+    "calls": 9,
+    "calls_by_author": {
+     "swe_agent": 9
+    },
+    "source_edits": 2,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 0,
+    "compile_checks": 0,
+    "checked_after_last_edit": false,
+    "last_check_ok": null,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "iceberg_python_4005",
+    "passed": true,
+    "calls": 7,
+    "calls_by_author": {
+     "swe_agent": 7
+    },
+    "source_edits": 1,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 1,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": true,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "kedro_5791",
+    "passed": false,
+    "calls": 7,
+    "calls_by_author": {
+     "swe_agent": 7
+    },
+    "source_edits": 1,
+    "failed_edits": 1,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 1,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": false,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "pint_2437",
+    "passed": false,
+    "calls": 14,
+    "calls_by_author": {
+     "swe_agent": 14
+    },
+    "source_edits": 4,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 3,
+    "compile_checks": 0,
+    "checked_after_last_edit": false,
+    "last_check_ok": null,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "py_shiny_2510",
+    "passed": true,
+    "calls": 8,
+    "calls_by_author": {
+     "swe_agent": 8
+    },
+    "source_edits": 2,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 2,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": true,
+    "fixed_after_failed_check": true,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "pyjanitor_1741",
+    "passed": true,
+    "calls": 13,
+    "calls_by_author": {
+     "swe_agent": 13
+    },
+    "source_edits": 2,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 3,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": true,
+    "fixed_after_failed_check": true,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "tox_4097",
+    "passed": false,
+    "calls": 14,
+    "calls_by_author": {
+     "swe_agent": 14
+    },
+    "source_edits": 1,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 4,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": false,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "feast_6874",
+    "passed": false,
+    "calls": 6,
+    "calls_by_author": {
+     "swe_agent": 6
+    },
+    "source_edits": 1,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 0,
+    "compile_checks": 0,
+    "checked_after_last_edit": false,
+    "last_check_ok": null,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "filesystem_spec_2182",
+    "passed": true,
+    "calls": 6,
+    "calls_by_author": {
+     "swe_agent": 6
+    },
+    "source_edits": 1,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 1,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": true,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "great_tables_869",
+    "passed": false,
+    "calls": 15,
+    "calls_by_author": {
+     "swe_agent": 15
+    },
+    "source_edits": 0,
+    "failed_edits": 1,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 0,
+    "compile_checks": 0,
+    "checked_after_last_edit": false,
+    "last_check_ok": null,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "kedro_5792",
+    "passed": false,
+    "calls": 18,
+    "calls_by_author": {
+     "swe_agent": 18
+    },
+    "source_edits": 1,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 1,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": false,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "tox_4109",
+    "passed": false,
+    "calls": 13,
+    "calls_by_author": {
+     "swe_agent": 13
+    },
+    "source_edits": 1,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 3,
+    "compile_checks": 0,
+    "checked_after_last_edit": false,
+    "last_check_ok": null,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "filesystem_spec_2183",
+    "passed": false,
+    "calls": 12,
+    "calls_by_author": {
+     "swe_agent": 12
+    },
+    "source_edits": 0,
+    "failed_edits": 3,
+    "reread_after_failed_edit": 1,
+    "overwrites": 0,
+    "checks": 0,
+    "compile_checks": 0,
+    "checked_after_last_edit": false,
+    "last_check_ok": null,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "great_tables_872",
+    "passed": false,
+    "calls": 17,
+    "calls_by_author": {
+     "swe_agent": 17
+    },
+    "source_edits": 3,
+    "failed_edits": 3,
+    "reread_after_failed_edit": 2,
+    "overwrites": 3,
+    "checks": 3,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": false,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "kedro_5793",
+    "passed": false,
+    "calls": 4,
+    "calls_by_author": {
+     "swe_agent": 4
+    },
+    "source_edits": 1,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 0,
+    "compile_checks": 0,
+    "checked_after_last_edit": false,
+    "last_check_ok": null,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "filesystem_spec_2191",
+    "passed": false,
+    "calls": 9,
+    "calls_by_author": {
+     "swe_agent": 9
+    },
+    "source_edits": 1,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 0,
+    "compile_checks": 0,
+    "checked_after_last_edit": false,
+    "last_check_ok": null,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "great_tables_873",
+    "passed": true,
+    "calls": 5,
+    "calls_by_author": {
+     "swe_agent": 5
+    },
+    "source_edits": 1,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 1,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": true,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "filesystem_spec_2216",
+    "passed": false,
+    "calls": 13,
+    "calls_by_author": {
+     "swe_agent": 13
+    },
+    "source_edits": 2,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 0,
+    "compile_checks": 0,
+    "checked_after_last_edit": false,
+    "last_check_ok": null,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "great_tables_874",
+    "passed": false,
+    "calls": 19,
+    "calls_by_author": {
+     "swe_agent": 19
+    },
+    "source_edits": 1,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 1,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": true,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "filesystem_spec_2218",
+    "passed": false,
+    "calls": 4,
+    "calls_by_author": {
+     "swe_agent": 4
+    },
+    "source_edits": 1,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 1,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": true,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "great_tables_876",
+    "passed": true,
+    "calls": 13,
+    "calls_by_author": {
+     "swe_agent": 13
+    },
+    "source_edits": 1,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 2,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": true,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "great_tables_879",
+    "passed": false,
+    "calls": 22,
+    "calls_by_author": {
+     "swe_agent": 22
+    },
+    "source_edits": 3,
+    "failed_edits": 2,
+    "reread_after_failed_edit": 1,
+    "overwrites": 0,
+    "checks": 0,
+    "compile_checks": 0,
+    "checked_after_last_edit": false,
+    "last_check_ok": null,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "great_tables_880",
+    "passed": false,
+    "calls": 13,
+    "calls_by_author": {
+     "swe_agent": 13
+    },
+    "source_edits": 3,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 0,
+    "compile_checks": 0,
+    "checked_after_last_edit": false,
+    "last_check_ok": null,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "great_tables_889",
+    "passed": false,
+    "calls": 15,
+    "calls_by_author": {
+     "swe_agent": 15
+    },
+    "source_edits": 1,
+    "failed_edits": 1,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 2,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": false,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "great_tables_893",
+    "passed": true,
+    "calls": 9,
+    "calls_by_author": {
+     "swe_agent": 9
+    },
+    "source_edits": 3,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 0,
+    "compile_checks": 0,
+    "checked_after_last_edit": false,
+    "last_check_ok": null,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "great_tables_895",
+    "passed": true,
+    "calls": 7,
+    "calls_by_author": {
+     "swe_agent": 7
+    },
+    "source_edits": 1,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 1,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": true,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   }
+  ]
+ },
+ "A20": {
+  "summary": {
+   "arm": "A20",
+   "runs": 44,
+   "passed": 17,
+   "failed_edits": 28,
+   "reread_after_failed_edit": 12,
+   "runs_with_overwrite": 2,
+   "runs_with_compile_check": 0,
+   "checked_after_last_edit": 37,
+   "fixed_after_failed_check": 1,
+   "own_check_vs_hidden": {
+    "own_fail/hidden_fail": 11,
+    "own_fail/hidden_pass": 3,
+    "own_ok/hidden_fail": 10,
+    "own_ok/hidden_pass": 13
+   }
+  },
+  "rows": [
+   {
+    "task": "apprise_1747",
+    "passed": true,
+    "calls": 8,
+    "calls_by_author": {
+     "swe_agent": 8
+    },
+    "source_edits": 1,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 1,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": true,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "cachetools_424",
+    "passed": false,
+    "calls": 18,
+    "calls_by_author": {
+     "swe_agent": 18
+    },
+    "source_edits": 1,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 1,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": true,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "feast_6859",
+    "passed": true,
+    "calls": 9,
+    "calls_by_author": {
+     "swe_agent": 9
+    },
+    "source_edits": 1,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 4,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": true,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "filesystem_spec_2169",
+    "passed": true,
+    "calls": 5,
+    "calls_by_author": {
+     "swe_agent": 5
+    },
+    "source_edits": 1,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 1,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": true,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "great_tables_865",
+    "passed": true,
+    "calls": 7,
+    "calls_by_author": {
+     "swe_agent": 7
+    },
+    "source_edits": 1,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 1,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": false,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "iceberg_python_3995",
+    "passed": false,
+    "calls": 16,
+    "calls_by_author": {
+     "swe_agent": 16
+    },
+    "source_edits": 2,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 8,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": false,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "kedro_5790",
+    "passed": false,
+    "calls": 17,
+    "calls_by_author": {
+     "swe_agent": 17
+    },
+    "source_edits": 2,
+    "failed_edits": 4,
+    "reread_after_failed_edit": 2,
+    "overwrites": 2,
+    "checks": 2,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": false,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "kedro_viz_2786",
+    "passed": false,
+    "calls": 17,
+    "calls_by_author": {
+     "swe_agent": 17
+    },
+    "source_edits": 1,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 1,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": false,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "nox_1188",
+    "passed": true,
+    "calls": 10,
+    "calls_by_author": {
+     "swe_agent": 10
+    },
+    "source_edits": 1,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 5,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": true,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "pdm_3902",
+    "passed": false,
+    "calls": 4,
+    "calls_by_author": {
+     "swe_agent": 4
+    },
+    "source_edits": 1,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 1,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": false,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "pint_2434",
+    "passed": false,
+    "calls": 13,
+    "calls_by_author": {
+     "swe_agent": 13
+    },
+    "source_edits": 1,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 2,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": true,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "plotnine_1129",
+    "passed": true,
+    "calls": 10,
+    "calls_by_author": {
+     "swe_agent": 10
+    },
+    "source_edits": 1,
+    "failed_edits": 4,
+    "reread_after_failed_edit": 1,
+    "overwrites": 0,
+    "checks": 1,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": true,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "polars_29401",
+    "passed": false,
+    "calls": 8,
+    "calls_by_author": {
+     "swe_agent": 8
+    },
+    "source_edits": 1,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 2,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": true,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "py_shiny_2505",
+    "passed": true,
+    "calls": 8,
+    "calls_by_author": {
+     "swe_agent": 8
+    },
+    "source_edits": 2,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 2,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": true,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "pyjanitor_1739",
+    "passed": false,
+    "calls": 13,
+    "calls_by_author": {
+     "swe_agent": 13
+    },
+    "source_edits": 2,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 3,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": true,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "tox_4094",
+    "passed": false,
+    "calls": 6,
+    "calls_by_author": {
+     "swe_agent": 6
+    },
+    "source_edits": 1,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 1,
+    "compile_checks": 0,
+    "checked_after_last_edit": false,
+    "last_check_ok": null,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "feast_6860",
+    "passed": false,
+    "calls": 5,
+    "calls_by_author": {
+     "swe_agent": 5
+    },
+    "source_edits": 1,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 3,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": true,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "filesystem_spec_2170",
+    "passed": true,
+    "calls": 3,
+    "calls_by_author": {
+     "swe_agent": 3
+    },
+    "source_edits": 1,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 1,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": true,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "great_tables_867",
+    "passed": true,
+    "calls": 14,
+    "calls_by_author": {
+     "swe_agent": 14
+    },
+    "source_edits": 2,
+    "failed_edits": 1,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 2,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": true,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "iceberg_python_4005",
+    "passed": true,
+    "calls": 5,
+    "calls_by_author": {
+     "swe_agent": 5
+    },
+    "source_edits": 1,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 1,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": true,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "kedro_5791",
+    "passed": false,
+    "calls": 10,
+    "calls_by_author": {
+     "swe_agent": 10
+    },
+    "source_edits": 1,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 1,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": false,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "pint_2437",
+    "passed": false,
+    "calls": 15,
+    "calls_by_author": {
+     "swe_agent": 15
+    },
+    "source_edits": 2,
+    "failed_edits": 5,
+    "reread_after_failed_edit": 3,
+    "overwrites": 0,
+    "checks": 0,
+    "compile_checks": 0,
+    "checked_after_last_edit": false,
+    "last_check_ok": null,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "py_shiny_2510",
+    "passed": false,
+    "calls": 9,
+    "calls_by_author": {
+     "swe_agent": 9
+    },
+    "source_edits": 1,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 2,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": true,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "pyjanitor_1741",
+    "passed": false,
+    "calls": 6,
+    "calls_by_author": {
+     "swe_agent": 6
+    },
+    "source_edits": 1,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 2,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": false,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "tox_4097",
+    "passed": false,
+    "calls": 5,
+    "calls_by_author": {
+     "swe_agent": 5
+    },
+    "source_edits": 1,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 2,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": false,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "feast_6874",
+    "passed": false,
+    "calls": 6,
+    "calls_by_author": {
+     "swe_agent": 6
+    },
+    "source_edits": 1,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 1,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": false,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "filesystem_spec_2182",
+    "passed": true,
+    "calls": 7,
+    "calls_by_author": {
+     "swe_agent": 7
+    },
+    "source_edits": 1,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 0,
+    "compile_checks": 0,
+    "checked_after_last_edit": false,
+    "last_check_ok": null,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "great_tables_869",
+    "passed": false,
+    "calls": 29,
+    "calls_by_author": {
+     "swe_agent": 29
+    },
+    "source_edits": 1,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 1,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": false,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "kedro_5792",
+    "passed": true,
+    "calls": 12,
+    "calls_by_author": {
+     "swe_agent": 12
+    },
+    "source_edits": 1,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 2,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": true,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "tox_4109",
+    "passed": false,
+    "calls": 12,
+    "calls_by_author": {
+     "swe_agent": 12
+    },
+    "source_edits": 1,
+    "failed_edits": 5,
+    "reread_after_failed_edit": 2,
+    "overwrites": 1,
+    "checks": 2,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": false,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "filesystem_spec_2183",
+    "passed": false,
+    "calls": 11,
+    "calls_by_author": {
+     "swe_agent": 11
+    },
+    "source_edits": 1,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 0,
+    "compile_checks": 0,
+    "checked_after_last_edit": false,
+    "last_check_ok": null,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "great_tables_872",
+    "passed": false,
+    "calls": 10,
+    "calls_by_author": {
+     "swe_agent": 10
+    },
+    "source_edits": 0,
+    "failed_edits": 3,
+    "reread_after_failed_edit": 2,
+    "overwrites": 0,
+    "checks": 1,
+    "compile_checks": 0,
+    "checked_after_last_edit": false,
+    "last_check_ok": null,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "kedro_5793",
+    "passed": false,
+    "calls": 4,
+    "calls_by_author": {
+     "swe_agent": 4
+    },
+    "source_edits": 1,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 1,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": true,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "filesystem_spec_2191",
+    "passed": true,
+    "calls": 6,
+    "calls_by_author": {
+     "swe_agent": 6
+    },
+    "source_edits": 1,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 1,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": false,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "great_tables_873",
+    "passed": true,
+    "calls": 13,
+    "calls_by_author": {
+     "swe_agent": 13
+    },
+    "source_edits": 1,
+    "failed_edits": 3,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 1,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": false,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "filesystem_spec_2216",
+    "passed": false,
+    "calls": 25,
+    "calls_by_author": {
+     "swe_agent": 25
+    },
+    "source_edits": 4,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 2,
+    "compile_checks": 0,
+    "checked_after_last_edit": false,
+    "last_check_ok": null,
+    "fixed_after_failed_check": true,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "great_tables_874",
+    "passed": false,
+    "calls": 14,
+    "calls_by_author": {
+     "swe_agent": 14
+    },
+    "source_edits": 1,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 1,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": true,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "filesystem_spec_2218",
+    "passed": true,
+    "calls": 5,
+    "calls_by_author": {
+     "swe_agent": 5
+    },
+    "source_edits": 1,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 1,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": true,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "great_tables_876",
+    "passed": true,
+    "calls": 17,
+    "calls_by_author": {
+     "swe_agent": 17
+    },
+    "source_edits": 1,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 2,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": true,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "great_tables_879",
+    "passed": false,
+    "calls": 29,
+    "calls_by_author": {
+     "swe_agent": 29
+    },
+    "source_edits": 4,
+    "failed_edits": 2,
+    "reread_after_failed_edit": 1,
+    "overwrites": 0,
+    "checks": 2,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": false,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "great_tables_880",
+    "passed": false,
+    "calls": 13,
+    "calls_by_author": {
+     "swe_agent": 13
+    },
+    "source_edits": 1,
+    "failed_edits": 1,
+    "reread_after_failed_edit": 1,
+    "overwrites": 0,
+    "checks": 1,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": true,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "great_tables_889",
+    "passed": false,
+    "calls": 16,
+    "calls_by_author": {
+     "swe_agent": 16
+    },
+    "source_edits": 2,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 2,
+    "compile_checks": 0,
+    "checked_after_last_edit": false,
+    "last_check_ok": null,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "great_tables_893",
+    "passed": false,
+    "calls": 13,
+    "calls_by_author": {
+     "swe_agent": 13
+    },
+    "source_edits": 1,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 1,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": true,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "great_tables_895",
+    "passed": true,
+    "calls": 10,
+    "calls_by_author": {
+     "swe_agent": 10
+    },
+    "source_edits": 1,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 1,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": true,
+    "fixed_after_failed_check": false,
+    "submitted_by": "swe_agent",
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   }
+  ]
+ },
+ "A23": {
+  "summary": {
+   "arm": "A23",
+   "runs": 44,
+   "passed": 14,
+   "failed_edits": 59,
+   "reread_after_failed_edit": 27,
+   "runs_with_overwrite": 2,
+   "runs_with_compile_check": 15,
+   "checked_after_last_edit": 41,
+   "fixed_after_failed_check": 4,
+   "own_check_vs_hidden": {
+    "own_fail/hidden_fail": 20,
+    "own_fail/hidden_pass": 3,
+    "own_ok/hidden_fail": 7,
+    "own_ok/hidden_pass": 11
+   },
+   "reviewer_ran": 21,
+   "runs_with_fail_verdict": 3,
+   "fixer_edit_after_fail": 1,
+   "submitted_by": {
+    "reviewer": 42,
+    "null": 2
+   },
+   "mean_calls_by_author": {
+    "fixer": 11.4,
+    "reviewer": 1.3
+   }
+  },
+  "rows": [
+   {
+    "task": "apprise_1747",
+    "passed": true,
+    "calls": 10,
+    "calls_by_author": {
+     "fixer": 10
+    },
+    "source_edits": 1,
+    "failed_edits": 1,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 1,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": false,
+    "fixed_after_failed_check": false,
+    "submitted_by": "reviewer",
+    "reviewer_verdicts": [
+     "DONE"
+    ],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "cachetools_424",
+    "passed": false,
+    "calls": 10,
+    "calls_by_author": {
+     "fixer": 10
+    },
+    "source_edits": 1,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 1,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": true,
+    "fixed_after_failed_check": false,
+    "submitted_by": "reviewer",
+    "reviewer_verdicts": [
+     "DONE"
+    ],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "feast_6859",
+    "passed": true,
+    "calls": 14,
+    "calls_by_author": {
+     "fixer": 14
+    },
+    "source_edits": 2,
+    "failed_edits": 2,
+    "reread_after_failed_edit": 1,
+    "overwrites": 0,
+    "checks": 2,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": true,
+    "fixed_after_failed_check": true,
+    "submitted_by": "reviewer",
+    "reviewer_verdicts": [
+     "DONE"
+    ],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "filesystem_spec_2169",
+    "passed": true,
+    "calls": 5,
+    "calls_by_author": {
+     "fixer": 5
+    },
+    "source_edits": 1,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 1,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": true,
+    "fixed_after_failed_check": false,
+    "submitted_by": "reviewer",
+    "reviewer_verdicts": [
+     "DONE"
+    ],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "great_tables_865",
+    "passed": false,
+    "calls": 13,
+    "calls_by_author": {
+     "fixer": 10,
+     "reviewer": 3
+    },
+    "source_edits": 1,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 3,
+    "compile_checks": 1,
+    "checked_after_last_edit": true,
+    "last_check_ok": false,
+    "fixed_after_failed_check": false,
+    "submitted_by": "reviewer",
+    "reviewer_verdicts": [
+     "DONE"
+    ],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "iceberg_python_3995",
+    "passed": false,
+    "calls": 13,
+    "calls_by_author": {
+     "fixer": 11,
+     "reviewer": 2
+    },
+    "source_edits": 4,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 2,
+    "compile_checks": 1,
+    "checked_after_last_edit": true,
+    "last_check_ok": true,
+    "fixed_after_failed_check": false,
+    "submitted_by": "reviewer",
+    "reviewer_verdicts": [
+     "DONE"
+    ],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "kedro_5790",
+    "passed": true,
+    "calls": 10,
+    "calls_by_author": {
+     "fixer": 10
+    },
+    "source_edits": 1,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 2,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": true,
+    "fixed_after_failed_check": false,
+    "submitted_by": "reviewer",
+    "reviewer_verdicts": [
+     "DONE"
+    ],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "kedro_viz_2786",
+    "passed": false,
+    "calls": 30,
+    "calls_by_author": {
+     "fixer": 26,
+     "reviewer": 4
+    },
+    "source_edits": 0,
+    "failed_edits": 2,
+    "reread_after_failed_edit": 2,
+    "overwrites": 0,
+    "checks": 1,
+    "compile_checks": 0,
+    "checked_after_last_edit": false,
+    "last_check_ok": null,
+    "fixed_after_failed_check": false,
+    "submitted_by": "reviewer",
+    "reviewer_verdicts": [
+     "FAIL",
+     "FAIL",
+     "DONE"
+    ],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "nox_1188",
+    "passed": true,
+    "calls": 7,
+    "calls_by_author": {
+     "fixer": 7
+    },
+    "source_edits": 1,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 2,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": true,
+    "fixed_after_failed_check": false,
+    "submitted_by": "reviewer",
+    "reviewer_verdicts": [
+     "DONE"
+    ],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "pdm_3902",
+    "passed": false,
+    "calls": 18,
+    "calls_by_author": {
+     "fixer": 16,
+     "reviewer": 2
+    },
+    "source_edits": 2,
+    "failed_edits": 8,
+    "reread_after_failed_edit": 3,
+    "overwrites": 1,
+    "checks": 3,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": false,
+    "fixed_after_failed_check": false,
+    "submitted_by": "reviewer",
+    "reviewer_verdicts": [
+     "DONE"
+    ],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "pint_2434",
+    "passed": false,
+    "calls": 13,
+    "calls_by_author": {
+     "fixer": 13
+    },
+    "source_edits": 2,
+    "failed_edits": 1,
+    "reread_after_failed_edit": 1,
+    "overwrites": 0,
+    "checks": 1,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": false,
+    "fixed_after_failed_check": false,
+    "submitted_by": "reviewer",
+    "reviewer_verdicts": [
+     "DONE"
+    ],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "plotnine_1129",
+    "passed": true,
+    "calls": 5,
+    "calls_by_author": {
+     "fixer": 5
+    },
+    "source_edits": 2,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 1,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": true,
+    "fixed_after_failed_check": false,
+    "submitted_by": "reviewer",
+    "reviewer_verdicts": [
+     "DONE"
+    ],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "polars_29401",
+    "passed": true,
+    "calls": 10,
+    "calls_by_author": {
+     "fixer": 10
+    },
+    "source_edits": 2,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 2,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": true,
+    "fixed_after_failed_check": true,
+    "submitted_by": "reviewer",
+    "reviewer_verdicts": [
+     "DONE"
+    ],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "py_shiny_2505",
+    "passed": false,
+    "calls": 25,
+    "calls_by_author": {
+     "fixer": 19,
+     "reviewer": 6
+    },
+    "source_edits": 3,
+    "failed_edits": 2,
+    "reread_after_failed_edit": 2,
+    "overwrites": 1,
+    "checks": 8,
+    "compile_checks": 2,
+    "checked_after_last_edit": true,
+    "last_check_ok": false,
+    "fixed_after_failed_check": true,
+    "submitted_by": "reviewer",
+    "reviewer_verdicts": [
+     "FAIL",
+     "DONE"
+    ],
+    "fixer_edit_after_fail": true
+   },
+   {
+    "task": "pyjanitor_1739",
+    "passed": false,
+    "calls": 12,
+    "calls_by_author": {
+     "fixer": 9,
+     "reviewer": 3
+    },
+    "source_edits": 2,
+    "failed_edits": 1,
+    "reread_after_failed_edit": 1,
+    "overwrites": 0,
+    "checks": 2,
+    "compile_checks": 1,
+    "checked_after_last_edit": true,
+    "last_check_ok": false,
+    "fixed_after_failed_check": false,
+    "submitted_by": "reviewer",
+    "reviewer_verdicts": [
+     "DONE"
+    ],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "tox_4094",
+    "passed": false,
+    "calls": 6,
+    "calls_by_author": {
+     "fixer": 6
+    },
+    "source_edits": 1,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 3,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": false,
+    "fixed_after_failed_check": false,
+    "submitted_by": "reviewer",
+    "reviewer_verdicts": [
+     "DONE"
+    ],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "feast_6860",
+    "passed": false,
+    "calls": 8,
+    "calls_by_author": {
+     "fixer": 6,
+     "reviewer": 2
+    },
+    "source_edits": 1,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 4,
+    "compile_checks": 1,
+    "checked_after_last_edit": true,
+    "last_check_ok": true,
+    "fixed_after_failed_check": false,
+    "submitted_by": "reviewer",
+    "reviewer_verdicts": [
+     "DONE"
+    ],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "filesystem_spec_2170",
+    "passed": true,
+    "calls": 3,
+    "calls_by_author": {
+     "fixer": 3
+    },
+    "source_edits": 1,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 1,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": true,
+    "fixed_after_failed_check": false,
+    "submitted_by": "reviewer",
+    "reviewer_verdicts": [
+     "DONE"
+    ],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "great_tables_867",
+    "passed": false,
+    "calls": 10,
+    "calls_by_author": {
+     "fixer": 9,
+     "reviewer": 1
+    },
+    "source_edits": 1,
+    "failed_edits": 3,
+    "reread_after_failed_edit": 1,
+    "overwrites": 0,
+    "checks": 1,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": false,
+    "fixed_after_failed_check": false,
+    "submitted_by": "reviewer",
+    "reviewer_verdicts": [
+     "DONE"
+    ],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "iceberg_python_4005",
+    "passed": false,
+    "calls": 16,
+    "calls_by_author": {
+     "fixer": 12,
+     "reviewer": 4
+    },
+    "source_edits": 1,
+    "failed_edits": 4,
+    "reread_after_failed_edit": 1,
+    "overwrites": 0,
+    "checks": 4,
+    "compile_checks": 1,
+    "checked_after_last_edit": true,
+    "last_check_ok": false,
+    "fixed_after_failed_check": false,
+    "submitted_by": "reviewer",
+    "reviewer_verdicts": [
+     "DONE"
+    ],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "kedro_5791",
+    "passed": false,
+    "calls": 21,
+    "calls_by_author": {
+     "fixer": 19,
+     "reviewer": 2
+    },
+    "source_edits": 1,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 2,
+    "compile_checks": 1,
+    "checked_after_last_edit": true,
+    "last_check_ok": false,
+    "fixed_after_failed_check": false,
+    "submitted_by": "reviewer",
+    "reviewer_verdicts": [
+     "DONE"
+    ],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "pint_2437",
+    "passed": false,
+    "calls": 20,
+    "calls_by_author": {
+     "fixer": 19,
+     "reviewer": 1
+    },
+    "source_edits": 5,
+    "failed_edits": 1,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 4,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": false,
+    "fixed_after_failed_check": false,
+    "submitted_by": null,
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "py_shiny_2510",
+    "passed": true,
+    "calls": 11,
+    "calls_by_author": {
+     "fixer": 9,
+     "reviewer": 2
+    },
+    "source_edits": 2,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 3,
+    "compile_checks": 1,
+    "checked_after_last_edit": true,
+    "last_check_ok": true,
+    "fixed_after_failed_check": true,
+    "submitted_by": "reviewer",
+    "reviewer_verdicts": [
+     "DONE"
+    ],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "pyjanitor_1741",
+    "passed": false,
+    "calls": 9,
+    "calls_by_author": {
+     "fixer": 8,
+     "reviewer": 1
+    },
+    "source_edits": 1,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 1,
+    "compile_checks": 1,
+    "checked_after_last_edit": true,
+    "last_check_ok": true,
+    "fixed_after_failed_check": false,
+    "submitted_by": "reviewer",
+    "reviewer_verdicts": [
+     "DONE"
+    ],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "tox_4097",
+    "passed": false,
+    "calls": 5,
+    "calls_by_author": {
+     "fixer": 5
+    },
+    "source_edits": 1,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 2,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": false,
+    "fixed_after_failed_check": false,
+    "submitted_by": "reviewer",
+    "reviewer_verdicts": [
+     "DONE"
+    ],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "feast_6874",
+    "passed": false,
+    "calls": 4,
+    "calls_by_author": {
+     "fixer": 4
+    },
+    "source_edits": 1,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 1,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": false,
+    "fixed_after_failed_check": false,
+    "submitted_by": "reviewer",
+    "reviewer_verdicts": [
+     "DONE"
+    ],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "filesystem_spec_2182",
+    "passed": false,
+    "calls": 5,
+    "calls_by_author": {
+     "fixer": 5
+    },
+    "source_edits": 1,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 1,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": true,
+    "fixed_after_failed_check": false,
+    "submitted_by": "reviewer",
+    "reviewer_verdicts": [
+     "DONE"
+    ],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "great_tables_869",
+    "passed": false,
+    "calls": 20,
+    "calls_by_author": {
+     "fixer": 20
+    },
+    "source_edits": 1,
+    "failed_edits": 1,
+    "reread_after_failed_edit": 1,
+    "overwrites": 0,
+    "checks": 1,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": false,
+    "fixed_after_failed_check": false,
+    "submitted_by": "reviewer",
+    "reviewer_verdicts": [
+     "DONE"
+    ],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "kedro_5792",
+    "passed": false,
+    "calls": 12,
+    "calls_by_author": {
+     "fixer": 12
+    },
+    "source_edits": 2,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 1,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": false,
+    "fixed_after_failed_check": false,
+    "submitted_by": "reviewer",
+    "reviewer_verdicts": [
+     "DONE"
+    ],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "tox_4109",
+    "passed": false,
+    "calls": 14,
+    "calls_by_author": {
+     "fixer": 14
+    },
+    "source_edits": 3,
+    "failed_edits": 1,
+    "reread_after_failed_edit": 1,
+    "overwrites": 0,
+    "checks": 3,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": false,
+    "fixed_after_failed_check": false,
+    "submitted_by": "reviewer",
+    "reviewer_verdicts": [
+     "DONE"
+    ],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "filesystem_spec_2183",
+    "passed": true,
+    "calls": 9,
+    "calls_by_author": {
+     "fixer": 7,
+     "reviewer": 2
+    },
+    "source_edits": 1,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 1,
+    "compile_checks": 1,
+    "checked_after_last_edit": true,
+    "last_check_ok": true,
+    "fixed_after_failed_check": false,
+    "submitted_by": "reviewer",
+    "reviewer_verdicts": [
+     "DONE"
+    ],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "great_tables_872",
+    "passed": false,
+    "calls": 15,
+    "calls_by_author": {
+     "fixer": 12,
+     "reviewer": 3
+    },
+    "source_edits": 1,
+    "failed_edits": 4,
+    "reread_after_failed_edit": 2,
+    "overwrites": 0,
+    "checks": 4,
+    "compile_checks": 1,
+    "checked_after_last_edit": true,
+    "last_check_ok": false,
+    "fixed_after_failed_check": false,
+    "submitted_by": "reviewer",
+    "reviewer_verdicts": [
+     "DONE"
+    ],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "kedro_5793",
+    "passed": false,
+    "calls": 7,
+    "calls_by_author": {
+     "fixer": 7
+    },
+    "source_edits": 1,
+    "failed_edits": 1,
+    "reread_after_failed_edit": 1,
+    "overwrites": 0,
+    "checks": 1,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": true,
+    "fixed_after_failed_check": false,
+    "submitted_by": "reviewer",
+    "reviewer_verdicts": [
+     "DONE"
+    ],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "filesystem_spec_2191",
+    "passed": true,
+    "calls": 6,
+    "calls_by_author": {
+     "fixer": 6
+    },
+    "source_edits": 1,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 1,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": true,
+    "fixed_after_failed_check": false,
+    "submitted_by": "reviewer",
+    "reviewer_verdicts": [
+     "DONE"
+    ],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "great_tables_873",
+    "passed": false,
+    "calls": 8,
+    "calls_by_author": {
+     "fixer": 5,
+     "reviewer": 3
+    },
+    "source_edits": 1,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 2,
+    "compile_checks": 1,
+    "checked_after_last_edit": true,
+    "last_check_ok": false,
+    "fixed_after_failed_check": false,
+    "submitted_by": "reviewer",
+    "reviewer_verdicts": [
+     "DONE"
+    ],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "filesystem_spec_2216",
+    "passed": true,
+    "calls": 7,
+    "calls_by_author": {
+     "fixer": 7
+    },
+    "source_edits": 2,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 1,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": false,
+    "fixed_after_failed_check": false,
+    "submitted_by": "reviewer",
+    "reviewer_verdicts": [
+     "DONE"
+    ],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "great_tables_874",
+    "passed": false,
+    "calls": 19,
+    "calls_by_author": {
+     "fixer": 19
+    },
+    "source_edits": 2,
+    "failed_edits": 2,
+    "reread_after_failed_edit": 2,
+    "overwrites": 0,
+    "checks": 2,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": false,
+    "fixed_after_failed_check": false,
+    "submitted_by": "reviewer",
+    "reviewer_verdicts": [
+     "DONE"
+    ],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "filesystem_spec_2218",
+    "passed": true,
+    "calls": 6,
+    "calls_by_author": {
+     "fixer": 6
+    },
+    "source_edits": 1,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 1,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": true,
+    "fixed_after_failed_check": false,
+    "submitted_by": "reviewer",
+    "reviewer_verdicts": [
+     "DONE"
+    ],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "great_tables_876",
+    "passed": false,
+    "calls": 13,
+    "calls_by_author": {
+     "fixer": 10,
+     "reviewer": 3
+    },
+    "source_edits": 2,
+    "failed_edits": 0,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 3,
+    "compile_checks": 1,
+    "checked_after_last_edit": true,
+    "last_check_ok": true,
+    "fixed_after_failed_check": false,
+    "submitted_by": null,
+    "reviewer_verdicts": [],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "great_tables_879",
+    "passed": false,
+    "calls": 21,
+    "calls_by_author": {
+     "fixer": 16,
+     "reviewer": 5
+    },
+    "source_edits": 3,
+    "failed_edits": 3,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 2,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": false,
+    "fixed_after_failed_check": false,
+    "submitted_by": "reviewer",
+    "reviewer_verdicts": [
+     "DONE"
+    ],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "great_tables_880",
+    "passed": false,
+    "calls": 23,
+    "calls_by_author": {
+     "fixer": 23
+    },
+    "source_edits": 1,
+    "failed_edits": 5,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 1,
+    "compile_checks": 0,
+    "checked_after_last_edit": true,
+    "last_check_ok": false,
+    "fixed_after_failed_check": false,
+    "submitted_by": "reviewer",
+    "reviewer_verdicts": [
+     "DONE"
+    ],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "great_tables_889",
+    "passed": false,
+    "calls": 29,
+    "calls_by_author": {
+     "fixer": 23,
+     "reviewer": 6
+    },
+    "source_edits": 0,
+    "failed_edits": 10,
+    "reread_after_failed_edit": 7,
+    "overwrites": 0,
+    "checks": 2,
+    "compile_checks": 1,
+    "checked_after_last_edit": false,
+    "last_check_ok": null,
+    "fixed_after_failed_check": false,
+    "submitted_by": "reviewer",
+    "reviewer_verdicts": [
+     "FAIL",
+     "DONE"
+    ],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "great_tables_893",
+    "passed": false,
+    "calls": 21,
+    "calls_by_author": {
+     "fixer": 20,
+     "reviewer": 1
+    },
+    "source_edits": 0,
+    "failed_edits": 6,
+    "reread_after_failed_edit": 0,
+    "overwrites": 0,
+    "checks": 1,
+    "compile_checks": 0,
+    "checked_after_last_edit": false,
+    "last_check_ok": null,
+    "fixed_after_failed_check": false,
+    "submitted_by": "reviewer",
+    "reviewer_verdicts": [
+     "DONE"
+    ],
+    "fixer_edit_after_fail": false
+   },
+   {
+    "task": "great_tables_895",
+    "passed": true,
+    "calls": 16,
+    "calls_by_author": {
+     "fixer": 14,
+     "reviewer": 2
+    },
+    "source_edits": 2,
+    "failed_edits": 1,
+    "reread_after_failed_edit": 1,
+    "overwrites": 0,
+    "checks": 3,
+    "compile_checks": 1,
+    "checked_after_last_edit": true,
+    "last_check_ok": false,
+    "fixed_after_failed_check": false,
+    "submitted_by": "reviewer",
+    "reviewer_verdicts": [
+     "DONE"
+    ],
+    "fixer_edit_after_fail": false
+   }
+  ]
+ }
+}

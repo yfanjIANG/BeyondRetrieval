@@ -1,0 +1,131 @@
+{
+ "source": "[24] Gluzdov, 'Gemma 4: Public Agent Ideas and Evidence', scriptVersionId 360509626, table 'Identical files'",
+ "main_two_31B_bundles": {
+  "bundles": {
+   "Budget-aware prompt (31B)": [
+    13,
+    11,
+    7,
+    9,
+    7
+   ],
+   "Budget-fit + alternative public prompt (31B)": [
+    8,
+    12
+   ]
+  },
+  "submissions": 7,
+  "range": [
+   7,
+   13
+  ],
+  "mean": 9.57,
+  "pooled_within_bundle_sd": 2.65,
+  "two_score_difference_sd": 3.75,
+  "mde": {
+   "1": 9.33,
+   "5": 4.17,
+   "8": 3.3
+  },
+  "expected_best_of_7": 13.2
+ },
+ "without_author_reported": {
+  "bundles": {
+   "Budget-aware prompt (31B)": [
+    11,
+    7,
+    9,
+    7
+   ],
+   "Budget-fit + alternative public prompt (31B)": [
+    8,
+    12
+   ]
+  },
+  "submissions": 6,
+  "range": [
+   7,
+   12
+  ],
+  "mean": 9,
+  "pooled_within_bundle_sd": 2.18,
+  "two_score_difference_sd": 3.08,
+  "mde": {
+   "1": 7.66,
+   "5": 3.43,
+   "8": 2.71
+  },
+  "expected_best_of_7": 11.9
+ },
+ "all_three_bundles": {
+  "bundles": {
+   "Budget-aware prompt (31B)": [
+    13,
+    11,
+    7,
+    9,
+    7
+   ],
+   "Budget-fit + alternative public prompt (31B)": [
+    8,
+    12
+   ],
+   "Coder-analyzer reference": [
+    7,
+    6,
+    4
+   ]
+  },
+  "submissions": 10,
+  "range": [
+   4,
+   13
+  ],
+  "mean": 8.4,
+  "pooled_within_bundle_sd": 2.39,
+  "two_score_difference_sd": 3.37,
+  "mde": {
+   "1": 8.39,
+   "5": 3.75,
+   "8": 2.97
+  },
+  "expected_best_of_7": 11.6
+ },
+ "ours_identical_resubmissions": {
+  "per_config": {
+   "A08": {
+    "rows": [
+     "L02",
+     "L11"
+    ],
+    "scores": [
+     9,
+     9
+    ],
+    "mean": 9,
+    "sd": 0.0
+   },
+   "A18": {
+    "rows": [
+     "L06",
+     "L08",
+     "L10"
+    ],
+    "scores": [
+     2,
+     3,
+     4
+    ],
+    "mean": 3,
+    "sd": 1.0
+   }
+  },
+  "pooled_within_config_sd": 0.82,
+  "pooled_df": 3,
+  "mde": {
+   "1": 2.87,
+   "5": 1.28,
+   "8": 1.02
+  }
+ }
+}
