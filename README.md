@@ -1,42 +1,45 @@
 # Beyond Retrieval
 
-[![Offline checks](https://github.com/yfanjIANG/BeyondRetrieval/actions/workflows/ci.yml/badge.svg)](https://github.com/yfanjIANG/BeyondRetrieval/actions/workflows/ci.yml)
-[Paper](paper/beyond_retrieval.pdf) · [Repair study](docs/repair.md) · [Per-task results](results/repair.csv) · [Reproduction guide](docs/paper.md)
+**What goes wrong after a coding agent finds the right file?**
 
-**When a coding agent finds the right file, why does its patch still fail?** This repository studies Gemma 4 agents at three points in a repair task. It measures what the code graph retrieves, checks whether a proposed edit actually applies, and tests whether execution feedback helps the model fix a bad edit.
+[Research note (PDF)](study/BeyondRetrieval.pdf) · [Original paper](paper/beyond_retrieval.pdf) · [Task records](results/repair.csv) · [Reproduction guide](docs/paper.md) · [CI](https://github.com/yfanjIANG/BeyondRetrieval/actions/workflows/ci.yml)
 
-## Run the evidence checks
+On `httpx_3672`, Gemma 4 31B wrote an edit that matched no text in the source file. The second edit applied but failed a local check. The third passed the hidden tests. On `rich_3944` and `rich_4076`, the agent also got past the editing error, only to submit a patch that still failed.
 
-Python 3.10+ and a checkout are enough. No model weights, API credentials or task downloads are needed.
+I wanted to know how often those extra attempts paid off. I gave the model the target files up front and ran the same 32 issues under four settings. The reference edits and grading tests stayed hidden.
 
-```sh
-git clone https://github.com/yfanjIANG/BeyondRetrieval.git
-cd BeyondRetrieval
-python3 -m scripts.verify_results
+![Outcomes on 32 tasks. At 16K, repair raised passes from 24 to 27 and reduced parsing or application failures from four to zero.](study/repair.png)
+
+## What changed on the eight misses?
+
+At 16K, four single attempts failed before testing. Repair got all four to run, but only two passed. Of the four that already ran and failed tests, one recovered. **All 24 original passes held up.** The loop spent 36.8% more tokens across the batch. Three wins and zero losses give an exact paired *p* of 0.25.
+
+The 8K comparison recovered six tasks with a different version of the loop. The cap applies to each response, so neither comparison holds total compute fixed.
+
+[Inspect the eight cases](docs/repair.md) · [Read the repair loop](scripts/agent_v2.py) · [Check the grader](scripts/eval_harness.py)
+
+## Can training improve the first attempt?
+
+In a separate study I trained Gemma 4 E4B to write a patch in one turn. The evaluation covered 43 tasks from 15 repositories absent from training, with eight samples per task and model. I compared each checkpoint with the base model run in the same session.
+
+![On unseen repositories, supervision on 31B trajectories lost 8.7 percentage points. Intervals for RFT and both GRPO checkpoints cross zero.](study/transfer.png)
+
+The largest shift was a drop after fine-tuning on the larger model’s trajectories. After 20 GRPO updates, both arms averaged 48.3%. The interval still spans roughly six points in either direction. [Training protocols and stopping decisions](posttraining/README.md) · [Comparison data](posttraining/results/comparisons.json)
+
+## How this started
+
+The [original paper](paper/paper.md) audited the competition’s code graph. Rebuilding it raised one-hop reach from 20 to 40 of 58 reference symbols, but added just one task beyond the original graph combined with text search. A second finding motivated the patch experiments. On 37 tasks solved by 31B, E4B touched a file from the passing patch in 66 of 74 runs. Yet 12 of its 20 first-run failures missed lines that 31B changed.
+
+## Reproduce the figures
+
+From the repository root, run the checks first. They use Python 3.10+ and saved records. Figure generation additionally needs Matplotlib 3.8+.
+
+```bash
+python -m scripts.verify_results
+python study/build.py
 ```
 
-The checker recomputes graph statistics from saved seed records, matches 128 repair outcomes to a fixed 32-task manifest and checks pass counts and token totals against the run summaries. It also recomputes paired McNemar tests. It does not generate or regrade patches.
-
-## Execution-guided repair
-
-Gemma 4 31B received the issue and source context from the files changed by the reference fix. The agent could inspect existing tests. The reference patch and grading tests were withheld during generation. The reported scores measure **patch synthesis with file locations supplied**. The 32 tasks passed both reference-patch and empty-patch calibration.
-
-| Policy | Per-response cap | Passed | Held out | Parse or apply failures | Total tokens |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| Single attempt | 8,192 | 19/32 | 5/11 | 11 | 279,633 |
-| Repair v2.0 | 8,192 | 25/32 | 7/11 | 5 | 484,760 |
-| Single attempt | 16,384 | 24/32 | 7/11 | 4 | 313,024 |
-| Repair v2.1 | 16,384 | **27/32** | **9/11** | **0** | 428,134 |
-
-At the 16k cap, repair solved three additional tasks with no observed regressions. The difference is uncertain (two-sided exact McNemar *p* = 0.25) and cost 36.8% more tokens than a single attempt. All five remaining failures produced applicable edits that failed grading. The 19-to-27 comparison changes both the policy and the cap.
-
-The [repair loop](scripts/agent_v2.py) uses application errors and local test failures to decide what to retry. It compares failures against the unchanged repository and retains the strongest candidate across attempts. The [grader](scripts/eval_harness.py) evaluates the selected patch separately.
-
-## Code graphs and evaluation reliability
-
-The [paper](paper/paper.md) studies repository search separately. Across 58 reference-patch symbols from 16 tasks, the supplied graph reached another changed file for 20 symbols. Text search reached 30 and the rebuilt graph reached 40. The rebuilt graph added only one task beyond the combination of text search and the original graph. Two unchanged E4B runs also disagreed on 11 of 44 tasks.
-
-![Code graph reach and comparisons from the paper](paper/figures/fig2_graph_study.png)
+The first command verifies graph counts, 128 task outcomes, token totals and exact paired tests. The second builds both figures and the PDF. [The full protocol](docs/repair-protocol.md) covers live evaluation and external inputs.
 
 ## Explore the experiments
 
