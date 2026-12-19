@@ -2,13 +2,13 @@
 
 **What goes wrong after a coding agent finds the right file?**
 
-[Research note (PDF)](study/BeyondRetrieval.pdf) · [Original paper](paper/beyond_retrieval.pdf) · [Task records](results/repair.csv) · [Reproduction guide](docs/paper.md) · [CI](https://github.com/yfanjIANG/BeyondRetrieval/actions/workflows/ci.yml)
+[**Explore the 32 issues**](https://yfanjiang.github.io/BeyondRetrieval/) · [Research note (PDF)](study/BeyondRetrieval.pdf) · [Original paper](paper/beyond_retrieval.pdf) · [Task records](results/repair.csv) · [Reproduction guide](docs/paper.md) · [CI](https://github.com/yfanjIANG/BeyondRetrieval/actions/workflows/ci.yml)
 
 On `httpx_3672`, Gemma 4 31B wrote an edit that matched no text in the source file. The second edit applied but failed a local check. The third passed the hidden tests. On `rich_3944` and `rich_4076`, the agent also got past the editing error, only to submit a patch that still failed.
 
 I wanted to know how often those extra attempts paid off. I gave the model the target files up front and ran the same 32 issues under four settings. The reference edits and grading tests stayed hidden.
 
-![Outcomes on 32 tasks. At 16K, repair raised passes from 24 to 27 and reduced parsing or application failures from four to zero.](study/repair.png)
+[![Outcome of each issue under four settings. At 16K, repair recovered three issues without losing an existing pass.](study/overview.png)](https://yfanjiang.github.io/BeyondRetrieval/)
 
 ## What changed on the eight misses?
 
@@ -24,6 +24,8 @@ In a separate study I trained Gemma 4 E4B to write a patch in one turn. The eval
 
 ![On unseen repositories, supervision on 31B trajectories lost 8.7 percentage points. Intervals for RFT and both GRPO checkpoints cross zero.](study/transfer.png)
 
+The average hides some turnover. After 20 GRPO steps, the number of passing samples went up on **8 issues**, fell on **12**, and stayed the same on **23**. The differences cancel across 344 samples per arm. Individual changes can reflect sampling noise. [Inspect the paired counts](https://yfanjiang.github.io/BeyondRetrieval/#train).
+
 The largest shift was a drop after fine-tuning on the larger model’s trajectories. After 20 GRPO updates, both arms averaged 48.3%. The interval still spans roughly six points in either direction. [Training protocols and stopping decisions](posttraining/README.md) · [Comparison data](posttraining/results/comparisons.json)
 
 ## How this started
@@ -37,9 +39,11 @@ From the repository root, run the checks first. They use Python 3.10+ and saved 
 ```bash
 python -m scripts.verify_results
 python study/build.py
+python study/explorer.py --check
+python study/overview.py
 ```
 
-The first command verifies graph counts, 128 task outcomes, token totals and exact paired tests. The second builds both figures and the PDF. [The full protocol](docs/repair-protocol.md) covers live evaluation and external inputs.
+The first command verifies graph counts, 128 task outcomes, token totals and exact paired tests. The remaining commands rebuild the PDF and figures and verify the explorer against both studies. Run `python study/explorer.py` to refresh its data. Open [the HTML file](docs/index.html) locally or use the [live viewer](https://yfanjiang.github.io/BeyondRetrieval/). [The full protocol](docs/repair-protocol.md) covers live evaluation and external inputs.
 
 ## Explore the experiments
 
